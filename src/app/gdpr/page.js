@@ -1,8 +1,6 @@
-const StyledContainer = ({ children, className = "", ...props }) => (
-  <div className={`flex bg-gray-50 ${className}`} {...props}>
-    {children}
-  </div>
-);
+import { Container, PageHero } from "../../components/ui";
+
+const trail = [{ name: "Ochrana osobních údajů", path: "/gdpr" }];
 
 export const metadata = {
   alternates: {
@@ -19,13 +17,10 @@ export const metadata = {
 
 export default function GDPR() {
   return (
-    <StyledContainer>
-      <div className="max-w-screen-lg mx-auto w-full pt-8 md:pt-20 pb-12 md:pb-20 px-4 md:px-6">
-        <h1 className="leading-tight text-4xl md:text-6xl font-bold text-foreground mb-16">
-          Ochrana osobních údajů (GDPR)
-        </h1>
-
-        <div className="bg-white rounded-2xl p-8 md:p-12 border-2 border-default-200 space-y-12">
+    <>
+      <PageHero trail={trail} title="Ochrana osobních údajů (GDPR)" cta={false} />
+      <Container className="bg-white py-12 md:py-16">
+        <div className="max-w-3xl space-y-12">
           <section className="space-y-6">
             <h2 className="text-2xl md:text-3xl font-semibold text-foreground">Správce osobních údajů</h2>
             <div className="text-lg text-default-600 leading-relaxed space-y-2">
@@ -155,7 +150,7 @@ export default function GDPR() {
             </div>
           </section>
         </div>
-      </div>
-    </StyledContainer>
+      </Container>
+    </>
   );
 }

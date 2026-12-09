@@ -1,71 +1,56 @@
 import { useState, useEffect } from 'react';
 import Cookies from 'js-cookie';
-import { Button } from '@heroui/react';
+
+const consentUpdate = (value) => ({
+  analytics_storage: value,
+  ad_storage: value,
+  ad_user_data: value,
+  ad_personalization: value,
+});
+
+const buttonClass = 'min-h-11 flex-1 rounded-full px-5 text-sm font-bold transition-colors';
 
 const CookieBanner = () => {
   const [showBanner, setShowBanner] = useState(false);
 
   useEffect(() => {
-    const consent = Cookies.get('ga_consent');
-    if (!consent) {
+    if (!Cookies.get('ga_consent')) {
       setShowBanner(true);
     }
   }, []);
 
-  const handleAccept = () => {
-    Cookies.set('ga_consent', 'accepted', { expires: 365 });
+  const decide = (cookieValue, consentValue) => {
+    Cookies.set('ga_consent', cookieValue, { expires: 365 });
     setShowBanner(false);
-    // Update GTM's consent mode
-    window.gtag('consent', 'update', {
-      analytics_storage: 'granted',
-      ad_storage: 'granted',
-      ad_user_data: 'granted',
-      ad_personalization: 'granted',
-    });
-  };
-
-  const handleDecline = () => {
-    Cookies.set('ga_consent', 'declined', { expires: 365 });
-    setShowBanner(false);
-    // Update GTM's consent mode
-    window.gtag('consent', 'update', {
-      analytics_storage: 'denied',
-      ad_storage: 'denied',
-      ad_personalization: 'denied',
-      ad_user_data: 'denied',
-    });
+    window.gtag('consent', 'update', consentUpdate(consentValue));
   };
 
   if (!showBanner) return null;
 
   return (
     <div
-      style={{
-        position: 'fixed',
-        bottom: 0,
-        width: '100%',
-        background: '#06371B',
-        color: 'white',
-        zIndex: 1000,
-      }}
-      className="px-4 py-2"
+      role="dialog"
+      aria-label="Souhlas s cookies"
+      className="fixed inset-x-3 bottom-[76px] z-40 rounded-2xl bg-forest-950 p-4 text-white shadow-2xl md:inset-x-auto md:bottom-5 md:left-5 md:max-w-sm"
     >
-      <div className="max-w-screen-lg mx-auto flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-3">
-        <p className="text-sm text-center sm:text-left m-0">
-          Používáme cookies, abychom vylepšili vaše zážitky.
-        </p>
-        <div className="flex items-center gap-2 flex-shrink-0">
-          <Button onClick={handleAccept} radius="full" className="min-h-11">
-            Přijmout
-          </Button>
-          <Button
-            onClick={handleDecline}
-            className="bg-blue-100 text-gray-900 min-h-11"
-            radius="full"
-          >
-            Odmítnout
-          </Button>
-        </div>
+      <p className="m-0 text-sm leading-relaxed text-white/85">
+        Používáme cookies k měření návštěvnosti a zlepšování webu.
+      </p>
+      <div className="mt-3 flex gap-2">
+        <button
+          type="button"
+          onClick={() => decide('accepted', 'granted')}
+          className={`${buttonClass} bg-brand-lime text-forest-950 hover:bg-white`}
+        >
+          Přijmout
+        </button>
+        <button
+          type="button"
+          onClick={() => decide('declined', 'denied')}
+          className={`${buttonClass} border border-white/30 text-white hover:bg-white/10`}
+        >
+          Odmítnout
+        </button>
       </div>
     </div>
   );

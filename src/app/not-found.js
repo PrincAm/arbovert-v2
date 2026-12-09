@@ -11,8 +11,8 @@ export const metadata = {
 
 export default function NotFound() {
   return (
-    <div className="flex bg-gray-50">
-      <div className="max-w-screen-lg mx-auto w-full pt-8 md:pt-20 pb-12 md:pb-20 px-4 md:px-6 text-center">
+    <div className="flex bg-paper">
+      <div className="max-w-6xl mx-auto w-full pt-8 md:pt-20 pb-12 md:pb-20 px-4 md:px-6 text-center">
         <h1 className="leading-tight text-4xl md:text-6xl font-bold text-foreground mb-6">
           Stránka nenalezena
         </h1>

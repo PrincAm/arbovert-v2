@@ -1,43 +1,38 @@
+import { Manrope } from 'next/font/google';
 import '../styles/globals.css';
 import { getYearsSinceFounded } from '../data/company';
+import { organizationJsonLd } from '../data/schema';
 import { Providers } from './providers';
 import NavBar from '../layouts/NavBar';
 import Footer from '../layouts/Footer';
+import ContactSection from '../components/ContactSection';
+import MobileCallBar from '../components/MobileCallBar';
+import { JsonLd } from '../components/ui';
+
+const manrope = Manrope({
+  subsets: ['latin', 'latin-ext'],
+  display: 'swap',
+  variable: '--font-manrope',
+});
+
+const TITLE = 'Kácení stromů Praha a jižní Čechy | Arbovert – certifikovaní arboristé';
+const DESCRIPTION = `Rizikové kácení, prořez a ošetřování stromů v Praze, středních a jižních Čechách. Certifikovaní arboristé (ETW), ${getYearsSinceFounded()} let praxe. Prohlídka a cenová nabídka zdarma. Volejte 739 969 933.`;
 
 export const metadata = {
-  title: 'Arbovert - Arborista Praha | Rizikové kácení stromů a inventarizace dřevin',
-  description: `Arbovert - profesionální arborista Praha a Šumava. Rizikové kácení stromů, inventarizace dřevin, štěpkování dřevní hmoty, likvidace dřevního odpadu. Certifikovaní arboristé s ${getYearsSinceFounded()}+ lety zkušeností.`,
+  title: TITLE,
+  description: DESCRIPTION,
   keywords: [
-    'arbovert',
-    'arborista praha',
-    'arborista šumava',
-    'rizikové kácení stromů praha',
-    'rizikové kácení stromů šumava',
-    'rizikové kácení stromů vimperk',
-    'technika kácení stromů',
-    'kácení stromů praha',
-    'kácení stromů šumava',
-    'kácení stromů jižní čechy',
-    'kácení stromů prachatice',
-    'inventarizace dřevin',
-    'inventarizace stromů',
-    'štěpkování dřevní hmoty',
-    'štěpkování dřeva',
-    'likvidace dřevního odpadu',
-    'likvidace dřeva',
-    'likvidace dřevní hmoty',
-    'arboristika praha',
-    'arboristika šumava',
-    'arboristika střední čechy',
-    'arboristika jihočeský kraj',
-    'arboristické služby praha',
-    'arboristické služby šumava',
-    'ošetřování stromů praha',
-    'ošetřování stromů šumava',
-    'prořezávání stromů praha',
-    'péče o stromy praha',
-    'péče o stromy šumava',
-    'výsadby stromů',
+    'kácení stromů',
+    'kácení stromů Praha',
+    'kácení stromů jižní Čechy',
+    'kácení stromů Šumava',
+    'rizikové kácení stromů',
+    'prořez stromů',
+    'ošetřování stromů',
+    'arborista Praha',
+    'arborista jižní Čechy',
+    'frézování pařezů',
+    'štěpkování',
   ],
   authors: [{ name: 'Arbovert s.r.o.' }],
   robots: {
@@ -48,15 +43,14 @@ export const metadata = {
     type: 'website',
     locale: 'cs_CZ',
     siteName: 'Arbovert',
-    title: 'Arbovert - Arborista Praha | Rizikové kácení stromů a inventarizace dřevin',
-    description:
-      'Arbovert - profesionální arborista Praha a Šumava. Rizikové kácení stromů, inventarizace dřevin a stromů, štěpkování dřeva, likvidace dřevního odpadu. Technika kácení stromů.',
+    title: TITLE,
+    description: DESCRIPTION,
     images: [
       {
         url: 'https://arbovert.cz/images/welcome.jpg',
-        width: 1536,
-        height: 1536,
-        alt: 'Arboristické práce - lana a stromy',
+        width: 700,
+        height: 700,
+        alt: 'Arborista při práci v koruně stromu',
       },
     ],
   },
@@ -71,24 +65,9 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="cs">
+    <html lang="cs" className={manrope.variable}>
       <head>
-        {/* Preconnect to external domains for faster resource loading */}
         <link rel="preconnect" href="https://res.cloudinary.com" />
-        <link rel="dns-prefetch" href="https://res.cloudinary.com" />
-        {/* Preload hero LCP images for faster Largest Contentful Paint */}
-        <link
-          rel="preload"
-          as="image"
-          href="https://res.cloudinary.com/dznxs2k2a/image/upload/w_828,f_auto,q_auto/v1727335383/arbovert/background-small_fx4luw.webp"
-          media="(max-width: 649px)"
-        />
-        <link
-          rel="preload"
-          as="image"
-          href="https://res.cloudinary.com/dznxs2k2a/image/upload/w_1920,f_auto,q_auto/v1727335383/arbovert/background_ehubfy.webp"
-          media="(min-width: 650px)"
-        />
         <link rel="preconnect" href="https://www.googletagmanager.com" />
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
         <noscript
@@ -100,9 +79,12 @@ export default function RootLayout({ children }) {
       </head>
       <body>
         <Providers>
+          <JsonLd data={organizationJsonLd} />
           <NavBar />
-          <main className="flex flex-col content-between">{children}</main>
+          <main>{children}</main>
+          <ContactSection />
           <Footer />
+          <MobileCallBar />
         </Providers>
       </body>
     </html>
