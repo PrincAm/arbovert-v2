@@ -1,4 +1,5 @@
 import { serviceContent } from '../data/arbo';
+import { locations } from '../data/locations';
 import { realizations } from '../data/realizations';
 
 export const dynamic = 'force-static';
@@ -17,7 +18,7 @@ export default function sitemap() {
     '/sluzby',
     '/kontakt',
     '/gdpr',
-    '/kaceni-stromu-vimperk',
+    ...Object.keys(locations).map((slug) => `/${slug}`),
   ].map((path) => ({
     url: `${BASE_URL}${path}`,
   }));

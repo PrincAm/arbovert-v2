@@ -1,106 +1,85 @@
-import { Card } from '@heroui/react';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faUser } from '@fortawesome/free-solid-svg-icons';
-import ContactUs from '../../components/ContactUs';
-import TrustSection from '../../components/TrustSection';
-import { getYearsSinceFounded } from '../../data/company';
+import { Container, IconMail, IconPhone, IconPin, JsonLd, PageHero } from '../../components/ui';
+import Credentials from '../../components/Credentials';
+import { company, getYearsSinceFounded, offices } from '../../data/company';
+import { breadcrumbJsonLd } from '../../data/schema';
 
-const StyledContainer = ({ children, className = '', ...props }) => (
-  <div className={`flex bg-gray-50 ${className}`} {...props}>
-    {children}
-  </div>
-);
-
-const StyledIcon = ({ className = '', ...props }) => (
-  <FontAwesomeIcon
-    className={`text-3xl text-success-500 flex-shrink-0 ${className}`}
-    {...props}
-  />
-);
-
-const ContactPerson = ({ children, className = '', ...props }) => (
-  <h3
-    className={`flex items-center justify-center pt-8 pb-8 text-2xl md:text-3xl font-semibold text-foreground ${className}`}
-    {...props}
-  >
-    {children}
-  </h3>
-);
+const TITLE = 'Kontakt - Arbovert s.r.o. | Kácení stromů Praha a jižní Čechy';
+const trail = [{ name: 'Kontakt', path: '/kontakt' }];
 
 export const metadata = {
   alternates: {
     canonical: '/kontakt',
   },
-  title: 'Kontakt - Arbovert s.r.o. | Arboristické služby',
-  description: `Kontaktujte nás pro arboristické služby. Sídlo ve Vimperku, pobočka v Praze. Lukáš Kačer - certifikovaný arborista s ${getYearsSinceFounded()}+ lety zkušeností.`,
+  title: TITLE,
+  description: `Kontaktujte nás pro kácení a ošetřování stromů. Telefon ${company.phone.display}. Sídlo ve Vimperku, pobočka v Praze. Lukáš Kačer, certifikovaný arborista s ${getYearsSinceFounded()}+ lety zkušeností.`,
   openGraph: {
-    title: 'Kontakt - Arbovert s.r.o. | Arboristické služby',
+    title: TITLE,
     description:
-      'Kontaktujte nás pro arboristické služby. Sídlo ve Vimperku, pobočka v Praze. Lukáš Kačer - certifikovaný arborista.',
+      'Kontaktujte nás pro kácení a ošetřování stromů. Sídlo ve Vimperku, pobočka v Praze. Lukáš Kačer, certifikovaný arborista.',
     images: [
       {
         url: 'https://arbovert.cz/images/aboutUs.jpg',
-        width: 800,
-        height: 600,
+        width: 1144,
+        height: 1144,
         alt: 'Kontakt Arbovert',
       },
     ],
   },
 };
 
+const cardClass = 'rounded-2xl border border-stone-200 bg-white p-6';
+const cardLabel = 'text-sm font-bold uppercase tracking-[0.12em] text-emerald-700';
+
 export default function Contact() {
   return (
     <>
-      <StyledContainer>
-        <div className="max-w-screen-lg mx-auto w-full pt-8 md:pt-20 pb-12 md:pb-20 px-4 md:px-6">
-          <h1 className="leading-tight text-4xl md:text-6xl font-bold text-foreground mb-12">
-            Kontakt
-          </h1>
-          <Card className="p-12 md:p-16 mb-10 shadow-none border-2 border-default-200 rounded-2xl">
-            <ContactPerson>
-              <StyledIcon icon={faUser} />
-              Lukáš Kačer
-            </ContactPerson>
-            <div className="grid grid-cols-12 gap-8 md:gap-10">
-              <div className="col-span-12 md:col-span-4 flex flex-col">
-                <h3 className="text-xl md:text-2xl font-semibold mb-4 text-foreground">
-                  Sídlo firmy
-                </h3>
-                <p className="text-lg text-default-600 leading-relaxed">
-                  Arbovert s.r.o. <br />
-                  Pasovská 84/37 <br />
-                  Vimperk, 38501
-                </p>
+      <JsonLd data={breadcrumbJsonLd(trail)} />
+      <PageHero
+        trail={trail}
+        title="Kontakt"
+        lead={`${company.contactPerson}, certifikovaný arborista. Zavolejte, napište nebo pošlete nezávaznou poptávku.`}
+      />
+      <section className="bg-paper py-12 md:py-16">
+        <Container>
+          <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
+            <a href={company.phone.href} className={`${cardClass} hover:border-emerald-600`}>
+              <p className={cardLabel}>Telefon</p>
+              <p className="mt-2 flex items-center gap-3 text-2xl font-extrabold text-forest-900 md:text-3xl">
+                <IconPhone className="h-6 w-6 text-emerald-700" />
+                {company.phone.international}
+              </p>
+              <p className="mt-2 text-stone-600">Po až pá 8:00 až 17:00</p>
+            </a>
+            <a href={`mailto:${company.email}`} className={`${cardClass} hover:border-emerald-600`}>
+              <p className={cardLabel}>E-mail</p>
+              <p className="mt-2 flex items-center gap-3 text-2xl font-extrabold text-forest-900 md:text-3xl">
+                <IconMail className="h-6 w-6 text-emerald-700" />
+                {company.email}
+              </p>
+              <p className="mt-2 text-stone-600">Odpovíme do příštího pracovního dne</p>
+            </a>
+            {Object.values(offices).map((office) => (
+              <div key={office.city} className={cardClass}>
+                <h2 className={cardLabel}>{office.label}</h2>
+                <address className="mt-2 flex items-start gap-3 text-lg not-italic leading-relaxed text-stone-700">
+                  <IconPin className="mt-1 h-5 w-5 text-emerald-700" />
+                  <span>
+                    {company.name}
+                    <br />
+                    {office.street}
+                    <br />
+                    {office.postalCode} {office.city}
+                  </span>
+                </address>
               </div>
-              <div className="col-span-12 md:col-span-4 flex flex-col">
-                <h3 className="text-xl md:text-2xl font-semibold mb-4 text-foreground">
-                  Pobočka
-                </h3>
-                <p className="text-lg text-default-600 leading-relaxed">
-                  Jirsíkova 484/6 <br />
-                  Praha 8, 180 00
-                </p>
-              </div>
-              <div className="col-span-12 md:col-span-4 flex flex-col">
-                <h3 className="text-xl md:text-2xl font-semibold mb-4 text-foreground">
-                  IČO
-                </h3>
-                <p className="text-lg text-default-600 leading-relaxed">
-                  02059690
-                </p>
-                <h3 className="text-xl md:text-2xl font-semibold mb-4 mt-6 text-foreground">
-                  DIČ
-                </h3>
-                <p className="text-lg text-default-600 leading-relaxed">
-                  CZ02059690
-                </p>
-              </div>
-            </div>
-            <ContactUs />
-          </Card>
-        </div>
-      </StyledContainer>
-      <TrustSection />
+            ))}
+          </div>
+          <p className="mt-6 text-stone-600">
+            {company.name}, IČO {company.ico}, DIČ {company.dic}
+          </p>
+          <Credentials className="mt-8 md:max-w-2xl" />
+        </Container>
+      </section>
     </>
   );
 }

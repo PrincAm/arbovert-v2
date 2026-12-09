@@ -1,60 +1,70 @@
 @import 'tailwindcss';
 @import '@heroui/styles';
 
+@theme {
+  --font-sans:
+    var(--font-manrope), ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+
+  /* Brand colors sampled from public/images/arbovert-logo.svg */
+  --color-forest-950: #011d17;
+  --color-forest-900: #023026;
+  --color-forest-800: #06402f;
+  --color-forest-700: #0b5540;
+  --color-brand-teal: #3d9690;
+  --color-brand-lime: #b6d055;
+  --color-paper: #f6f5ef;
+}
+
 :root {
-  /* Dark Forest/Olive Green Theme Colors (from envelope icon) */
-  /* Success - Primary dark muted forest green */
   --success: oklch(0.42 0.1 135);
   --success-foreground: oklch(0.98 0 0);
-
-  /* Accent - Slightly lighter dark green */
   --accent: oklch(0.48 0.12 135);
   --accent-foreground: oklch(0.98 0 0);
-
-  /* Link color - Use accent for consistency */
   --link: var(--accent);
 }
 
-body {
-  min-height: 100dvh;
-}
+@layer base {
+  html {
+    scroll-padding-top: 88px;
+  }
 
-html,
-body {
-  padding: 0;
-  margin: 0;
-  overflow-x: hidden;
-  font-family:
-    -apple-system,
-    BlinkMacSystemFont,
-    Segoe UI,
-    Roboto,
-    Oxygen,
-    Ubuntu,
-    Cantarell,
-    Fira Sans,
-    Droid Sans,
-    Helvetica Neue,
-    sans-serif;
-}
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
 
-a {
-  color: var(--link, var(--accent));
-  text-decoration: none;
-}
+  body {
+    min-height: 100dvh;
+    margin: 0;
+    overflow-x: clip;
+    font-family: var(--font-sans);
+    color: var(--color-stone-900);
+    background: white;
+    -webkit-font-smoothing: antialiased;
+  }
 
-a:hover {
-  color: var(--accent-hover, var(--accent));
-}
+  a {
+    color: var(--link);
+    text-decoration: none;
+  }
 
-* {
-  box-sizing: border-box;
+  h1,
+  h2,
+  h3 {
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+
+  summary::-webkit-details-marker {
+    display: none;
+  }
 }
 
 @keyframes fade-up {
   from {
     opacity: 0;
-    transform: translateY(20px);
+    transform: translateY(16px);
   }
   to {
     opacity: 1;
@@ -62,23 +72,8 @@ a:hover {
   }
 }
 
-.animate-fade-up {
-  animation: fade-up 0.8s ease-out both;
-}
-
-@keyframes scroll-left {
-  from {
-    transform: translateX(0);
+@media (prefers-reduced-motion: no-preference) {
+  .animate-fade-up {
+    animation: fade-up 0.7s ease-out both;
   }
-  to {
-    transform: translateX(-50%);
-  }
-}
-
-.marquee-track {
-  animation: scroll-left 25s linear infinite;
-}
-
-.marquee-container:hover .marquee-track {
-  animation-play-state: paused;
 }

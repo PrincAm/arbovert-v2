@@ -1,122 +1,102 @@
-import { Link } from '@heroui/react';
 import Image from 'next/image';
 import NextLink from 'next/link';
-import { faPhone, faEnvelope } from '@fortawesome/free-solid-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { company, offices } from '../data/company';
+import { serviceContent } from '../data/arbo';
+import { locations } from '../data/locations';
+import { Container, IconMail, IconPhone } from '../components/ui';
 
-const StyledIcon = ({ className = '', ...props }) => (
-  <FontAwesomeIcon className={`mr-2 w-5 h-5 ${className}`} {...props} />
-);
+const FooterLink = ({ href, external = false, children }) => {
+  const className = 'text-sm text-white/70 hover:text-white';
+  return external ? (
+    <a href={href} target="_blank" rel="noopener" className={className}>
+      {children}
+    </a>
+  ) : (
+    <NextLink href={href} className={className}>
+      {children}
+    </NextLink>
+  );
+};
 
-const FooterLink = ({ href, children }) => (
-  <NextLink
-    href={href}
-    className="text-default-600 hover:text-success-600 transition-colors text-sm"
-  >
-    {children}
-  </NextLink>
+const FooterColumn = ({ title, children }) => (
+  <div>
+    <h3 className="mb-4 text-sm font-bold uppercase tracking-[0.12em] text-brand-lime">{title}</h3>
+    <div className="flex flex-col gap-2.5">{children}</div>
+  </div>
 );
 
 const Footer = () => (
-  <footer className="bg-gray-100">
-    <div className="max-w-screen-lg mx-auto px-4 py-12">
-      <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
-        {/* Logo & Contact */}
-        <div className="flex flex-col items-center md:items-start">
+  <footer className="bg-forest-950 pb-24 text-white md:pb-0">
+    <Container className="py-14">
+      <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-[1.3fr_1fr_1fr_1fr]">
+        <div>
           <Image
             src="/images/arbovert-logo-cropped.svg"
-            width={80}
-            height={80}
-            alt="Arbovert logo - arboristika Praha a Šumava"
+            width={64}
+            height={64}
+            alt="Arbovert"
+            className="rounded-xl bg-white p-2"
           />
-          <div className="mt-4 space-y-2">
-            <Link
-              href="tel:+420739969933"
-              className="text-default-700 hover:text-success-600 flex items-center text-sm"
-            >
-              <StyledIcon icon={faPhone} /> +420 739 969 933
-            </Link>
-            <Link
-              href="mailto:info@arbovert.cz"
-              className="text-default-700 hover:text-success-600 flex items-center text-sm"
-            >
-              <StyledIcon icon={faEnvelope} /> info@arbovert.cz
-            </Link>
+          <p className="mt-4 max-w-xs text-sm leading-relaxed text-white/70">
+            Kácení stromů a arboristika v Praze, středních a jižních Čechách. Certifikovaní arboristé od roku 2011.
+          </p>
+          <div className="mt-5 flex flex-col gap-2">
+            <a href={company.phone.href} className="flex items-center gap-2.5 text-lg font-extrabold text-white hover:text-brand-lime">
+              <IconPhone className="h-5 w-5 text-brand-lime" />
+              {company.phone.international}
+            </a>
+            <a href={`mailto:${company.email}`} className="flex items-center gap-2.5 text-sm text-white/80 hover:text-white">
+              <IconMail className="h-5 w-5 text-brand-lime" />
+              {company.email}
+            </a>
+          </div>
+          <div className="mt-6 grid grid-cols-2 gap-4 text-sm text-white/70">
+            {Object.values(offices).map((office) => (
+              <address key={office.city} className="not-italic leading-relaxed">
+                <span className="block font-bold text-white">{office.label}</span>
+                {office.street}
+                <br />
+                {office.postalCode} {office.city}
+              </address>
+            ))}
           </div>
         </div>
 
-        {/* Služby Praha */}
-        <div className="text-center md:text-left">
-          <h3 className="text-base font-semibold text-foreground mb-4">
-            Kácení stromů Praha
-          </h3>
-          <nav className="flex flex-col space-y-2">
-            <FooterLink href="/sluzby/rizikove-kaceni-stromu">
-              Rizikové kácení stromů Praha
+        <FooterColumn title="Služby">
+          {Object.entries(serviceContent).map(([slug, service]) => (
+            <FooterLink key={slug} href={`/sluzby/${slug}`}>
+              {service.title}
             </FooterLink>
-            <FooterLink href="/sluzby/odborne-osetrovani-stromu">
-              Ošetřování stromů Praha
-            </FooterLink>
-            <FooterLink href="/sluzby/likvidace-drevni-hmoty">
-              Frézování pařezů Praha
-            </FooterLink>
-            <FooterLink href="/sluzby/zajistovani-stromu">
-              Stabilizace stromů Praha
-            </FooterLink>
-          </nav>
-        </div>
+          ))}
+        </FooterColumn>
 
-        {/* Služby Šumava */}
-        <div className="text-center md:text-left">
-          <h3 className="text-base font-semibold text-foreground mb-4">
-            Arboristika Jižní Čechy
-          </h3>
-          <nav className="flex flex-col space-y-2">
-            <FooterLink href="/kaceni-stromu-vimperk">
-              Kácení stromů Vimperk
+        <FooterColumn title="Kde působíme">
+          {Object.entries(locations).map(([slug, location]) => (
+            <FooterLink key={slug} href={`/${slug}`}>
+              {location.breadcrumb}
             </FooterLink>
-            <FooterLink href="/sluzby/rizikove-kaceni-stromu">
-              Kácení stromů Šumava
-            </FooterLink>
-            <FooterLink href="/sluzby/odborne-osetrovani-stromu">
-              Arboristika jižní Čechy
-            </FooterLink>
-            <FooterLink href="/sluzby/vysadba-stromu-a-povysadbova-pece">
-              Výsadba stromů Šumava
-            </FooterLink>
-            <FooterLink href="/sluzby/inventarizace-drevin">
-              Inventarizace dřevin
-            </FooterLink>
-            <FooterLink href="/sluzby/prorezavani-ovocnych-stromu">
-              Prořezávání ovocných stromů
-            </FooterLink>
-          </nav>
-        </div>
+          ))}
+          <FooterLink href="/realizace">Realizace prací</FooterLink>
+        </FooterColumn>
 
-        {/* O firmě */}
-        <div className="text-center md:text-left">
-          <h3 className="text-base font-semibold text-foreground mb-4">
-            Arbovert s.r.o.
-          </h3>
-          <nav className="flex flex-col space-y-2">
-            <FooterLink href="/o-nas">O nás</FooterLink>
-            <FooterLink href="/realizace">Realizace prací</FooterLink>
-            <FooterLink href="/sluzby">Všechny služby</FooterLink>
-            <FooterLink href="/kontakt">Kontakt</FooterLink>
-            <FooterLink href="/gdpr">Ochrana osobních údajů</FooterLink>
-          </nav>
-        </div>
+        <FooterColumn title={company.name}>
+          <FooterLink href="/o-nas">O nás</FooterLink>
+          <FooterLink href="/sluzby">Všechny služby</FooterLink>
+          <FooterLink href="/kontakt">Kontakt</FooterLink>
+          <FooterLink href="/gdpr">Ochrana osobních údajů</FooterLink>
+          <FooterLink href={company.heightWorksUrl} external>
+            Výškové práce
+          </FooterLink>
+          <FooterLink href={company.facebook} external>
+            Facebook
+          </FooterLink>
+        </FooterColumn>
       </div>
 
-      {/* Bottom bar */}
-      <div className="mt-10 pt-6 border-t border-default-200 text-center">
-        <p className="text-xs text-default-500">
-          © {new Date().getFullYear()} Arbovert s.r.o. - Profesionální kácení
-          stromů a arboristika v Praze a na Šumavě. Certifikovaní arboristé od
-          roku 2011.
-        </p>
+      <div className="mt-12 border-t border-white/10 pt-6 text-xs text-white/50">
+        © {new Date().getFullYear()} {company.name}, IČO {company.ico}. Kácení stromů a arboristika v Praze, středních a jižních Čechách.
       </div>
-    </div>
+    </Container>
   </footer>
 );
 

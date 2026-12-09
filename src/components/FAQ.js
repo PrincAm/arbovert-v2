@@ -1,38 +1,23 @@
-"use client";
+import { faqItems } from '../data/faq';
+import { Container, IconChevron, SectionHeading } from './ui';
 
-import { Accordion } from "@heroui/react";
-import FadeIn from "./FadeIn";
-import { faqItems } from "../data/faq";
-
-export default function FAQ() {
-  return (
-    <div className="bg-white py-16 md:py-20">
-      <div className="max-w-screen-lg mx-auto w-full px-6">
-        <FadeIn>
-          <h2 className="text-3xl md:text-5xl font-bold text-center mb-10">
-            Často kladené otázky
-          </h2>
-          <Accordion>
-            {faqItems.map((item, index) => (
-              <Accordion.Item key={index}>
-                <Accordion.Heading>
-                  <Accordion.Trigger className="text-lg md:text-xl">
-                    {item.question}
-                    <Accordion.Indicator />
-                  </Accordion.Trigger>
-                </Accordion.Heading>
-                <Accordion.Panel>
-                  <Accordion.Body>
-                    <p className="text-base md:text-lg text-gray-600 leading-relaxed">
-                      {item.answer}
-                    </p>
-                  </Accordion.Body>
-                </Accordion.Panel>
-              </Accordion.Item>
-            ))}
-          </Accordion>
-        </FadeIn>
+const FAQ = ({ items = faqItems, title = 'Časté otázky ke kácení stromů' }) => (
+  <section className="bg-white py-16 md:py-24">
+    <Container className="max-w-4xl!">
+      <SectionHeading center eyebrow="Poradna" title={title} />
+      <div className="mt-10 divide-y divide-stone-200 border-y border-stone-200">
+        {items.map((item) => (
+          <details key={item.question} className="group">
+            <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-5 text-lg font-bold text-forest-900 hover:text-emerald-700">
+              <h3 className="text-lg font-bold">{item.question}</h3>
+              <IconChevron className="h-5 w-5 transition-transform group-open:rotate-180" />
+            </summary>
+            <p className="pb-6 pr-8 text-base leading-relaxed text-stone-600 md:text-[17px]">{item.answer}</p>
+          </details>
+        ))}
       </div>
-    </div>
-  );
-}
+    </Container>
+  </section>
+);
+
+export default FAQ;
