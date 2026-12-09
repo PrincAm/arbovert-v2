@@ -2,6 +2,71 @@ export const realizations = [
   // === ACTIVE REALIZATIONS (sorted newest first) ===
 
   {
+    id: 20,
+    slug: 'osetreni-aleje-dubu-zamek-kratochvile',
+    title: 'Ošetření aleje dubů - Zámek Kratochvíle',
+    location: 'Zámek Kratochvíle',
+    date: '2026-10-28',
+    services: ['odborne-osetrovani-stromu'],
+    excerpt:
+      'Odborné ošetření vzrostlých dubů v aleji renesančního zámku Kratochvíle. Zdravotní řez a odstranění suchých větví pomocí stromolezecké techniky.',
+    content: `
+      <p>Na podzim 2026 jsme ošetřili alej vzrostlých dubů v areálu zámku Kratochvíle u Netolic. Renesanční letohrádek, který si nechal postavit Vilém z Rožmberka, obklopuje rozlehlý areál a staré duby k jeho okolí neodmyslitelně patří.</p>
+      <p>Na stromech jsme provedli zdravotní řez. Odstranili jsme suché, poškozené a nevhodně rostoucí větve, které by mohly ohrozit návštěvníky areálu. Řezy jsme vedli šetrně, aby se rány co nejlépe zacelily a stromy nebyly zbytečně oslabeny.</p>
+      <p>Práce probíhala pomocí stromolezecké techniky, díky které jsme se bezpečně dostali do všech částí rozložitých korun. Alej si tak zachovala svůj přirozený vzhled a zároveň je bezpečná i pro další roky.</p>
+    `,
+    imageSrc: '/images/realizace/duby-zamek-kratochvile/kratochvile-1.webp',
+    gallery: [
+      '/images/realizace/duby-zamek-kratochvile/kratochvile-1.webp',
+      '/images/realizace/duby-zamek-kratochvile/kratochvile-2.webp',
+      '/images/realizace/duby-zamek-kratochvile/kratochvile-3.webp',
+      '/images/realizace/duby-zamek-kratochvile/kratochvile-4.webp',
+    ],
+  },
+  {
+    id: 19,
+    slug: 'podzimni-osetreni-lipy-zamek-kozel',
+    title: 'Podzimní ošetření lípy - Zámek Kozel',
+    location: 'Zámek Kozel',
+    date: '2026-10-21',
+    services: ['odborne-osetrovani-stromu'],
+    excerpt:
+      'Ošetření další vzrostlé lípy v parku zámku Kozel. Zdravotní řez koruny a odstranění suchých a poškozených větví.',
+    content: `
+      <p>Na podzim 2026 jsme se vrátili na zámek Kozel, kde jsme už v červnu ošetřovali lípu u zámeckých budov. Tentokrát šlo o další vzrostlou lípu v zalesněné části zámeckého parku.</p>
+      <p>Provedli jsme zdravotní řez koruny, při kterém jsme odstranili suché a poškozené větve. Zásah snížil riziko pádu větví na parkové cesty a zároveň stromu ulehčil, aby mohl dál zdravě růst.</p>
+      <p>Pravidelná péče o staré stromy v zámeckých parcích prodlužuje jejich život a zajišťuje bezpečnost návštěvníků. Děkujeme za opakovanou důvěru.</p>
+    `,
+    imageSrc: '/images/realizace/lipa-zamek-kozel-podzim/kozel-podzim-1.webp',
+    gallery: [
+      '/images/realizace/lipa-zamek-kozel-podzim/kozel-podzim-1.webp',
+      '/images/realizace/lipa-zamek-kozel-podzim/kozel-podzim-2.webp',
+    ],
+  },
+  {
+    id: 18,
+    slug: 'osetreni-topolu-bileho-lazne-tousen',
+    title: 'Ošetření topolu bílého - Lázně Toušeň',
+    location: 'Lázně Toušeň',
+    date: '2026-07-22',
+    services: ['odborne-osetrovani-stromu'],
+    excerpt:
+      'Ošetření vzrostlého topolu bílého u dětského hřiště v Lázních Toušeň. Odstranění zlomených a suchých větví a odlehčení koruny.',
+    content: `
+      <p>V létě 2026 jsme se vrátili do Lázní Toušeň, kde jsme v březnu pečovali o místní lípy. Tentokrát jsme ošetřili vzrostlý topol bílý, který roste přímo u dětského hřiště.</p>
+      <p>Topoly mají křehké dřevo a jejich větve se při větru nebo pod tíhou olistění snadno lámou. V koruně tohoto stromu se nacházely zlomené a suché větve, které nad hřištěm představovaly reálné riziko. Pomocí stromolezecké techniky jsme je odstranili a korunu odlehčili, aby byla méně náchylná k dalším zlomům.</p>
+      <p>Při práci v koruně jsme zkontrolovali také rozvětvení hlavních kmenů. Topol zůstal zachován jako výrazný prvek parku a hřiště je opět bezpečné pro děti i rodiče.</p>
+    `,
+    imageSrc: '/images/realizace/topol-lazne-tousen/topol-tousen-1.webp',
+    gallery: [
+      '/images/realizace/topol-lazne-tousen/topol-tousen-1.webp',
+      '/images/realizace/topol-lazne-tousen/topol-tousen-2.webp',
+      '/images/realizace/topol-lazne-tousen/topol-tousen-3.webp',
+      '/images/realizace/topol-lazne-tousen/topol-tousen-4.webp',
+      '/images/realizace/topol-lazne-tousen/topol-tousen-5.webp',
+    ],
+  },
+  {
     id: 17,
     slug: 'osetreni-lipy-zamek-kozel',
     title: 'Ošetření lípy - Zámek Kozel',
