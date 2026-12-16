@@ -33,7 +33,7 @@ export const serviceContent = {
       {
         heading: 'Potřebujete povolení ke kácení?',
         paragraphs: [
-          'Povolení ke kácení je podle zákona č. 114/1992 Sb. nutné u stromů s obvodem kmene nad 80 cm měřeným ve výšce 130 cm nad zemí. Žádost se podává na odbor životního prostředí místního úřadu. Výjimkou jsou ovocné dřeviny na zahradách v zastavěném území a případy bezprostředního ohrožení života či majetku — i tehdy je ale třeba kácení do 15 dnů oznámit úřadu. S posouzením i formalitami vám rádi poradíme.',
+          'Povolení ke kácení je podle zákona č. 114/1992 Sb. a vyhlášky č. 189/2013 Sb. nutné u stromů s obvodem kmene nad 80 cm měřeným ve výšce 130 cm nad zemí. Žádost se podává na obecní úřad, na jehož území strom roste, v Praze na úřad městské části. Výjimkou jsou ovocné dřeviny na pozemcích v zastavěném území evidovaných jako zahrada nebo jako zastavěná plocha a nádvoří. Bez povolení lze kácet také strom, jehož stav zřejmě a bezprostředně ohrožuje život nebo zdraví nebo hrozí škoda značného rozsahu. Takové kácení je ale nutné do 15 dnů oznámit úřadu. S posouzením i formalitami vám rádi poradíme.',
         ],
       },
       {

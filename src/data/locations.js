@@ -1,7 +1,7 @@
 const PERMIT_BASE =
-  'Povolení ke kácení je podle zákona č. 114/1992 Sb. potřeba u stromů s obvodem kmene nad 80 cm měřeným ve výšce 130 cm nad zemí.';
+  'Povolení ke kácení je podle zákona č. 114/1992 Sb. a vyhlášky č. 189/2013 Sb. potřeba u stromů s obvodem kmene nad 80 cm měřeným ve výšce 130 cm nad zemí. U menších stromů je potřeba, pokud rostou ve stromořadí, ve významném krajinném prvku nebo jako náhradní výsadba.';
 const PERMIT_EXCEPTIONS =
-  'Povolení není třeba u ovocných dřevin rostoucích na pozemcích v zastavěném území, které jsou v katastru nemovitostí evidované jako zahrada. Bez povolení lze kácet také při bezprostředním ohrožení života nebo majetku, takové kácení je ale nutné do 15 dnů oznámit úřadu. Kácí se zpravidla v období vegetačního klidu. S posouzením stromu i s podklady pro žádost vám poradíme.';
+  'Povolení není třeba u ovocných dřevin rostoucích na pozemcích v zastavěném území, které jsou v katastru nemovitostí evidované jako zahrada nebo jako zastavěná plocha a nádvoří. Bez povolení lze kácet také strom, jehož stav zřejmě a bezprostředně ohrožuje život nebo zdraví nebo hrozí škoda značného rozsahu. Takové kácení je ale nutné do 15 dnů oznámit úřadu. Kácí se zpravidla v období vegetačního klidu. S posouzením stromu i s podklady pro žádost vám poradíme.';
 
 const QUOTE_FAQ = {
   question: 'Jak rychle dostanu cenovou nabídku?',
@@ -159,7 +159,7 @@ export const locations = {
       {
         heading: 'Povolení ke kácení stromu',
         paragraphs: [
-          `${PERMIT_BASE} Žádost se podává na obecní nebo městský úřad, na jehož území strom roste.`,
+          `${PERMIT_BASE} Žádost se podává na obecní nebo městský úřad, na jehož území strom roste. Na území Národního parku Šumava rozhoduje Správa Národního parku Šumava.`,
           PERMIT_EXCEPTIONS,
         ],
       },
