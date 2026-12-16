@@ -2,7 +2,7 @@ export const faqItems = [
   {
     question: "Kdy je potřeba povolení ke kácení stromu na vlastní zahradě?",
     answer:
-      "Povolení ke kácení je podle zákona č. 114/1992 Sb. nutné u stromů s obvodem kmene nad 80 cm měřeným ve výšce 130 cm nad zemí. Žádost se podává na odbor životního prostředí místního úřadu. Bez povolení lze kácet stromy s menším obvodem, ovocné dřeviny rostoucí na pozemcích v zastavěném území evidovaných v katastru nemovitostí jako druh pozemku zahrada, a dále v případě bezprostředního ohrožení života či majetku — i tehdy je ale třeba kácení do 15 dnů oznámit úřadu. Doporučujeme si před jakýmkoli zásahem ověřit podmínky na místním úřadě, protože obce mohou mít přísnější vyhlášky.",
+      "Povolení ke kácení je podle zákona č. 114/1992 Sb. a vyhlášky č. 189/2013 Sb. nutné u stromů s obvodem kmene nad 80 cm měřeným ve výšce 130 cm nad zemí. U menších stromů je potřeba, pokud rostou ve stromořadí, ve významném krajinném prvku nebo jako náhradní výsadba. Žádost se podává na obecní úřad, na jehož území strom roste, v Praze na úřad městské části. Bez povolení lze kácet ovocné dřeviny na pozemcích v zastavěném území evidovaných v katastru nemovitostí jako zahrada nebo jako zastavěná plocha a nádvoří. Bez povolení lze kácet také strom, jehož stav zřejmě a bezprostředně ohrožuje život nebo zdraví nebo hrozí škoda značného rozsahu. Takové kácení je ale nutné do 15 dnů oznámit úřadu.",
   },
   {
     question: "Jak poznat, že je strom nebezpečný a hrozí jeho pád?",
