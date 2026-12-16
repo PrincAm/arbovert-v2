@@ -1,0 +1,59 @@
+{
+  "domain": "arbovert.cz",
+  "locations": {
+    "praha": { "label": "Praha", "coordinate": "50.0755,14.4378" },
+    "vimperk": { "label": "Vimperk", "coordinate": "49.0526,13.7829" },
+    "prachatice": { "label": "Prachatice", "coordinate": "49.0127,13.9975" },
+    "ceske-budejovice": { "label": "České Budějovice", "coordinate": "48.9745,14.4743" },
+    "strakonice": { "label": "Strakonice", "coordinate": "49.2615,13.9024" },
+    "pisek": { "label": "Písek", "coordinate": "49.3088,14.1475" },
+    "cesky-krumlov": { "label": "Český Krumlov", "coordinate": "48.8127,14.3175" }
+  },
+  "keywords": [
+    { "keyword": "kácení stromů Praha", "location": "praha", "cluster": "praha" },
+    { "keyword": "kácení stromů v Praze", "location": "praha", "cluster": "praha" },
+    { "keyword": "rizikové kácení stromů Praha", "location": "praha", "cluster": "praha" },
+    { "keyword": "arborista Praha", "location": "praha", "cluster": "praha" },
+    { "keyword": "prořez stromů Praha", "location": "praha", "cluster": "praha" },
+    { "keyword": "frézování pařezů Praha", "location": "praha", "cluster": "praha" },
+
+    { "keyword": "kácení stromů jižní Čechy", "location": "ceske-budejovice", "cluster": "jih" },
+    { "keyword": "rizikové kácení stromů jižní Čechy", "location": "ceske-budejovice", "cluster": "jih" },
+    { "keyword": "kácení stromů v jižních Čechách", "location": "ceske-budejovice", "cluster": "jih" },
+    { "keyword": "kácení stromů Šumava", "location": "vimperk", "cluster": "jih" },
+    { "keyword": "kácení stromů na Šumavě", "location": "vimperk", "cluster": "jih" },
+    { "keyword": "kácení stromů Vimperk", "location": "vimperk", "cluster": "jih" },
+    { "keyword": "kácení stromů Prachatice", "location": "prachatice", "cluster": "jih" },
+    { "keyword": "rizikové kácení stromů Prachatice", "location": "prachatice", "cluster": "jih" },
+    { "keyword": "kácení stromů České Budějovice", "location": "ceske-budejovice", "cluster": "jih" },
+    { "keyword": "arborista České Budějovice", "location": "ceske-budejovice", "cluster": "jih" },
+    { "keyword": "kácení stromů Strakonice", "location": "strakonice", "cluster": "jih" },
+    { "keyword": "kácení stromů Písek", "location": "pisek", "cluster": "jih" },
+    { "keyword": "kácení stromů Český Krumlov", "location": "cesky-krumlov", "cluster": "jih" },
+    { "keyword": "frézování pařezů jižní Čechy", "location": "ceske-budejovice", "cluster": "jih" },
+    { "keyword": "kácení stromů", "location": "vimperk", "cluster": "jih" },
+    { "keyword": "kácení stromů", "location": "prachatice", "cluster": "jih" },
+    { "keyword": "kácení stromů", "location": "ceske-budejovice", "cluster": "jih" },
+    { "keyword": "rizikové kácení stromů", "location": "vimperk", "cluster": "jih" },
+    { "keyword": "frézování pařezů", "location": "ceske-budejovice", "cluster": "jih" },
+
+    { "keyword": "kácení stromů cena", "location": "praha", "cluster": "cena" },
+    { "keyword": "kácení stromů ceník", "location": "praha", "cluster": "cena" },
+    { "keyword": "rizikové kácení stromů cena", "location": "praha", "cluster": "cena" },
+
+    { "keyword": "frézování pařezů", "location": "praha", "cluster": "frezovani" },
+    { "keyword": "frézování pařezů ceník", "location": "praha", "cluster": "frezovani" },
+    { "keyword": "odstranění pařezů", "location": "praha", "cluster": "frezovani" },
+
+    { "keyword": "povolení ke kácení stromů", "location": "praha", "cluster": "povoleni" },
+    { "keyword": "kácení stromů bez povolení", "location": "praha", "cluster": "povoleni" },
+    { "keyword": "žádost o kácení stromů", "location": "praha", "cluster": "povoleni" },
+    { "keyword": "kdy se mohou kácet stromy", "location": "praha", "cluster": "povoleni" },
+
+    { "keyword": "kácení stromů", "location": "praha", "cluster": "obecne" },
+    { "keyword": "rizikové kácení stromů", "location": "praha", "cluster": "obecne" },
+    { "keyword": "prořez stromů", "location": "praha", "cluster": "obecne" },
+    { "keyword": "ořez stromů", "location": "praha", "cluster": "obecne" },
+    { "keyword": "kácení stromů na zahradě", "location": "praha", "cluster": "obecne" }
+  ]
+}
