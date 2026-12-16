@@ -7,7 +7,7 @@ You run once a week, after the `SEO weekly` workflow (`.github/workflows/seo-wee
 - Compare 28-day windows only. `reports/latest.md` already compares the newest snapshot with the one about 28 days older. Weekly movement on low-volume queries is noise. Ignore a Search Console change for a query with fewer than 20 impressions in either window.
 - Never invent facts, prices, reviews, ratings, or certifications in site copy. Use only facts already in `src/data/`.
 - Never edit the contact data in `src/data/company.js`.
-- If any source in the newest snapshot or the baseline snapshot is skipped, stop. Report which source and its reason, and make no site change, post, or message that week.
+- If a source is skipped in the newest or the baseline snapshot, name it and its reason at the top of the note, and base the findings only on the sources that ran. Make no site change unless both snapshots have Search Console data. The Google Business Profile drafts in step 4 do not depend on either source.
 - If the report has no baseline snapshot, write the findings note and stop.
 
 ## 1. Read the data
