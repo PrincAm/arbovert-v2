@@ -125,14 +125,15 @@ function searchConsoleSource(env, config, date) {
   if (!env.GSC_SERVICE_ACCOUNT_JSON)
     return { skipped: 'GSC_SERVICE_ACCOUNT_JSON is not set' };
   const account = parseServiceAccount(env.GSC_SERVICE_ACCOUNT_JSON);
+  const siteOverride = env.GSC_SITE_URL;
   const candidates = [
     `sc-domain:${config.domain}`,
     `https://${config.domain}/`,
   ];
   const end = addDays(date, -3);
   const window = { start: addDays(end, -27), end };
-  const property = env.GSC_SITE_URL
-    ? `${env.GSC_SITE_URL} (GSC_SITE_URL)`
+  const property = siteOverride
+    ? `${siteOverride} (GSC_SITE_URL)`
     : `${candidates.join(' or ')} from the sites list`;
 
   return {
@@ -141,8 +142,8 @@ function searchConsoleSource(env, config, date) {
       const token = 'access-token';
       return [
         tokenRequest(account),
-        ...(env.GSC_SITE_URL ? [] : [sitesRequest(token)]),
-        ...queryRequests(token, env.GSC_SITE_URL || candidates[0], window),
+        ...(siteOverride ? [] : [sitesRequest(token)]),
+        ...queryRequests(token, siteOverride || candidates[0], window),
       ];
     },
     async collect() {
@@ -153,7 +154,7 @@ function searchConsoleSource(env, config, date) {
         );
       }
       const site =
-        env.GSC_SITE_URL ||
+        siteOverride ||
         pickSite(
           await send(sitesRequest(auth.access_token)),
           candidates,
