@@ -24,6 +24,12 @@ const pages = walk(OUT)
   .map((file) => path.relative(OUT, file))
   .filter((file) => !SKIP.has(file));
 
+const disallowed = fs
+  .readFileSync(path.join(OUT, 'robots.txt'), 'utf8')
+  .split('\n')
+  .map((line) => line.match(/^Disallow:\s*(\S+)/)?.[1])
+  .filter(Boolean);
+
 const titles = new Map();
 
 for (const page of pages) {
@@ -52,6 +58,10 @@ for (const page of pages) {
 
   for (const href of new Set(all(/href="(\/[^"]*)"/g))) {
     if (!href.startsWith('/_next/') && !exists(href)) fail(page, `broken internal link ${href}`);
+  }
+  for (const asset of new Set(all(/(?:src|href)="(\/[^"]+\.(?:css|js|woff2|jpe?g|png|webp|svg))"/g))) {
+    const rule = disallowed.find((prefix) => asset.startsWith(prefix));
+    if (rule) fail(page, `robots.txt Disallow ${rule} blocks ${asset}`);
   }
   for (const src of new Set(all(/src="(\/images\/[^"]*)"/g))) {
     if (!exists(src)) fail(page, `missing image ${src}`);
