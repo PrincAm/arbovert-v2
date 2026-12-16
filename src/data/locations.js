@@ -200,6 +200,83 @@ export const locations = {
     ],
   },
 
+  'kaceni-stromu-prachatice': {
+    name: 'Prachatice',
+    office: 'vimperk',
+    h1: 'Kácení stromů Prachatice',
+    breadcrumb: 'Kácení stromů Prachatice',
+    linkText: 'kácení stromů v Prachaticích',
+    seoTitle: 'Kácení stromů Prachatice – rizikové kácení, prořez | Arbovert',
+    seoDescription:
+      'Rizikové kácení, prořez a ošetřování stromů v Prachaticích a na Prachaticku. Certifikovaní arboristé (ETW) z Vimperka. Prohlídka a cenová nabídka zdarma.',
+    lead: 'Potřebujete v Prachaticích pokácet, prořezat nebo ošetřit strom? Sídlíme ve Vimperku a na Prachaticku pracujeme nejčastěji. Kácíme stromy u domů a chalup a pečujeme o obecní zeleň i zámecké parky.',
+    heading: 'Certifikovaní arboristé pro Prachatice a Prachaticko',
+    paragraphs: [
+      'Arboristice se věnujeme od roku 2011. Přímo v Prachaticích jsme ošetřili vzrostlou lípu a památný liliovník tulipánokvětý. V okolí jsme pracovali ve Lhenicích, Vacově, Lčovicích, ve Vlachově Březí a u zámku Kratochvíle nedaleko Netolic.',
+      'Naši arboristé jsou držiteli evropské certifikace ETW (European Tree Worker) a jsme členy Společnosti pro zahradní a krajinářskou tvorbu (SZKT). Pracujeme stromolezeckou technikou i z vysokozdvižné plošiny. Postup volíme podle stromu a místa, kde roste.',
+    ],
+    servicesHeading: 'Jaké služby v Prachaticích nabízíme?',
+    sections: [
+      {
+        heading: 'Rizikové kácení stromů u domů a elektrického vedení',
+        paragraphs: [
+          'Strom, který roste těsně u domu, u silnice nebo pod dráty, nejde pokácet ze země vcelku. Kácíme ho postupně stromolezeckou technikou. Korunu i kmen odřezáváme po částech a každý díl spouštíme na laně.',
+          'Takto jsme v březnu 2026 pokáceli ve Lhenicích vzrostlou břízu a douglasku. Bříza rostla hned u elektrického vedení, proto jsme větve spouštěli velmi přesně. U douglasky jsme kmen odřezávali postupně po částech. Oba stromy stály blízko obytných domů a silnice a okolí zůstalo bez poškození.',
+          'Stromy poškozené vichřicí, s rozlomenou korunou nebo pokročilou hnilobou řešíme přednostně.',
+        ],
+      },
+      {
+        heading: 'Prořez a ošetření stromů v Prachaticích',
+        paragraphs: [
+          'Kácení není vždy jediné řešení. V září 2025 jsme v Prachaticích ošetřili vzrostlou lípu. Zdravotním řezem jsme odstranili suché a poškozené větve a upravili tvar koruny. Pracovali jsme lanovou technikou.',
+          'V květnu 2025 jsme ošetřili památný liliovník tulipánokvětý v Prachaticích. Je to vzácná dřevina původem ze Severní Ameriky a tento strom je chráněný jako památný. Suché a poškozené větve jsme odstranili šetrným zdravotním řezem, aby si strom zachoval přirozený tvar.',
+        ],
+      },
+      {
+        heading: 'Lípy a duby v obcích a zámeckých parcích',
+        paragraphs: [
+          'Pracujeme pro soukromé majitele, obce i správce památek. Ve Vacově jsme ošetřili lípu, která je dominantou místního veřejného prostoru. V Lčovicích jsme ošetřili lípy a jírovec v obecní zeleni. Odstranili jsme suché větve, prosvětlili koruny a zajistili stabilitu stromů.',
+          'V zámeckém parku ve Vlachově Březí jsme provedli zdravotní řez celé lipové aleje tak, aby si zachovala historický charakter. U zámku Kratochvíle nedaleko Netolic jsme na podzim 2026 stromolezecky ošetřili alej vzrostlých dubů. Odstranili jsme suché a poškozené větve, které by mohly ohrozit návštěvníky areálu.',
+        ],
+      },
+      {
+        heading: 'Povolení ke kácení stromu v Prachaticích',
+        paragraphs: [
+          `${PERMIT_BASE} Žádost se podává na obecní nebo městský úřad, na jehož území strom roste.`,
+          PERMIT_EXCEPTIONS,
+        ],
+      },
+      {
+        heading: 'Kde na Prachaticku působíme',
+        paragraphs: [
+          'Kácení a prořez stromů zajišťujeme v Prachaticích a v okolních městech a obcích: Vimperk, Volary, Vlachovo Březí, Lhenice, Netolice, Vacov, Stachy, Zdíkov, Čkyně, Lčovice a Horní Vltavice. Po domluvě vyjíždíme i do dalších částí Jihočeského kraje.',
+        ],
+      },
+    ],
+    closing:
+      'Chcete v Prachaticích pokácet nebo prořezat strom? Ozvěte se nám. Strom prohlédneme, poradíme s povolením ke kácení a připravíme nezávaznou nabídku.',
+    realizationsHeading: 'Ukázky naší práce na Prachaticku',
+    realizationSlugs: [
+      'kaceni-brizy-a-douglesky-lhenice',
+      'osetreni-pamatneho-liliovniku-prachatice',
+      'osetreni-lipy-prachatice',
+    ],
+    faq: [
+      {
+        question: 'Pokácíte strom u domu nebo u elektrického vedení?',
+        answer:
+          'Ano. Takový strom kácíme postupně stromolezeckou technikou a jednotlivé části spouštíme na laně. Ve Lhenicích jsme takto pokáceli břízu u elektrického vedení a douglasku blízko obytných domů.',
+      },
+      WASTE_FAQ,
+      QUOTE_FAQ,
+    ],
+    areaServed: [
+      { '@type': 'City', name: 'Prachatice' },
+      { '@type': 'AdministrativeArea', name: 'Okres Prachatice' },
+      { '@type': 'AdministrativeArea', name: 'Jihočeský kraj' },
+    ],
+  },
+
   'kaceni-stromu-vimperk': {
     name: 'Vimperk',
     office: 'vimperk',
