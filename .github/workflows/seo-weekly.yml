@@ -1,0 +1,59 @@
+name: SEO weekly
+
+on:
+  schedule:
+    - cron: '0 5 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: seo-weekly
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+
+      - name: Check out the seo-data branch
+        run: |
+          if git ls-remote --exit-code --heads origin seo-data; then
+            git fetch --depth=1 origin seo-data:seo-data
+            git worktree add seo-data seo-data
+          else
+            git worktree add --orphan -b seo-data seo-data
+          fi
+
+      - name: Collect the snapshot
+        run: node scripts/seo/collect.mjs --out seo-data
+        env:
+          GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
+          GSC_SITE_URL: ${{ vars.GSC_SITE_URL }}
+          DATAFORSEO_LOGIN: ${{ secrets.DATAFORSEO_LOGIN }}
+          DATAFORSEO_PASSWORD: ${{ secrets.DATAFORSEO_PASSWORD }}
+
+      - name: Write the report
+        run: |
+          date=$(date -u +%F)
+          echo "RUN_DATE=$date" >> "$GITHUB_ENV"
+          mkdir -p seo-data/reports
+          node scripts/seo/report.mjs seo-data > "seo-data/reports/$date.md"
+          cp "seo-data/reports/$date.md" seo-data/reports/latest.md
+          [ -f seo-data/changelog.md ] || echo '# Site changes' > seo-data/changelog.md
+
+      - name: Commit and push
+        working-directory: seo-data
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git diff --cached --quiet || git commit -m "[CF-Pages-Skip] chore(seo): weekly snapshot $RUN_DATE. NOTICKET"
+          git push origin seo-data
