@@ -6,7 +6,6 @@ Sitemap: https://arbovert.cz/sitemap.xml
 
 # Disallow admin or private areas
 Disallow: /api/
-Disallow: /_next/
 Disallow: /out/
 
 # Allow all HTML pages
