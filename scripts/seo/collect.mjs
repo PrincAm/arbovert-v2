@@ -307,7 +307,6 @@ function serpSource(env, config) {
           language_code: 'cs',
           device: 'mobile',
           depth: SERP_DEPTH,
-          resolve_goto_urls: true,
         },
       ],
     },
@@ -396,8 +395,8 @@ function toSerpResult({ keyword, location, cluster }, items, domain) {
   };
 }
 
-// Google wraps result links in google.com/goto. DataForSEO returns the wrapper when it cannot
-// resolve one, and then only the breadcrumb names the site.
+// Google wraps result links in google.com/goto, and then only the breadcrumb names the site.
+// DataForSEO can resolve the links, but a search then takes 47 to 91 seconds instead of 4.
 function organicTarget({ domain, url, breadcrumb }) {
   if (!url?.includes('google.com/goto?')) return { domain, url };
   const origin = breadcrumb?.split(' ')[0];

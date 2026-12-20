@@ -58,7 +58,7 @@ Skip this step when nothing in the findings note points to a change.
 
 Write both drafts in Czech. Use only facts from `src/data/`.
 
-- A Google Business Profile post of at most 1,500 characters. Tie it to a service or town where the findings show a gap, or to the newest entry in `realizations.js`. End with a call to action that uses the phone number from `src/data/company.js`.
+- A Google Business Profile post of at most 1,500 characters. Tie it to a service or town where the findings show a gap, or to the newest entry in `realizations.js`. Leave phone numbers and e-mail addresses out, because Google may remove posts that contain them. Tell the owner to attach the Call now button.
 - A short review-request message the owner can send to recent customers by text or email. Write the review link as `[odkaz na recenzi]`. Do not offer anything in return, do not ask for a rating, and tell the owner to send it to every recent customer, not only the happy ones.
 
 ## 5. Report
