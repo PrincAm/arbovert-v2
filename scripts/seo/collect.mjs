@@ -1,6 +1,7 @@
 import { createSign } from 'node:crypto';
 import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import path from 'node:path';
+import { setTimeout as sleep } from 'node:timers/promises';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
 
@@ -10,11 +11,13 @@ const GSC_TOKEN_URL = 'https://oauth2.googleapis.com/token';
 const GSC_API = 'https://www.googleapis.com/webmasters/v3';
 const SERP_URL =
   'https://api.dataforseo.com/v3/serp/google/organic/live/advanced';
-const SERP_DEPTH = 20;
+const SERP_DEPTH = 10;
 const SERP_PRICE_PER_10_RESULTS = 0.002;
 // DataForSEO reads the third part of location_coordinate as a radius in millimetres (199 to 199999).
 const SERP_RADIUS_MM = 200;
 const DATAFORSEO_OK = 20000;
+// Failed DataForSEO calls are free. Six attempts wait 31 seconds in total.
+const SERP_ATTEMPTS = 6;
 
 const usage =
   'Usage: node scripts/seo/collect.mjs --out <dir> [--dry-run] [--keywords <file>]';
@@ -304,6 +307,7 @@ function serpSource(env, config) {
           language_code: 'cs',
           device: 'mobile',
           depth: SERP_DEPTH,
+          resolve_goto_urls: true,
         },
       ],
     },
@@ -327,6 +331,20 @@ function serpSource(env, config) {
 }
 
 async function sendSerpTask(request) {
+  for (let attempt = 1; ; attempt += 1) {
+    try {
+      return await trySerpTask(request);
+    } catch (error) {
+      if (attempt === SERP_ATTEMPTS) throw error;
+      console.log(
+        `Attempt ${attempt} of ${SERP_ATTEMPTS} failed: ${error.message}`
+      );
+      await sleep(1000 * 2 ** (attempt - 1));
+    }
+  }
+}
+
+async function trySerpTask(request) {
   const body = await send(request);
   const task = body.tasks?.[0];
   if (
@@ -348,8 +366,7 @@ function toSerpResult({ keyword, location, cluster }, items, domain) {
     .filter((item) => item.type === 'organic')
     .map((item) => ({
       rank: item.rank_group,
-      domain: item.domain,
-      url: item.url,
+      ...organicTarget(item),
       title: item.title,
     }));
   const localPack = items
@@ -376,6 +393,17 @@ function toSerpResult({ keyword, location, cluster }, items, domain) {
             entry.title?.toLowerCase().includes(brand)
         )?.rank ?? null,
     },
+  };
+}
+
+// Google wraps result links in google.com/goto. DataForSEO returns the wrapper when it cannot
+// resolve one, and then only the breadcrumb names the site.
+function organicTarget({ domain, url, breadcrumb }) {
+  if (!url?.includes('google.com/goto?')) return { domain, url };
+  const origin = breadcrumb?.split(' ')[0];
+  return {
+    domain: URL.canParse(origin) ? new URL(origin).hostname : null,
+    url: null,
   };
 }
 

@@ -6,6 +6,7 @@ You run once a week, after the `SEO weekly` workflow (`.github/workflows/seo-wee
 
 - Compare 28-day windows only. `reports/latest.md` already compares the newest snapshot with the one about 28 days older. Weekly movement on low-volume queries is noise. Ignore a Search Console change for a query with fewer than 20 impressions in either window.
 - Impressions alone are not demand. Queries that contain "vimperk" had 5,140 impressions and no clicks from March to 17 December 2026, mostly at positions 3 to 8, which looks like automated rank checking. Do not propose a change because such a query has many impressions or a low click-through rate.
+- Use each source for what it measures reliably. Take the own organic position from Search Console and the local pack from DataForSEO. Ignore the `organic` lists in the snapshots. On 2026-12-20, eight searches for "kácení stromů Vimperk" within the hour put arbovert.cz at 1 or 2 three times and left it out of the first page five times, while the local pack was the same every time.
 - Never invent facts, prices, reviews, ratings, or certifications in site copy. Use only facts already in `src/data/`.
 - Never edit the contact data in `src/data/company.js`.
 - If a source is skipped in the newest or the baseline snapshot, name it and its reason at the top of the note, and base the findings only on the sources that ran. Make no site change unless both snapshots have Search Console data. The Google Business Profile drafts in step 4 do not depend on either source.
@@ -28,8 +29,8 @@ Read a snapshot with `git show origin/seo-data:snapshots/<date>.json` when the r
 
 Write five to ten bullets. Each bullet states one change between the two windows, with its numbers and the report section it comes from. Cover these when the report shows them:
 
-- Tracked keywords where the own organic or local-pack rank moved, entered, or dropped out.
-- Competitor domains that entered a top 3.
+- Tracked keywords where the own local-pack rank or Search Console position moved, entered, or dropped out.
+- Competitors that entered a local-pack top 3.
 - New queries and the page that ranks for them.
 - Each changelog entry whose check date has passed. Compare its metric now with the value the entry recorded, and say whether the hypothesis held.
 
@@ -37,7 +38,7 @@ Write five to ten bullets. Each bullet states one change between the two windows
 
 Skip this step when nothing in the findings note points to a change.
 
-1. Pick one tracked keyword where the own organic rank is 4 to 15, or where a competitor entered the top 3. Find the page that should rank for it in the top queries or the pages table.
+1. Pick one query where the own Search Console position is 4 to 20, with at least 20 impressions in both windows. Prefer a tracked keyword. The local pack depends on the Google Business Profile, so a local-pack change leads to a profile suggestion in step 4, not to a site change. Find the page that should rank for it in the top queries or the pages table.
 2. Check `changelog.md`. If that page has an entry dated less than 28 days ago, do not touch it. Pick another keyword or skip this step.
 3. Make one focused change to that page's content. Content lives in `src/data/` (`locations.js` for town pages, `arbo.js` for services, `faq.js`, `realizations.js`). Follow `CLAUDE.md`.
 4. Run `yarn build` and `yarn verify`. Both must pass.
@@ -49,7 +50,7 @@ Skip this step when nothing in the findings note points to a change.
 
 - Change: added a paragraph on permits to the Praha page.
 - Hypothesis: the page answers "povolení ke kácení stromů" better and gains rank.
-- Metric to check on 2027-01-18: own organic rank for "kácení stromů Praha" from praha, now 6.
+- Metric to check on 2027-01-18: Search Console position for "kácení stromů praha", now 12.4.
 - Pull request: https://github.com/PrincAm/arbovert-v2/pull/<number>
 ```
 
