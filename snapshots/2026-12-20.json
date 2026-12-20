@@ -831,6 +831,3231 @@
     ]
   },
   "serp": {
-    "skipped": "DATAFORSEO_LOGIN and DATAFORSEO_PASSWORD are not set"
+    "results": [
+      {
+        "keyword": "kácení stromů Praha",
+        "location": "praha",
+        "cluster": "praha",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "kacenipraha.cz",
+            "url": "https://kacenipraha.cz/",
+            "title": "Kácení stromů Praha"
+          },
+          {
+            "rank": 2,
+            "domain": "stromoskop.cz",
+            "url": "https://stromoskop.cz/rizikove-kaceni-stromu/",
+            "title": "Rizikové kácení stromů v Praze a okolí"
+          },
+          {
+            "rank": 3,
+            "domain": "www.levne-kaceni.cz",
+            "url": "https://www.levne-kaceni.cz/",
+            "title": "Levné kácení stromů: Úvodní stránka"
+          },
+          {
+            "rank": 4,
+            "domain": "nezhyba.cz",
+            "url": "https://nezhyba.cz/rizikove-kaceni-stromu",
+            "title": "Rizikové kácení stromů v okolí Prahy"
+          },
+          {
+            "rank": 5,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/Remesla-a-sluzby/Stavebni-sluzby/Stavebne-remeslne-prace/Vyskove-prace/Za-pomoci-horolezecke-techniky/Rizikove-kaceni-stromu/kraj-praha",
+            "title": "Rizikové kácení stromů Praha"
+          },
+          {
+            "rank": 6,
+            "domain": "lopourzahrady.cz",
+            "url": "https://lopourzahrady.cz/rizikove-kaceni-stromu-praha-stredni-cechy/",
+            "title": "Kácení stromů za přijatelné ceny - Praha a Středočeský kraj"
+          },
+          {
+            "rank": 7,
+            "domain": "www.rizikovekacenipraha.cz",
+            "url": "https://www.rizikovekacenipraha.cz/",
+            "title": "Filip Jarušek – RIZIKOVÉ KÁCENÍ – Praha a Středočeský kraj"
+          },
+          {
+            "rank": 8,
+            "domain": "we-wood.eu",
+            "url": "https://we-wood.eu/sluzby/rizikove-kaceni-orez/",
+            "title": "Rizikové kácení a ořez stromů Praha - Bezpečně i v náročných podmínkách"
+          },
+          {
+            "rank": 9,
+            "domain": "www.pokacim.cz",
+            "url": "https://www.pokacim.cz/",
+            "title": "Pokácím - kácení rizikových stromů"
+          }
+        ],
+        "localPack": [
+          {
+            "rank": 1,
+            "title": "Kácení stromů Praha",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 18
+          },
+          {
+            "rank": 2,
+            "title": "Lesarb - Lesnické a arboristické práce",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 30
+          },
+          {
+            "rank": 3,
+            "title": "ARBEX - Prořezy a rizikové kácení stromů",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 7
+          },
+          {
+            "rank": 4,
+            "title": "Rizikové kácení a prořez stromů - Tree Works",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 16
+          }
+        ],
+        "own": {
+          "organic": null,
+          "localPack": null
+        }
+      },
+      {
+        "keyword": "kácení stromů v Praze",
+        "location": "praha",
+        "cluster": "praha",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "www.idatabaze.cz",
+            "url": "https://www.idatabaze.cz/katalog/sluzby/kaceni-stromu-orezy-a-osetrovani-stromu/praha-kbely:praha-9/",
+            "title": "Kácení stromů, ořezy a ošetřování stromů – Praha - Kbely, Praha 9"
+          },
+          {
+            "rank": 2,
+            "domain": "www.idatabaze.cz",
+            "url": "https://www.idatabaze.cz/katalog/sluzby/kaceni-stromu-orezy-a-osetrovani-stromu/uvaly:praha-vychod/",
+            "title": "Kácení stromů, ořezy a ošetřování stromů – Úvaly, Praha - východ"
+          },
+          {
+            "rank": 3,
+            "domain": "www.facebook.com",
+            "url": "https://www.facebook.com/rizikovekacenipraha/",
+            "title": "Rizikové kácení stromů Praha | Prague"
+          },
+          {
+            "rank": 4,
+            "domain": "www.idatabaze.cz",
+            "url": "https://www.idatabaze.cz/katalog/sluzby/kaceni-stromu-orezy-a-osetrovani-stromu/praha-holyne:praha-5/",
+            "title": "Kácení stromů, ořezy a ošetřování stromů – Praha - Holyně, Praha 5"
+          },
+          {
+            "rank": 5,
+            "domain": "vasremeslnik.cz",
+            "url": "https://vasremeslnik.cz/kategorie/453-rizikove-kaceni-stromu/mesta/praha",
+            "title": "Rizikové kácení stromů - Praha | Vášřemeslník.cz - vasremeslnik.cz"
+          },
+          {
+            "rank": 6,
+            "domain": "sezonapece.cz",
+            "url": "https://sezonapece.cz/cs/kaceni-stromu",
+            "title": "Kácení a řez stromů - Sezóna a Péče"
+          },
+          {
+            "rank": 7,
+            "domain": "rigvert.cz",
+            "url": "https://rigvert.cz/lokality/praha-sever/",
+            "title": "Rizikové kácení stromů a arboristika Praha a Středočeský kraj - Rigvert"
+          },
+          {
+            "rank": 8,
+            "domain": "www.info-praha.cz",
+            "url": "https://www.info-praha.cz/katalog/sluzby-a-remesla/remesla/zahradnictvi/kaceni-a-osetrovani-stromu/?loc=city-5044",
+            "title": "Kácení a ošetřování stromů • Kosoř (Praha-západ) a okolí"
+          },
+          {
+            "rank": 9,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/stitek/extremni-kaceni/Remesla-a-sluzby/Remesla/Zahradnictvi/kraj-praha/praha-8",
+            "title": "Extrémní kácení, Zahradnictví Praha 8"
+          }
+        ],
+        "localPack": [
+          {
+            "rank": 1,
+            "title": "Kácení stromů Praha",
+            "domain": "www.kacenipraha.cz",
+            "rating": 5,
+            "votes": 18
+          },
+          {
+            "rank": 2,
+            "title": "ARBEX - Prořezy a rizikové kácení stromů",
+            "domain": "www.arbex.org",
+            "rating": 5,
+            "votes": 7
+          },
+          {
+            "rank": 3,
+            "title": "Lesarb - Lesnické a arboristické práce",
+            "domain": "www.lesarb.cz",
+            "rating": 5,
+            "votes": 30
+          },
+          {
+            "rank": 4,
+            "title": "Rizikové kácení a prořez stromů - Tree Works",
+            "domain": "www.treeworks.cz",
+            "rating": 5,
+            "votes": 16
+          },
+          {
+            "rank": 5,
+            "title": "Stromoskop",
+            "domain": "www.stromoskop.cz",
+            "rating": 5,
+            "votes": 43
+          },
+          {
+            "rank": 6,
+            "title": "Kácení stromů, rizikové kácení",
+            "domain": "www.levne-kaceni.cz",
+            "rating": 5,
+            "votes": 5
+          }
+        ],
+        "own": {
+          "organic": null,
+          "localPack": null
+        }
+      },
+      {
+        "keyword": "rizikové kácení stromů Praha",
+        "location": "praha",
+        "cluster": "praha",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "specialnivyskoveprace.cz",
+            "url": "https://specialnivyskoveprace.cz/blog/stromy/rizikove-kaceni-stromu/",
+            "title": "Rizikové kácení stromů v Praze: Kdy volat arboristu | SpecialniVyskove"
+          },
+          {
+            "rank": 2,
+            "domain": "rigvert.cz",
+            "url": "https://rigvert.cz/lokality/praha-sever/",
+            "title": "Rizikové kácení stromů a arboristika Praha a Středočeský kraj - Rigvert"
+          },
+          {
+            "rank": 3,
+            "domain": "www.facebook.com",
+            "url": "https://www.facebook.com/rizikovekacenipraha/",
+            "title": "Rizikové kácení stromů Praha | Prague"
+          },
+          {
+            "rank": 4,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/stitek/extremni-kaceni/Remesla-a-sluzby/Ekologicke-sluzby/Udrzba-zelene-a-rekultivace/kraj-praha/praha-4",
+            "title": "Extrémní kácení, Údržba zeleně a rekultivace Praha 4"
+          },
+          {
+            "rank": 5,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/stitek/vychovny-rez/Remesla-a-sluzby/Stavebni-sluzby/Stavebne-remeslne-prace/Vyskove-prace/Za-pomoci-horolezecke-techniky/Rizikove-kaceni-stromu/kraj-praha/praha-5",
+            "title": "Výchovný řez, Rizikové kácení stromů Praha 5"
+          },
+          {
+            "rank": 6,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/Remesla-a-sluzby/Stavebni-sluzby/Stavebne-remeslne-prace/Vyskove-prace/Za-pomoci-horolezecke-techniky/Rizikove-kaceni-stromu/kraj-praha/praha-10?prodejna&page=2",
+            "title": "Rizikové kácení stromů Praha 10 provozovna"
+          },
+          {
+            "rank": 7,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/Remesla-a-sluzby/Stavebni-sluzby/Stavebne-remeslne-prace/Vyskove-prace/Za-pomoci-horolezecke-techniky/Rizikove-kaceni-stromu/kraj-praha?page=2",
+            "title": "Rizikové kácení stromů Praha"
+          },
+          {
+            "rank": 8,
+            "domain": "rizikove-kaceni-stromu-praha.webnode.cz",
+            "url": "https://rizikove-kaceni-stromu-praha.webnode.cz/",
+            "title": "Rizikové kácení stromů"
+          },
+          {
+            "rank": 9,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/Remesla-a-sluzby/Stavebni-sluzby/Stavebne-remeslne-prace/Vyskove-prace/Za-pomoci-horolezecke-techniky/Rizikove-kaceni-stromu/kraj-stredocesky/praha-vychod/4186-nehvizdy",
+            "title": "Rizikové kácení stromů Nehvizdy"
+          },
+          {
+            "rank": 10,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/stitek/arborista/Remesla-a-sluzby/Stavebni-sluzby/Stavebne-remeslne-prace/Vyskove-prace/Za-pomoci-horolezecke-techniky/Rizikove-kaceni-stromu/kraj-praha/praha-8/3468-praha",
+            "title": "Arborista, Rizikové kácení stromů Praha"
+          }
+        ],
+        "localPack": [
+          {
+            "rank": 1,
+            "title": "ARBEX - Prořezy a rizikové kácení stromů",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 7
+          },
+          {
+            "rank": 2,
+            "title": "Kácení stromů Praha",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 18
+          },
+          {
+            "rank": 3,
+            "title": "Rizikové kácení a prořez stromů - Tree Works",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 16
+          },
+          {
+            "rank": 4,
+            "title": "Rizika bez rizika",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 29
+          }
+        ],
+        "own": {
+          "organic": null,
+          "localPack": null
+        }
+      },
+      {
+        "keyword": "arborista Praha",
+        "location": "praha",
+        "cluster": "praha",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "stromoborci.cz",
+            "url": "https://stromoborci.cz/arboristicke-sluzby-praha/",
+            "title": "Arboristické služby Praha"
+          },
+          {
+            "rank": 2,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/stitek/arborista/kraj-praha",
+            "title": "Arborista Praha"
+          },
+          {
+            "rank": 3,
+            "domain": "we-wood.eu",
+            "url": "https://we-wood.eu/arborista-praha/",
+            "title": "Arborista Praha: Kolik stojí péče o stromy | Kompletní přehled cen 2025"
+          },
+          {
+            "rank": 4,
+            "domain": "stromoskop.cz",
+            "url": "https://stromoskop.cz/",
+            "title": "Stromoskop: Profesionální arboristické práce - Praha"
+          },
+          {
+            "rank": 5,
+            "domain": "lesypraha.cz",
+            "url": "https://lesypraha.cz/nabizime/pracovni-prilezitosti/stromolezec-arborista/",
+            "title": "Stromolezec – arborista - Praha"
+          },
+          {
+            "rank": 6,
+            "domain": "lesarb.cz",
+            "url": "https://lesarb.cz/",
+            "title": "Lesarb"
+          },
+          {
+            "rank": 7,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/stitek/arborista/kraj-stredocesky/praha-vychod",
+            "title": "Arborista Praha-východ"
+          },
+          {
+            "rank": 8,
+            "domain": "www.prolizards.cz",
+            "url": "https://www.prolizards.cz/vyskove-prace/arboristika-kaceni-a-prorezavani-stromu/",
+            "title": "Rizikové kácení, prořezávání stromů Praha"
+          },
+          {
+            "rank": 9,
+            "domain": "arbovert.cz",
+            "url": "https://arbovert.cz/sluzby/rizikove-kaceni-stromu",
+            "title": "Rizikové kácení stromů Praha, Šumava | Arborista Praha - Arbovert"
+          }
+        ],
+        "localPack": [
+          {
+            "rank": 1,
+            "title": "Lesarb - Lesnické a arboristické práce",
+            "domain": "www.lesarb.cz",
+            "rating": 5,
+            "votes": 30
+          },
+          {
+            "rank": 2,
+            "title": "DREAMTREE - Péče o stromy",
+            "domain": "www.dreamtree.cz",
+            "rating": 5,
+            "votes": 28
+          },
+          {
+            "rank": 3,
+            "title": "Stromoborci s.r.o.",
+            "domain": "stromoborci.cz",
+            "rating": 4.5,
+            "votes": 8
+          },
+          {
+            "rank": 4,
+            "title": "Stromoskop",
+            "domain": "www.stromoskop.cz",
+            "rating": 5,
+            "votes": 43
+          },
+          {
+            "rank": 5,
+            "title": "ARBO Rajnyš",
+            "domain": "www.arborajnys.cz",
+            "rating": 4.7,
+            "votes": 12
+          },
+          {
+            "rank": 6,
+            "title": "Svoboda pro stromy",
+            "domain": "svobodaprostromy.cz",
+            "rating": 4.1,
+            "votes": 9
+          }
+        ],
+        "own": {
+          "organic": 9,
+          "localPack": null
+        }
+      },
+      {
+        "keyword": "prořez stromů Praha",
+        "location": "praha",
+        "cluster": "praha",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "rigvert.cz",
+            "url": "https://rigvert.cz/lokality/praha-sever/",
+            "title": "Rizikové kácení stromů a arboristika Praha a Středočeský kraj - Rigvert"
+          },
+          {
+            "rank": 2,
+            "domain": "www.facebook.com",
+            "url": "https://www.facebook.com/rizikovekacenipraha/",
+            "title": "Rizikové kácení stromů Praha | Prague"
+          },
+          {
+            "rank": 3,
+            "domain": "www.nejremeslnici.cz",
+            "url": "https://www.nejremeslnici.cz/t/4289-kaceni/praha",
+            "title": "Kácení Praha • 594 firem a ověřené recenze"
+          },
+          {
+            "rank": 4,
+            "domain": "www.stromovec.com",
+            "url": "http://www.stromovec.com/reference-900006.html",
+            "title": "Reference - kácení a prořezávání stromů - arborista Praha"
+          },
+          {
+            "rank": 5,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/stitek/arborista/Remesla-a-sluzby/Stavebni-sluzby/Stavebne-remeslne-prace/Vyskove-prace/Za-pomoci-horolezecke-techniky/Rizikove-kaceni-stromu/kraj-praha/praha-8/3468-praha",
+            "title": "Arborista, Rizikové kácení stromů Praha"
+          },
+          {
+            "rank": 6,
+            "domain": "extra-services.eu",
+            "url": "https://extra-services.eu/cz/hlavni-mesto-praha/praha-9/prosek/kaceni-stromu.html",
+            "title": "Kácení stromů Praha Prosek - EXTRA SERVICES"
+          },
+          {
+            "rank": 7,
+            "domain": "sezonapece.cz",
+            "url": "https://sezonapece.cz/cs/kaceni-stromu",
+            "title": "Kácení a řez stromů - Sezóna a Péče"
+          },
+          {
+            "rank": 8,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/stitek/vychovny-rez/Remesla-a-sluzby/Stavebni-sluzby/Stavebne-remeslne-prace/Vyskove-prace/Za-pomoci-horolezecke-techniky/Rizikove-kaceni-stromu/kraj-praha/praha-5",
+            "title": "Výchovný řez, Rizikové kácení stromů Praha 5"
+          },
+          {
+            "rank": 9,
+            "domain": "www.idatabaze.cz",
+            "url": "https://www.idatabaze.cz/katalog/sluzby/kaceni-stromu-orezy-a-osetrovani-stromu/praha-4/",
+            "title": "Kácení stromů, ořezy a ošetřování stromů – Praha 4"
+          }
+        ],
+        "localPack": [],
+        "own": {
+          "organic": null,
+          "localPack": null
+        }
+      },
+      {
+        "keyword": "frézování pařezů Praha",
+        "location": "praha",
+        "cluster": "praha",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "www.idatabaze.cz",
+            "url": "https://www.idatabaze.cz/katalog/sluzby/kaceni-stromu-orezy-a-osetrovani-stromu/praha-uhrineves:praha-10/",
+            "title": "Kácení stromů, ořezy a ošetřování stromů – Praha - Uhříněves, Praha 10"
+          },
+          {
+            "rank": 2,
+            "domain": "www.idatabaze.cz",
+            "url": "https://www.idatabaze.cz/katalog/sluzby/kaceni-stromu-orezy-a-osetrovani-stromu/dolni-brezany:praha-zapad/",
+            "title": "Kácení stromů, ořezy a ošetřování stromů – Dolní Břežany, Praha - západ"
+          },
+          {
+            "rank": 3,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/Remesla-a-sluzby/Stavebni-sluzby/Stavebne-remeslne-prace/Vyskove-prace/Za-pomoci-horolezecke-techniky/Rizikove-kaceni-stromu/kraj-praha/praha-10/3468-prahapage%3D4",
+            "title": "Rizikové kácení stromů Praha"
+          },
+          {
+            "rank": 4,
+            "domain": "www.idatabaze.cz",
+            "url": "https://www.idatabaze.cz/katalog/sluzby/kaceni-stromu-orezy-a-osetrovani-stromu/praha-holyne:praha-5/",
+            "title": "Kácení stromů, ořezy a ošetřování stromů – Praha - Holyně, Praha 5"
+          },
+          {
+            "rank": 5,
+            "domain": "www.ceskestavby.cz",
+            "url": "https://www.ceskestavby.cz/firmy/terenni-zemni-vykopove-prace/praha-seberov/",
+            "title": "Terénní, zemní, výkopové práce Praha - Praha Šeberov"
+          },
+          {
+            "rank": 6,
+            "domain": "www.nejremeslnici.cz",
+            "url": "https://www.nejremeslnici.cz/t/4289-kaceni/praha",
+            "title": "Kácení Praha • 594 firem a ověřené recenze"
+          },
+          {
+            "rank": 7,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/Remesla-a-sluzby/Stavebni-sluzby/Stavebne-remeslne-prace/Vyskove-prace/Za-pomoci-horolezecke-techniky/Rizikove-kaceni-stromu/kraj-praha/praha-1/3468-praha%26page%3D1",
+            "title": "Rizikové kácení stromů Praha"
+          },
+          {
+            "rank": 8,
+            "domain": "www.facebook.com",
+            "url": "https://www.facebook.com/61570519522293/videos/k%C3%A1cen%C3%AD-strom%C5%AF-a-kompletn%C3%AD-fr%C3%A9zov%C3%A1n%C3%AD-pa%C5%99ez%C5%AF-u-na%C5%A1eho-st%C3%A1l%C3%A9ho-z%C3%A1kazn%C3%ADka-v-praze-li/1451517606970934/",
+            "title": "🌳 Kácení stromů a kompletní frézování pařezů u našeho stálého zákazníka v ..."
+          },
+          {
+            "rank": 9,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/stitek/freza-na-parezy/kraj-praha/praha-5",
+            "title": "Fréza na pařezy Praha 5"
+          }
+        ],
+        "localPack": [],
+        "own": {
+          "organic": null,
+          "localPack": null
+        }
+      },
+      {
+        "keyword": "kácení stromů jižní Čechy",
+        "location": "ceske-budejovice",
+        "cluster": "jih",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "www.info-budejovice.cz",
+            "url": "https://www.info-budejovice.cz/katalog/sluzby-a-remesla/remesla/zahradnictvi/kaceni-a-osetrovani-stromu/?loc=city-476",
+            "title": "Kácení a ošetřování stromů • Hlinsko (Chrudim) a okolí - info-budejovice.cz"
+          },
+          {
+            "rank": 2,
+            "domain": "www.netkatalog.cz",
+            "url": "https://www.netkatalog.cz/katalog/sluzby/kaceni-stromu-orezy-a-osetrovani-stromu/zabovresky:ceske-budejovice/",
+            "title": "Kácení stromů, ořezy a ošetřování stromů – Žabovřesky, České ..."
+          },
+          {
+            "rank": 3,
+            "domain": "www.nejremeslnici.cz",
+            "url": "https://www.nejremeslnici.cz/t/3198-kaceni-stromu/ceske-budejovice",
+            "title": "Kácení stromů České Budějovice • 178 firem a ověřené recenze"
+          },
+          {
+            "rank": 4,
+            "domain": "www.info-budejovice.cz",
+            "url": "https://www.info-budejovice.cz/katalog/sluzby-a-remesla/remesla/zahradnictvi/kaceni-a-osetrovani-stromu/?loc=city-725",
+            "title": "Kácení a ošetřování stromů • Třeboň (Jindřichův Hradec) | Info-Budějovice"
+          },
+          {
+            "rank": 5,
+            "domain": "www.netkatalog.cz",
+            "url": "https://www.netkatalog.cz/k/odborna-pece-o-stromy/dubne:ceske-budejovice/",
+            "title": "Odborná péče o stromy – Dubné okres České Budějovice"
+          },
+          {
+            "rank": 6,
+            "domain": "www.info-budejovice.cz",
+            "url": "https://www.info-budejovice.cz/katalog/sluzby-a-remesla/remesla/zahradnictvi/kaceni-a-osetrovani-stromu/?loc=city-687",
+            "title": "Kácení a ošetřování stromů • Lomnice nad Lužnicí (Jindřichův Hradec)"
+          },
+          {
+            "rank": 7,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/stitek/kaceni-ve-vyskach/kraj-jihocesky/ceske-budejovice",
+            "title": "Kácení ve výškách České Budějovice"
+          },
+          {
+            "rank": 8,
+            "domain": "www.netkatalog.cz",
+            "url": "https://www.netkatalog.cz/katalog/sluzby/kaceni-stromu-orezy-a-osetrovani-stromu/trhove-sviny:ceske-budejovice/",
+            "title": "Kácení stromů, ořezy a ošetřování stromů – Trhové Sviny, České ..."
+          },
+          {
+            "rank": 9,
+            "domain": "zrobee.cz",
+            "url": "https://zrobee.cz/kaceni-a-prorezavani-stromu/ceske-budejovice",
+            "title": "Rizikové kácení a prořezávání stromů v Českých Budějovicích - Zrobee"
+          }
+        ],
+        "localPack": [
+          {
+            "rank": 1,
+            "title": "Tomáš Duchoň | Stromolezec",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 14
+          },
+          {
+            "rank": 2,
+            "title": "Kácení a ořezy stromů, frézování pařezů - Dřevořezby Míšek",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 2
+          },
+          {
+            "rank": 3,
+            "title": "Kácení stromů, frézovaní pařezů",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 2
+          },
+          {
+            "rank": 4,
+            "title": "Arbon",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 1
+          }
+        ],
+        "own": {
+          "organic": null,
+          "localPack": null
+        }
+      },
+      {
+        "keyword": "rizikové kácení stromů jižní Čechy",
+        "location": "ceske-budejovice",
+        "cluster": "jih",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "www.netkatalog.cz",
+            "url": "https://www.netkatalog.cz/katalog/sluzby/kaceni-stromu-orezy-a-osetrovani-stromu/roudne:ceske-budejovice/",
+            "title": "Kácení stromů, ořezy a ošetřování stromů – Roudné, České Budějovice"
+          },
+          {
+            "rank": 2,
+            "domain": "www.zivefirmy.cz",
+            "url": "https://www.zivefirmy.cz/?q=k%C3%A1cen%C3%AD&loc=10000035&order=abc_desc",
+            "title": "Hledání - Živéfirmy.cz"
+          },
+          {
+            "rank": 3,
+            "domain": "www.netkatalog.cz",
+            "url": "https://www.netkatalog.cz/katalog/sluzby/kaceni-stromu-orezy-a-osetrovani-stromu/ceske-budejovice:ceske-budejovice/",
+            "title": "Kácení stromů, ořezy a ošetřování stromů – České Budějovice ..."
+          },
+          {
+            "rank": 4,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/stitek/kaceni-ve-vyskach/kraj-jihocesky/ceske-budejovice",
+            "title": "Kácení ve výškách České Budějovice"
+          },
+          {
+            "rank": 5,
+            "domain": "www.netkatalog.cz",
+            "url": "https://www.netkatalog.cz/katalog/sluzby/kaceni-stromu-orezy-a-osetrovani-stromu/zliv:ceske-budejovice/",
+            "title": "Kácení stromů, ořezy a ošetřování stromů – Zliv, České Budějovice"
+          },
+          {
+            "rank": 6,
+            "domain": "www.nejremeslnici.cz",
+            "url": "https://www.nejremeslnici.cz/t/3198-kaceni-stromu/ceske-budejovice",
+            "title": "Kácení stromů České Budějovice • 178 firem a ověřené recenze"
+          },
+          {
+            "rank": 7,
+            "domain": "zrobee.cz",
+            "url": "https://zrobee.cz/kaceni-a-prorezavani-stromu/ceske-budejovice",
+            "title": "Rizikové kácení a prořezávání stromů v Českých Budějovicích - Zrobee"
+          },
+          {
+            "rank": 8,
+            "domain": "zamakej.cz",
+            "url": "https://zamakej.cz/poptavky/rizikove-kaceni-stromu-jihlava-cerveny-kriz-ZMJ-FMD-2XN",
+            "title": "Rizikové kácení stromů - Zamakej.cz"
+          },
+          {
+            "rank": 9,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/stitek/stromolezec/Remesla-a-sluzby/Stavebni-sluzby/Stavebne-remeslne-prace/Vyskove-prace/Za-pomoci-horolezecke-techniky/Rizikove-kaceni-stromu/kraj-jihocesky/ceske-budejovice/622-trhove-sviny",
+            "title": "Stromolezec, Rizikové kácení stromů Trhové Sviny"
+          },
+          {
+            "rank": 10,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/Remesla-a-sluzby/Stavebni-sluzby/Stavebne-remeslne-prace/Vyskove-prace/Za-pomoci-horolezecke-techniky/Rizikove-kaceni-stromu/kraj-vysocina/jihlava/5546-hodice",
+            "title": "Rizikové kácení stromů Hodice"
+          }
+        ],
+        "localPack": [
+          {
+            "rank": 1,
+            "title": "Tomáš Duchoň | Stromolezec",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 14
+          },
+          {
+            "rank": 2,
+            "title": "Kácení stromů, frézovaní pařezů",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 2
+          },
+          {
+            "rank": 3,
+            "title": "Kácení a ořezy stromů, frézování pařezů - Dřevořezby Míšek",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 2
+          },
+          {
+            "rank": 4,
+            "title": "Václav Tomšík - Rizikové kácení a ošetřování stromů",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 2
+          }
+        ],
+        "own": {
+          "organic": null,
+          "localPack": null
+        }
+      },
+      {
+        "keyword": "kácení stromů v jižních Čechách",
+        "location": "ceske-budejovice",
+        "cluster": "jih",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "www.kacim-stromy.cz",
+            "url": "https://www.kacim-stromy.cz/rizikove-kaceni-stromu-ceske-budejovice",
+            "title": "Rizikové kácení stromů - České Budějovice | Kácím-stromy.cz"
+          },
+          {
+            "rank": 2,
+            "domain": "sites.google.com",
+            "url": "https://sites.google.com/view/kaceni-vysky/kontakt",
+            "title": "Rizikové kácení J. Hradec - jižní Čechy, Vysočina - Kontakt"
+          },
+          {
+            "rank": 3,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/stitek/vychovny-rez/Remesla-a-sluzby/Stavebni-sluzby/Stavebne-remeslne-prace/Vyskove-prace/Za-pomoci-horolezecke-techniky/Rizikove-kaceni-stromu/kraj-vysocina/jihlava/5166-puklice",
+            "title": "Výchovný řez, Rizikové kácení stromů Puklice"
+          },
+          {
+            "rank": 4,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/Remesla-a-sluzby/Stavebni-sluzby/Stavebne-remeslne-prace/Vyskove-prace/Za-pomoci-horolezecke-techniky/Rizikove-kaceni-stromu/kraj-vysocina/jihlava/5543-brtnice",
+            "title": "Rizikové kácení stromů Brtnice"
+          },
+          {
+            "rank": 5,
+            "domain": "budejovice.rozhlas.cz",
+            "url": "https://budejovice.rozhlas.cz/v-jindrichohradeckych-sadech-se-zatim-kacet-nebude-zastupitele-chteji-novy-7985555",
+            "title": "V jindřichohradeckých sadech se zatím kácet nebude. Zastupitelé ..."
+          },
+          {
+            "rank": 6,
+            "domain": "www.jihlava.cz",
+            "url": "https://www.jihlava.cz/vegetacni-klid-je-vhodny-pro-kaceni-stromu/d-557299/p1=173597&p3=0p3%3D0",
+            "title": "Vegetační klid je vhodný pro kácení stromů"
+          },
+          {
+            "rank": 7,
+            "domain": "sites.google.com",
+            "url": "https://sites.google.com/view/kaceni-vysky/o%C5%99ez-strom%C5%AF",
+            "title": "Rizikové kácení J. Hradec - jižní Čechy, Vysočina - Ořez stromů"
+          },
+          {
+            "rank": 8,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/Remesla-a-sluzby/Stavebni-sluzby/Stavebne-remeslne-prace/Vyskove-prace/Za-pomoci-horolezecke-techniky/Rizikove-kaceni-stromu/kraj-vysocina/jihlava?vydejni-misto",
+            "title": "Rizikové kácení stromů Jihlava výdejní místo"
+          },
+          {
+            "rank": 9,
+            "domain": "mapy.com",
+            "url": "https://mapy.com/cs/?source=firm&id=2596445",
+            "title": "Jindřich Novotný - Rizikové kácení stromů (Řemesla)"
+          }
+        ],
+        "localPack": [
+          {
+            "rank": 1,
+            "title": "Tomáš Duchoň | Stromolezec",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 14
+          },
+          {
+            "rank": 2,
+            "title": "Kácení stromů, frézovaní pařezů",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 2
+          },
+          {
+            "rank": 3,
+            "title": "Kácení a ořezy stromů, frézování pařezů - Dřevořezby Míšek",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 2
+          },
+          {
+            "rank": 4,
+            "title": "Kácení a ořezy stromů, frézování pařezů - Arboristika Míšek",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 15
+          }
+        ],
+        "own": {
+          "organic": null,
+          "localPack": null
+        }
+      },
+      {
+        "keyword": "kácení stromů Šumava",
+        "location": "vimperk",
+        "cluster": "jih",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "zrobee.cz",
+            "url": "https://zrobee.cz/sluzby/zahrada/kaceni-rizikovych-stromu-lezeckou-technikou/sumperk",
+            "title": "Kaceni Rizikovych Stromu Lezeckou Technikou Sumperk - Zrobee"
+          },
+          {
+            "rank": 2,
+            "domain": "www.ekatalog.cz",
+            "url": "https://www.ekatalog.cz/o/sluzby/kaceni-stromu-orezy-a-osetrovani-stromu/hanusovice:sumperk/",
+            "title": "Kácení stromů, ořezy a ošetřování stromů – Hanušovice, Šumperk"
+          },
+          {
+            "rank": 3,
+            "domain": "www.ekatalog.cz",
+            "url": "https://www.ekatalog.cz/o/sluzby/kaceni-stromu-orezy-a-osetrovani-stromu/loucna-nad-desnou:sumperk/",
+            "title": "Kácení stromů, ořezy a ošetřování stromů – Loučná nad Desnou, ..."
+          },
+          {
+            "rank": 4,
+            "domain": "www.facebook.com",
+            "url": "https://www.facebook.com/100078835503391/videos/postupn%C3%A9-k%C3%A1cen%C3%AD-o%C5%99echu-nad-pergolou-s-polykarbon%C3%A1tovou-st%C5%99echou-v-obci-vini%C4%8Dn%C3%A9-%C5%A1/540907841789611/",
+            "title": "Postupné kácení ořechu nad pergolou s polykarbonátovou střechou v obci ..."
+          },
+          {
+            "rank": 5,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/stitek/sazeni-stromku/kraj-olomoucky/sumperk",
+            "title": "Sázení stromků Šumperk"
+          },
+          {
+            "rank": 6,
+            "domain": "www.ekatalog.cz",
+            "url": "https://www.ekatalog.cz/o/sluzby/kaceni-stromu-orezy-a-osetrovani-stromu/stity:sumperk/",
+            "title": "Kácení stromů, ořezy a ošetřování stromů – Štíty, Šumperk"
+          },
+          {
+            "rank": 7,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/stitek/stepkovani-vetvi/Remesla-a-sluzby/kraj-olomoucky/sumperk/166-sumperk",
+            "title": "Štěpkování větví, Služby a řemesla Šumperk"
+          },
+          {
+            "rank": 8,
+            "domain": "www.hledat.cz",
+            "url": "https://www.hledat.cz/produkty/rizikove-kaceni-stromu/sumperk",
+            "title": "Rizikové kácení stromů, Šumperk (Nalezeno 12 firem)"
+          }
+        ],
+        "localPack": [],
+        "own": {
+          "organic": null,
+          "localPack": null
+        }
+      },
+      {
+        "keyword": "kácení stromů na Šumavě",
+        "location": "vimperk",
+        "cluster": "jih",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "www.npsumava.cz",
+            "url": "https://www.npsumava.cz/bezpecnost-predevsim-aneb-kaceni-sousi-kolem-turistickych-tras/",
+            "title": "Bezpečnost především, aneb kácení souší kolem turistických tras"
+          },
+          {
+            "rank": 2,
+            "domain": "www.kacim-stromy.cz",
+            "url": "https://www.kacim-stromy.cz/kaceni-stromu-sumava",
+            "title": "Šumava | Kácím-stromy.cz - Kácení stromů"
+          },
+          {
+            "rank": 3,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/Remesla-a-sluzby/Stavebni-sluzby/Stavebne-remeslne-prace/Vyskove-prace/Za-pomoci-horolezecke-techniky/Rizikove-kaceni-stromu?rt=oblast&rti=49",
+            "title": "Rizikové kácení stromů Šumava"
+          },
+          {
+            "rank": 4,
+            "domain": "arbovert.cz",
+            "url": "https://arbovert.cz/kaceni-stromu-jizni-cechy",
+            "title": "Kácení stromů jižní Čechy a Šumava - Arbovert"
+          },
+          {
+            "rank": 5,
+            "domain": "palava.aopk.gov.cz",
+            "url": "https://palava.aopk.gov.cz/povoleni-ke-kaceni-drevin",
+            "title": "Povolení ke kácení dřevin - CHKO - Pálava - AOPK ČR"
+          },
+          {
+            "rank": 6,
+            "domain": "www.silvarium.cz",
+            "url": "https://www.silvarium.cz/zpravy-z-oboru-lesnictvi-a-drevarstvi/kaceni-stromu-na-sumave-kvuli-kurovci-ct-1",
+            "title": "Kácení stromů na Šumavě kvůli kůrovci (ČT 1)"
+          },
+          {
+            "rank": 7,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/Remesla-a-sluzby/Stavebni-sluzby/Stavebne-remeslne-prace/Vyskove-prace/Za-pomoci-horolezecke-techniky/Rizikove-kaceni-stromu/kraj-plzensky/domazlice/1180-kout-na-sumave",
+            "title": "Rizikové kácení stromů Kout na Šumavě"
+          },
+          {
+            "rank": 8,
+            "domain": "arbovert.cz",
+            "url": "https://arbovert.cz/sluzby/rizikove-kaceni-stromu",
+            "title": "Rizikové kácení stromů Praha, Šumava | Arborista Praha - Arbovert"
+          }
+        ],
+        "localPack": [],
+        "own": {
+          "organic": 4,
+          "localPack": null
+        }
+      },
+      {
+        "keyword": "kácení stromů Vimperk",
+        "location": "vimperk",
+        "cluster": "jih",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "www.netkatalog.cz",
+            "url": "https://www.netkatalog.cz/katalog/sluzby/kaceni-stromu-orezy-a-osetrovani-stromu/cimelice:pisek/",
+            "title": "Kácení stromů, ořezy a ošetřování stromů – Čimelice, Písek"
+          },
+          {
+            "rank": 2,
+            "domain": "www.zivefirmy.cz",
+            "url": "https://www.zivefirmy.cz/?q=k%C3%A1cen%C3%AD&loc=10000019&order=default",
+            "title": "Hledání 181 firem"
+          },
+          {
+            "rank": 3,
+            "domain": "www.zivefirmy.cz",
+            "url": "https://www.zivefirmy.cz/?q=k%C3%A1cen%C3%AD&loc=10000086&order=abc",
+            "title": "Hledání 104 firem"
+          },
+          {
+            "rank": 4,
+            "domain": "www.info-cechy.cz",
+            "url": "https://www.info-cechy.cz/katalog/sluzby-a-remesla/remesla/zahradnictvi/kaceni-a-osetrovani-stromu/?loc=city-2230",
+            "title": "Kácení a ošetřování stromů • Vamberk (Rychnov nad Kněžnou) a okolí"
+          },
+          {
+            "rank": 5,
+            "domain": "www.csfirmy.cz",
+            "url": "https://www.csfirmy.cz/hledani/rizikov%C3%A9%20k%C3%A1cen%C3%AD%20strom%C5%AF/2",
+            "title": "Vyhledávání | CSFIRMY.CZ - katalog firem"
+          },
+          {
+            "rank": 6,
+            "domain": "www.nejremeslnici.cz",
+            "url": "https://www.nejremeslnici.cz/profil/295135-miroslav-sedlacek",
+            "title": "Rizikové kácení a řez stromů • Vlašim"
+          },
+          {
+            "rank": 7,
+            "domain": "www.info-cechy.cz",
+            "url": "https://www.info-cechy.cz/katalog/sluzby-a-remesla/remesla/zahradnictvi/kaceni-a-osetrovani-stromu/?loc=city-468",
+            "title": "Kácení a ošetřování stromů • Moravská Třebová (Svitavy) a okolí"
+          },
+          {
+            "rank": 8,
+            "domain": "zamakej.cz",
+            "url": "https://zamakej.cz/poptavky/kaceni-a-rozrezani-suchych-stromu-v-lese-pardubice-semtin-ZMJ-K7S-BKM",
+            "title": "Kácení a rozřezání suchých stromů v lese - Zamakej.cz"
+          },
+          {
+            "rank": 9,
+            "domain": "www.netkatalog.cz",
+            "url": "https://www.netkatalog.cz/katalog/sluzby/kaceni-stromu-orezy-a-osetrovani-stromu/milevsko:pisek/",
+            "title": "Kácení stromů, ořezy a ošetřování stromů – Milevsko, Písek"
+          }
+        ],
+        "localPack": [
+          {
+            "rank": 1,
+            "title": "Arbovert",
+            "domain": "www.google.com",
+            "rating": null,
+            "votes": null
+          },
+          {
+            "rank": 2,
+            "title": "Rizikové kácení Martin Homolka",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 98
+          },
+          {
+            "rank": 3,
+            "title": "Zahradnictví - Janda Emil",
+            "domain": "www.google.com",
+            "rating": 4.7,
+            "votes": 31
+          }
+        ],
+        "own": {
+          "organic": null,
+          "localPack": 1
+        }
+      },
+      {
+        "keyword": "kácení stromů Prachatice",
+        "location": "prachatice",
+        "cluster": "jih",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/Remesla-a-sluzby/Stavebni-sluzby/Stavebne-remeslne-prace/Vyskove-prace/Za-pomoci-horolezecke-techniky/Rizikove-kaceni-stromu/kraj-jihocesky/prachatice",
+            "title": "Rizikové kácení stromů Prachatice"
+          },
+          {
+            "rank": 2,
+            "domain": "www.kacim-stromy.cz",
+            "url": "https://www.kacim-stromy.cz/kaceni-stromu-prachatice",
+            "title": "Prachatice | Kácím-stromy.cz - Kácení stromů"
+          },
+          {
+            "rank": 3,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/Remesla-a-sluzby/Stavebni-sluzby/Stavebne-remeslne-prace/Vyskove-prace/Za-pomoci-horolezecke-techniky/Rizikove-kaceni-stromu/kraj-jihocesky/prachatice/925-prachatice",
+            "title": "Rizikové kácení stromů Prachatice"
+          },
+          {
+            "rank": 4,
+            "domain": "www.zahradyvoracek.cz",
+            "url": "https://www.zahradyvoracek.cz/",
+            "title": "Zahrady Voráček | Péče o zeleň v jižních a středních Čechách"
+          },
+          {
+            "rank": 5,
+            "domain": "www.prachatice.eu",
+            "url": "https://www.prachatice.eu/povoleni-ke-kaceni-drevin-rostoucich-mimo-les/d-12191",
+            "title": "Povolení ke kácení dřevin rostoucích mimo les"
+          },
+          {
+            "rank": 6,
+            "domain": "martinhomolka.cz",
+            "url": "https://martinhomolka.cz/",
+            "title": "Martin Homolka – Péče o dřeviny, výškové práce, rizikové kácení"
+          },
+          {
+            "rank": 7,
+            "domain": "extra-services.eu",
+            "url": "https://extra-services.eu/cz/jihocesky-kraj/prachatice/kaceni-stromu.html",
+            "title": "Kácení stromů Prachatice - EXTRA SERVICES"
+          },
+          {
+            "rank": 8,
+            "domain": "www.nejremeslnici.cz",
+            "url": "https://www.nejremeslnici.cz/reference/618943-kaceni-stromu?csrc=tag_page",
+            "title": "Kácení stromů (Stachy, okr. Prachatice)"
+          },
+          {
+            "rank": 9,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/Remesla-a-sluzby/Stavebni-sluzby/Stavebne-remeslne-prace/Vyskove-prace/Za-pomoci-horolezecke-techniky/Rizikove-kaceni-stromu/kraj-jihocesky/prachatice?prodejna",
+            "title": "Rizikové kácení stromů Prachatice provozovna"
+          }
+        ],
+        "localPack": [],
+        "own": {
+          "organic": null,
+          "localPack": null
+        }
+      },
+      {
+        "keyword": "rizikové kácení stromů Prachatice",
+        "location": "prachatice",
+        "cluster": "jih",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/Remesla-a-sluzby/Stavebni-sluzby/Stavebne-remeslne-prace/Vyskove-prace/Za-pomoci-horolezecke-techniky/Rizikove-kaceni-stromu/kraj-jihocesky/prachatice?nyni-otevreno",
+            "title": "Rizikové kácení stromů Prachatice nyní otevřeno"
+          },
+          {
+            "rank": 2,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/Remesla-a-sluzby/Stavebni-sluzby/Stavebne-remeslne-prace/Vyskove-prace/Za-pomoci-horolezecke-techniky/Rizikove-kaceni-stromu/kraj-jihocesky/prachatice/925-prachatice",
+            "title": "Rizikové kácení stromů Prachatice"
+          },
+          {
+            "rank": 3,
+            "domain": "www.kacim-stromy.cz",
+            "url": "https://www.kacim-stromy.cz/rizikove-kaceni-stromu-prachatice",
+            "title": "Rizikové kácení stromů - Prachatice | Kácím-stromy.cz"
+          },
+          {
+            "rank": 4,
+            "domain": "vyskovepracejiznicechy.cz",
+            "url": "https://vyskovepracejiznicechy.cz/",
+            "title": "Výškové práce jižní Čechy – horolezecká technika, střechy ..."
+          },
+          {
+            "rank": 5,
+            "domain": "martinhomolka.cz",
+            "url": "https://martinhomolka.cz/",
+            "title": "Martin Homolka – Péče o dřeviny, výškové práce, rizikové kácení"
+          },
+          {
+            "rank": 6,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/Remesla-a-sluzby/Stavebni-sluzby/Stavebne-remeslne-prace/Vyskove-prace/Za-pomoci-horolezecke-techniky/Rizikove-kaceni-stromu/kraj-jihocesky/prachatice?prodejna",
+            "title": "Rizikové kácení stromů Prachatice provozovna"
+          },
+          {
+            "rank": 7,
+            "domain": "www.prachatice.eu",
+            "url": "https://www.prachatice.eu/probehne-rizikove-kaceni-stromu-kolem-pristupove-komunikace-a-zahradkarske-osady-pod-cernou-horou/d-13355",
+            "title": "Proběhne rizikové kácení stromů kolem přístupové komunikace a ..."
+          },
+          {
+            "rank": 8,
+            "domain": "www.nejremeslnici.cz",
+            "url": "https://www.nejremeslnici.cz/reference/982504-rizikove-kaceni",
+            "title": "RIZIKOVÉ KÁCENÍ (Prachatice)"
+          },
+          {
+            "rank": 9,
+            "domain": "www.daibau.cz",
+            "url": "https://www.daibau.cz/adresar/vyskove_prace_a_kaceni_stromu/prachatice",
+            "title": "Výškové práce a kácení stromů, Prachatice"
+          },
+          {
+            "rank": 10,
+            "domain": "extra-services.eu",
+            "url": "https://extra-services.eu/cz/jihocesky-kraj/prachatice/kaceni-stromu.html",
+            "title": "Kácení stromů Prachatice - EXTRA SERVICES"
+          }
+        ],
+        "localPack": [
+          {
+            "rank": 1,
+            "title": "Rizikové kácení Martin Homolka",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 98
+          },
+          {
+            "rank": 2,
+            "title": "ZeShora - Výškové práce",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 1
+          },
+          {
+            "rank": 3,
+            "title": "Rizikové kácení, Benedikt",
+            "domain": "www.google.com",
+            "rating": null,
+            "votes": null
+          },
+          {
+            "rank": 4,
+            "title": "Jan Loquenz",
+            "domain": "www.google.com",
+            "rating": null,
+            "votes": null
+          }
+        ],
+        "own": {
+          "organic": null,
+          "localPack": null
+        }
+      },
+      {
+        "keyword": "kácení stromů České Budějovice",
+        "location": "ceske-budejovice",
+        "cluster": "jih",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/Remesla-a-sluzby/Stavebni-sluzby/Stavebne-remeslne-prace/Vyskove-prace/Za-pomoci-horolezecke-techniky/Rizikove-kaceni-stromu/kraj-jihocesky/ceske-budejovice?prodejna",
+            "title": "Rizikové kácení stromů České Budějovice provozovna"
+          },
+          {
+            "rank": 2,
+            "domain": "www.stromolezec.eu",
+            "url": "https://www.stromolezec.eu/",
+            "title": "Tomáš Duchoň | Rizikové kácení stromů České Budějovice"
+          },
+          {
+            "rank": 3,
+            "domain": "www.vyskovepracebudejovice.cz",
+            "url": "https://www.vyskovepracebudejovice.cz/component/content/article/11-sluzby/11-rizikove-kaceni-stromu",
+            "title": "Kácení po částech v zástavbě a ořez stromů"
+          },
+          {
+            "rank": 4,
+            "domain": "kacenistromucb.cz",
+            "url": "https://kacenistromucb.cz/",
+            "title": "Kácení stromů ČB"
+          },
+          {
+            "rank": 5,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/Remesla-a-sluzby/Stavebni-sluzby/Stavebne-remeslne-prace/Vyskove-prace/Za-pomoci-horolezecke-techniky/Rizikove-kaceni-stromu/kraj-jihocesky/ceske-budejovice/537-ceske-budejovice",
+            "title": "Rizikové kácení stromů České Budějovice"
+          },
+          {
+            "rank": 6,
+            "domain": "www.arbon.cz",
+            "url": "http://www.arbon.cz/kontakt/",
+            "title": "Kontakt | Arbon.cz - Péče o stromy, rizikové kácení"
+          },
+          {
+            "rank": 7,
+            "domain": "zabli.cz",
+            "url": "https://zabli.cz/rizikove-kaceni/",
+            "title": "Rizikové kácení České Budějovice a okolí | Nezávazná poptávka"
+          },
+          {
+            "rank": 8,
+            "domain": "www.kacim-stromy.cz",
+            "url": "https://www.kacim-stromy.cz/rizikove-kaceni-stromu-ceske-budejovice",
+            "title": "Rizikové kácení stromů - České Budějovice | Kácím-stromy.cz"
+          },
+          {
+            "rank": 9,
+            "domain": "mapy.com",
+            "url": "https://mapy.com/cs/?source=firm&id=13091799",
+            "title": "Bronislav Vopátek - rizikové kácení stromů (Řemesla)"
+          }
+        ],
+        "localPack": [
+          {
+            "rank": 1,
+            "title": "Tomáš Duchoň | Stromolezec",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 14
+          },
+          {
+            "rank": 2,
+            "title": "Kácení a ořezy stromů, frézování pařezů - Dřevořezby Míšek",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 2
+          },
+          {
+            "rank": 3,
+            "title": "Kácení stromů, frézovaní pařezů",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 2
+          },
+          {
+            "rank": 4,
+            "title": "Kácení Stromů Od Koruny - Pumpr",
+            "domain": "www.google.com",
+            "rating": 4,
+            "votes": 1
+          }
+        ],
+        "own": {
+          "organic": null,
+          "localPack": null
+        }
+      },
+      {
+        "keyword": "arborista České Budějovice",
+        "location": "ceske-budejovice",
+        "cluster": "jih",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/stitek/arborista/kraj-jihocesky/ceske-budejovice",
+            "title": "Arborista České Budějovice"
+          },
+          {
+            "rank": 2,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/stitek/arborista/Remesla-a-sluzby/Stavebni-sluzby/Stavebne-remeslne-prace/Vyskove-prace/Za-pomoci-horolezecke-techniky/Rizikove-kaceni-stromu/kraj-jihocesky/ceske-budejovice",
+            "title": "Arborista, Rizikové kácení stromů České Budějovice"
+          },
+          {
+            "rank": 3,
+            "domain": "www.stromolezec.eu",
+            "url": "https://www.stromolezec.eu/",
+            "title": "Tomáš Duchoň | Rizikové kácení stromů České Budějovice"
+          },
+          {
+            "rank": 4,
+            "domain": "www.arbon.cz",
+            "url": "http://www.arbon.cz/kontakt/",
+            "title": "Kontakt | Arbon.cz - Péče o stromy, rizikové kácení"
+          },
+          {
+            "rank": 5,
+            "domain": "www.vyskovepraceceskebudejovice.cz",
+            "url": "https://www.vyskovepraceceskebudejovice.cz/prace-ve-vysce/11-rizikove-kaceni-stromu",
+            "title": "Výškové práce České Budějovice - Rizikové kácení stromů"
+          },
+          {
+            "rank": 6,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/Remesla-a-sluzby/Stavebni-sluzby/Stavebne-remeslne-prace/Vyskove-prace/Za-pomoci-horolezecke-techniky/Rizikove-kaceni-stromu/kraj-jihocesky/ceske-budejovice",
+            "title": "Rizikové kácení stromů České Budějovice"
+          },
+          {
+            "rank": 7,
+            "domain": "rizikovekacenistromu.eu",
+            "url": "https://rizikovekacenistromu.eu/",
+            "title": "Rizikové kácení stromů České Budějovice | Arborista Jan Smolek"
+          },
+          {
+            "rank": 8,
+            "domain": "www.kaceni-frezovani.cz",
+            "url": "https://www.kaceni-frezovani.cz/",
+            "title": "Kácení stromů a frézování pařezů"
+          },
+          {
+            "rank": 9,
+            "domain": "www.nejremeslnici.cz",
+            "url": "https://www.nejremeslnici.cz/t/4689-kere/ceske-budejovice",
+            "title": "Keře České Budějovice • 130 firem a ověřené recenze"
+          }
+        ],
+        "localPack": [
+          {
+            "rank": 1,
+            "title": "Tomáš Duchoň | Stromolezec",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 14
+          },
+          {
+            "rank": 2,
+            "title": "Arbon",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 1
+          },
+          {
+            "rank": 3,
+            "title": "Kácení stromů, frézovaní pařezů",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 2
+          },
+          {
+            "rank": 4,
+            "title": "Jiří Matucha",
+            "domain": "www.google.com",
+            "rating": 1,
+            "votes": 1
+          }
+        ],
+        "own": {
+          "organic": null,
+          "localPack": null
+        }
+      },
+      {
+        "keyword": "kácení stromů Strakonice",
+        "location": "strakonice",
+        "cluster": "jih",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "www.hrachor.cz",
+            "url": "https://www.hrachor.cz/",
+            "title": "Stromolezec Hrachor, rizikové kácení stromů Strakonice, Písek a okolí"
+          },
+          {
+            "rank": 2,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/Remesla-a-sluzby/Stavebni-sluzby/Stavebne-remeslne-prace/Vyskove-prace/Za-pomoci-horolezecke-techniky/Rizikove-kaceni-stromu/kraj-jihocesky/strakonice/969-strakonice",
+            "title": "Rizikové kácení stromů Strakonice"
+          },
+          {
+            "rank": 3,
+            "domain": "www.strakonice.eu",
+            "url": "https://www.strakonice.eu/content/podminky-pro-kaceni-stromu-keru",
+            "title": "Podmínky pro kácení stromů a keřů"
+          },
+          {
+            "rank": 4,
+            "domain": "www.kacim-stromy.cz",
+            "url": "https://www.kacim-stromy.cz/rizikove-kaceni-stromu-strakonice",
+            "title": "Rizikové kácení stromů - Strakonice | Kácím-stromy.cz"
+          },
+          {
+            "rank": 5,
+            "domain": "www.strakonice.eu",
+            "url": "https://www.strakonice.eu/mestsky-urad/odbory/odbor-zivotniho-prostredi/kaceni-drevin",
+            "title": "Kácení dřevin"
+          },
+          {
+            "rank": 6,
+            "domain": "www.nejremeslnici.cz",
+            "url": "https://www.nejremeslnici.cz/profil/466545-ondrej-benedikt",
+            "title": "Ondřej Benedikt - Rizikové kácení Strakonice"
+          },
+          {
+            "rank": 7,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/detail/2479044-arbolez-kamil-franc-strakonice-i.html",
+            "title": "Arbolez - Kamil Franc (Strakonice I)"
+          },
+          {
+            "rank": 8,
+            "domain": "www.ceskestavby.cz",
+            "url": "https://www.ceskestavby.cz/firmy/rizikove-kaceni-stromu/okres-strakonice/",
+            "title": "Rizikové kácení stromů okres Strakonice"
+          },
+          {
+            "rank": 9,
+            "domain": "www.hrachor.cz",
+            "url": "https://www.hrachor.cz/arboristika/rizikove-kaceni-stromu/",
+            "title": "Rizikové kácení stromů Strakonice a Písek | Hrachor"
+          },
+          {
+            "rank": 10,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/Remesla-a-sluzby/Stavebni-sluzby/Stavebne-remeslne-prace/Vyskove-prace/Za-pomoci-horolezecke-techniky/kraj-jihocesky/strakonice",
+            "title": "Výškové práce za pomoci horolezecké techniky Strakonice"
+          }
+        ],
+        "localPack": [
+          {
+            "rank": 1,
+            "title": "Lukáš Kupka",
+            "domain": "www.google.com",
+            "rating": 4.9,
+            "votes": 96
+          },
+          {
+            "rank": 2,
+            "title": "Rizikové kácení LK",
+            "domain": "www.google.com",
+            "rating": null,
+            "votes": null
+          },
+          {
+            "rank": 3,
+            "title": "Rizikové kácení, Benedikt",
+            "domain": "www.google.com",
+            "rating": null,
+            "votes": null
+          },
+          {
+            "rank": 4,
+            "title": "Rizikové kácení Martin Homolka",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 98
+          }
+        ],
+        "own": {
+          "organic": null,
+          "localPack": null
+        }
+      },
+      {
+        "keyword": "kácení stromů Písek",
+        "location": "pisek",
+        "cluster": "jih",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "www.zivefirmy.cz",
+            "url": "https://www.zivefirmy.cz/rizikove-kaceni---stromolezectvi-radek-piskac_f1845583?loc=30565814",
+            "title": "Rizikové kácení - stromolezectví Radek Piskač"
+          },
+          {
+            "rank": 2,
+            "domain": "www.netkatalog.cz",
+            "url": "https://www.netkatalog.cz/katalog/zahrada/zahradnictvi/pisek/",
+            "title": "Zahradnictví – Písek | netkatalog.cz"
+          },
+          {
+            "rank": 3,
+            "domain": "www.netkatalog.cz",
+            "url": "https://www.netkatalog.cz/katalog/sluzby/arboristika/chysky:pisek/",
+            "title": "Arboristika – Chyšky, Písek"
+          },
+          {
+            "rank": 4,
+            "domain": "www.netkatalog.cz",
+            "url": "https://www.netkatalog.cz/katalog/sluzby/udrzba-zelene/pisek/",
+            "title": "Údržba zeleně – Písek"
+          },
+          {
+            "rank": 5,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/stitek/vysadba-stromu/Remesla-a-sluzby/Remesla/Zahradnictvi/Zahradni-centra/kraj-jihocesky/pisek/860-pisek",
+            "title": "Výsadba stromů, Zahradní centra Písek"
+          },
+          {
+            "rank": 6,
+            "domain": "zrobee.cz",
+            "url": "https://zrobee.cz/prace/kaceni-a-prorezavani-stromu/pisek",
+            "title": "Práce a zakázky — Rizikové kácení a prořezávání stromů v Písku - Zrobee"
+          },
+          {
+            "rank": 7,
+            "domain": "www.daibau.cz",
+            "url": "https://www.daibau.cz/adresar/vyskove_prace/pisek",
+            "title": "Výškové práce, Písek - 15 nejlepších zhotovitelů"
+          },
+          {
+            "rank": 8,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/pobocky/13610147-zahrady-voracek-arboristika-seceni-a-udrzba-zelene/kraj-jihocesky/pisek",
+            "title": "Pobočky Zahrady Voráček - Arboristika, sečení a údržba zeleně ..."
+          },
+          {
+            "rank": 9,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/stitek/rez-ovocnych-stromu/Remesla-a-sluzby/Stavebni-sluzby/Stavebne-remeslne-prace/kraj-jihocesky/pisek",
+            "title": "Řez ovocných stromů, Stavebně řemeslné práce Písek"
+          },
+          {
+            "rank": 10,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/Remesla-a-sluzby/Stavebni-sluzby/Stavebne-remeslne-prace/Vyskove-prace/Za-pomoci-horolezecke-techniky/Rizikove-kaceni-stromu?prodejna",
+            "title": "Rizikové kácení stromů provozovna"
+          }
+        ],
+        "localPack": [
+          {
+            "rank": 1,
+            "title": "Rizikové kácení stromů Kovář a spol.",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 8
+          },
+          {
+            "rank": 2,
+            "title": "Rizikové kácení stromů Pešek",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 6
+          },
+          {
+            "rank": 3,
+            "title": "Arbores Cz S.r.o.",
+            "domain": "www.google.com",
+            "rating": null,
+            "votes": null
+          },
+          {
+            "rank": 4,
+            "title": "Lukáš Kupka",
+            "domain": "www.google.com",
+            "rating": 4.9,
+            "votes": 96
+          }
+        ],
+        "own": {
+          "organic": null,
+          "localPack": null
+        }
+      },
+      {
+        "keyword": "kácení stromů Český Krumlov",
+        "location": "cesky-krumlov",
+        "cluster": "jih",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "www.ekatalog.cz",
+            "url": "https://www.ekatalog.cz/o/sluzby/kaceni-stromu-orezy-a-osetrovani-stromu/karvina/",
+            "title": "Kácení stromů, ořezy a ošetřování stromů – Karviná"
+          },
+          {
+            "rank": 2,
+            "domain": "www.netkatalog.cz",
+            "url": "https://www.netkatalog.cz/katalog/drevo/tezba-dreva/cesky-krumlov/",
+            "title": "Těžba dřeva – Český Krumlov"
+          },
+          {
+            "rank": 3,
+            "domain": "www.lesymestack.cz",
+            "url": "https://www.lesymestack.cz/cz/sluzby/",
+            "title": "Služby společnosti Lesy města Český Krumlov s.r.o."
+          },
+          {
+            "rank": 4,
+            "domain": "www.info-olomouc.cz",
+            "url": "https://www.info-olomouc.cz/katalog/sluzby-a-remesla/remesla/zahradnictvi/kaceni-a-osetrovani-stromu/?loc=city-25579",
+            "title": "Kácení a ošetřování stromů • Ruma a okolí - Info-Olomouc"
+          },
+          {
+            "rank": 5,
+            "domain": "www.netkatalog.cz",
+            "url": "https://www.netkatalog.cz/katalog/zahrada/zahradnictvi/cesky-krumlov/",
+            "title": "Zahradnictví – Český Krumlov"
+          },
+          {
+            "rank": 6,
+            "domain": "www.netkatalog.cz",
+            "url": "https://www.netkatalog.cz/katalog/sluzby/kaceni-stromu-orezy-a-osetrovani-stromu/lipno-nad-vltavou:cesky-krumlov/",
+            "title": "Kácení stromů, ořezy a ošetřování stromů – Lipno nad Vltavou, Český ..."
+          },
+          {
+            "rank": 7,
+            "domain": "www.facebook.com",
+            "url": "https://www.facebook.com/groups/4898071550287214/",
+            "title": "Rizikové Kácení Stromů Karviná a okolí"
+          },
+          {
+            "rank": 8,
+            "domain": "www.netkatalog.cz",
+            "url": "https://www.netkatalog.cz/k/likvidace-parezu/cesky-krumlov:cesky-krumlov/",
+            "title": "Likvidace pařezů – Český Krumlov ..."
+          },
+          {
+            "rank": 9,
+            "domain": "www.ekatalog.cz",
+            "url": "https://www.ekatalog.cz/o/sluzby/kaceni-stromu-orezy-a-osetrovani-stromu/cesky-tesin:karvina/",
+            "title": "Kácení stromů, ořezy a ošetřování stromů – Český Těšín, Karviná"
+          },
+          {
+            "rank": 10,
+            "domain": "www.nejremeslnici.cz",
+            "url": "https://www.nejremeslnici.cz/reference/323567-sekani-travy",
+            "title": "Sekání trávy (Český Krumlov)"
+          }
+        ],
+        "localPack": [
+          {
+            "rank": 1,
+            "title": "Tomáš Duchoň | Stromolezec",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 14
+          },
+          {
+            "rank": 2,
+            "title": "Rizikové kácení, ořezy stromů - Kryštof Feldstein",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 1
+          },
+          {
+            "rank": 3,
+            "title": "Kácení a ořezy stromů, frézování pařezů - Dřevořezby Míšek",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 2
+          },
+          {
+            "rank": 4,
+            "title": "Kácení stromů, frézovaní pařezů",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 2
+          }
+        ],
+        "own": {
+          "organic": null,
+          "localPack": null
+        }
+      },
+      {
+        "keyword": "frézování pařezů jižní Čechy",
+        "location": "ceske-budejovice",
+        "cluster": "jih",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "www.csfirmy.cz",
+            "url": "https://www.csfirmy.cz/hledani/rizikov%C3%A9%20k%C3%A1cen%C3%AD%20strom%C5%AF/2",
+            "title": "Vyhledávání | CSFIRMY.CZ - katalog firem"
+          },
+          {
+            "rank": 2,
+            "domain": "www.info-budejovice.cz",
+            "url": "https://www.info-budejovice.cz/katalog/sluzby-a-remesla/remesla/zahradnictvi/kaceni-a-osetrovani-stromu/?loc=city-687",
+            "title": "Kácení a ošetřování stromů • Lomnice nad Lužnicí (Jindřichův Hradec)"
+          },
+          {
+            "rank": 3,
+            "domain": "www.vyskovepracebudejovice.cz",
+            "url": "https://www.vyskovepracebudejovice.cz/component/content/article/11-sluzby/11-rizikove-kaceni-stromu",
+            "title": "Kácení po částech v zástavbě a ořez stromů"
+          },
+          {
+            "rank": 4,
+            "domain": "www.zivefirmy.cz",
+            "url": "https://www.zivefirmy.cz/?q=k%C3%A1cen%C3%AD&loc=10000035&order=abc_desc",
+            "title": "Hledání - Živéfirmy.cz"
+          },
+          {
+            "rank": 5,
+            "domain": "zrobee.cz",
+            "url": "https://zrobee.cz/kaceni-a-prorezavani-stromu/ceske-budejovice",
+            "title": "Rizikové kácení a prořezávání stromů v Českých Budějovicích - Zrobee"
+          },
+          {
+            "rank": 6,
+            "domain": "www.netkatalog.cz",
+            "url": "https://www.netkatalog.cz/katalog/sluzby/kaceni-stromu-orezy-a-osetrovani-stromu/hury:ceske-budejovice/",
+            "title": "Kácení stromů, ořezy a ošetřování stromů – Hůry, České Budějovice"
+          },
+          {
+            "rank": 7,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/stitek/arborista/Remesla-a-sluzby/Stavebni-sluzby/Stavebne-remeslne-prace/Vyskove-prace/Za-pomoci-horolezecke-techniky/Rizikove-kaceni-stromu/kraj-vysocina/jihlava/5550-trest",
+            "title": "Arborista, Rizikové kácení stromů Třešť"
+          },
+          {
+            "rank": 8,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/stitek/udrzba-verejne-zelene/Remesla-a-sluzby/Stavebni-sluzby/Stavebne-remeslne-prace/Vyskove-prace/Za-pomoci-horolezecke-techniky/Rizikove-kaceni-stromu/kraj-vysocina/jihlava/5543-brtnice",
+            "title": "Údržba veřejné zeleně, Rizikové kácení stromů Brtnice"
+          }
+        ],
+        "localPack": [
+          {
+            "rank": 1,
+            "title": "Kácení a ořezy stromů, frézování pařezů - Dřevořezby Míšek",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 2
+          },
+          {
+            "rank": 2,
+            "title": "Kácení stromů, frézovaní pařezů",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 2
+          },
+          {
+            "rank": 3,
+            "title": "Kácení a ořezy stromů, frézování pařezů - Arboristika Míšek",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 15
+          },
+          {
+            "rank": 4,
+            "title": "Arbon",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 1
+          }
+        ],
+        "own": {
+          "organic": null,
+          "localPack": null
+        }
+      },
+      {
+        "keyword": "kácení stromů",
+        "location": "vimperk",
+        "cluster": "jih",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "vasclanek.cz",
+            "url": "https://vasclanek.cz/jak-kdy-kacet-stromy-jakym-povolenim/",
+            "title": "Jak a kdy kácet stromy a s jakým povolením - Váš článek"
+          },
+          {
+            "rank": 2,
+            "domain": "www.youtube.com",
+            "url": "https://www.youtube.com/watch?v=yyIZeEzGbts",
+            "title": "Rizikové kácení stromů II"
+          },
+          {
+            "rank": 3,
+            "domain": "zahradni-centra.webnode.cz",
+            "url": "https://zahradni-centra.webnode.cz/news/jak-na-rizikove-kaceni-stromu-na-vlastni-zahrade/",
+            "title": "Jak na rizikové kácení stromu na vlastní zahradě?"
+          },
+          {
+            "rank": 4,
+            "domain": "www.ceskestavby.cz",
+            "url": "https://www.ceskestavby.cz/clanky/diskuze/co-je-rizikove-kaceni-stromu-a-proc-se-do-nej-opravdu-nepoustet-svepomoci-27563.html",
+            "title": "Co je rizikové kácení stromů a proč se do něj opravdu nepouštět svépomocí"
+          },
+          {
+            "rank": 5,
+            "domain": "bezpecne-kaceni.webnode.cz",
+            "url": "https://bezpecne-kaceni.webnode.cz/o-nas/",
+            "title": "Služby - Bezpečné kácení stromů"
+          },
+          {
+            "rank": 6,
+            "domain": "www.youtube.com",
+            "url": "https://www.youtube.com/watch?v=snZeWYRjl5w",
+            "title": "RIKASTR.cz - Rizikové Kácení Stromů"
+          },
+          {
+            "rank": 7,
+            "domain": "vse-pro-stromy.webnode.cz",
+            "url": "https://vse-pro-stromy.webnode.cz/rizikove-kaceni/",
+            "title": "Rizikové kácení - Péče o stromy - Ing. Petr Pěta"
+          },
+          {
+            "rank": 8,
+            "domain": "vyskovestavebniprace.webnode.cz",
+            "url": "https://vyskovestavebniprace.webnode.cz/sluzby/kaceni-stromu/",
+            "title": "Kácení stromů - Výškové a stavební práce - Webnode"
+          }
+        ],
+        "localPack": [
+          {
+            "rank": 1,
+            "title": "Rizikové kácení Martin Homolka",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 98
+          },
+          {
+            "rank": 2,
+            "title": "Lukáš Kupka",
+            "domain": "www.google.com",
+            "rating": 4.9,
+            "votes": 96
+          },
+          {
+            "rank": 3,
+            "title": "Rizikové kácení, Benedikt",
+            "domain": "www.google.com",
+            "rating": null,
+            "votes": null
+          },
+          {
+            "rank": 4,
+            "title": "Rizikové kácení stromů Pešek",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 6
+          }
+        ],
+        "own": {
+          "organic": null,
+          "localPack": null
+        }
+      },
+      {
+        "keyword": "kácení stromů",
+        "location": "prachatice",
+        "cluster": "jih",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "vasclanek.cz",
+            "url": "https://vasclanek.cz/jak-kdy-kacet-stromy-jakym-povolenim/",
+            "title": "Jak a kdy kácet stromy a s jakým povolením - Váš článek"
+          },
+          {
+            "rank": 2,
+            "domain": "www.youtube.com",
+            "url": "https://www.youtube.com/watch?v=snZeWYRjl5w",
+            "title": "RIKASTR.cz - Rizikové Kácení Stromů"
+          },
+          {
+            "rank": 3,
+            "domain": "zahradni-centra.webnode.cz",
+            "url": "https://zahradni-centra.webnode.cz/news/jak-na-rizikove-kaceni-stromu-na-vlastni-zahrade/",
+            "title": "Jak na rizikové kácení stromu na vlastní zahradě?"
+          },
+          {
+            "rank": 4,
+            "domain": "www.youtube.com",
+            "url": "https://www.youtube.com/watch?v=yyIZeEzGbts",
+            "title": "Rizikové kácení stromů II"
+          },
+          {
+            "rank": 5,
+            "domain": "bezpecne-kaceni.webnode.cz",
+            "url": "https://bezpecne-kaceni.webnode.cz/o-nas/",
+            "title": "Služby - Bezpečné kácení stromů"
+          },
+          {
+            "rank": 6,
+            "domain": "www.ceskestavby.cz",
+            "url": "https://www.ceskestavby.cz/clanky/diskuze/co-je-rizikove-kaceni-stromu-a-proc-se-do-nej-opravdu-nepoustet-svepomoci-27563.html",
+            "title": "Co je rizikové kácení stromů a proč se do něj opravdu nepouštět svépomocí"
+          },
+          {
+            "rank": 7,
+            "domain": "vse-pro-stromy.webnode.cz",
+            "url": "https://vse-pro-stromy.webnode.cz/rizikove-kaceni/",
+            "title": "Rizikové kácení - Péče o stromy - Ing. Petr Pěta"
+          },
+          {
+            "rank": 8,
+            "domain": "vyskovestavebniprace.webnode.cz",
+            "url": "https://vyskovestavebniprace.webnode.cz/sluzby/kaceni-stromu/",
+            "title": "Kácení stromů - Výškové a stavební práce - Webnode"
+          }
+        ],
+        "localPack": [
+          {
+            "rank": 1,
+            "title": "Rizikové kácení Martin Homolka",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 98
+          },
+          {
+            "rank": 2,
+            "title": "Tomáš Duchoň | Stromolezec",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 14
+          },
+          {
+            "rank": 3,
+            "title": "Lukáš Kupka",
+            "domain": "www.google.com",
+            "rating": 4.9,
+            "votes": 96
+          },
+          {
+            "rank": 4,
+            "title": "Kácení a ořezy stromů, frézování pařezů - Dřevořezby Míšek",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 2
+          }
+        ],
+        "own": {
+          "organic": null,
+          "localPack": null
+        }
+      },
+      {
+        "keyword": "kácení stromů",
+        "location": "ceske-budejovice",
+        "cluster": "jih",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "vasclanek.cz",
+            "url": "https://vasclanek.cz/jak-kdy-kacet-stromy-jakym-povolenim/",
+            "title": "Jak a kdy kácet stromy a s jakým povolením - Váš článek"
+          },
+          {
+            "rank": 2,
+            "domain": "zahradni-centra.webnode.cz",
+            "url": "https://zahradni-centra.webnode.cz/news/jak-na-rizikove-kaceni-stromu-na-vlastni-zahrade/",
+            "title": "Jak na rizikové kácení stromu na vlastní zahradě?"
+          },
+          {
+            "rank": 3,
+            "domain": "www.youtube.com",
+            "url": "https://www.youtube.com/watch?v=snZeWYRjl5w",
+            "title": "RIKASTR.cz - Rizikové Kácení Stromů"
+          },
+          {
+            "rank": 4,
+            "domain": "www.ceskestavby.cz",
+            "url": "https://www.ceskestavby.cz/clanky/diskuze/co-je-rizikove-kaceni-stromu-a-proc-se-do-nej-opravdu-nepoustet-svepomoci-27563.html",
+            "title": "Co je rizikové kácení stromů a proč se do něj opravdu nepouštět svépomocí"
+          },
+          {
+            "rank": 5,
+            "domain": "www.treezi.cz",
+            "url": "https://www.treezi.cz/sluzby/kaceni-stromu/",
+            "title": "Rizikové kácení stromů - TREEZI"
+          },
+          {
+            "rank": 6,
+            "domain": "vse-pro-stromy.webnode.cz",
+            "url": "https://vse-pro-stromy.webnode.cz/rizikove-kaceni/",
+            "title": "Rizikové kácení - Péče o stromy - Ing. Petr Pěta"
+          },
+          {
+            "rank": 7,
+            "domain": "greon.cz",
+            "url": "https://greon.cz/blog/co-pripravit-pro-nabidku-kaceni/",
+            "title": "Poptávka kácení stromu: co vyfotit a na co nezapomenout | GREON"
+          },
+          {
+            "rank": 8,
+            "domain": "www.krs2007.cz",
+            "url": "https://www.krs2007.cz/strana/poradenstvi/",
+            "title": "Poradenství - rizikové kácení stromů, péče o zeleň - KRS 2007"
+          }
+        ],
+        "localPack": [
+          {
+            "rank": 1,
+            "title": "Tomáš Duchoň | Stromolezec",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 14
+          },
+          {
+            "rank": 2,
+            "title": "Kácení a ořezy stromů, frézování pařezů - Dřevořezby Míšek",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 2
+          },
+          {
+            "rank": 3,
+            "title": "Kácení stromů, frézovaní pařezů",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 2
+          },
+          {
+            "rank": 4,
+            "title": "Kácení stromů Budějovice",
+            "domain": "www.google.com",
+            "rating": null,
+            "votes": null
+          }
+        ],
+        "own": {
+          "organic": null,
+          "localPack": null
+        }
+      },
+      {
+        "keyword": "rizikové kácení stromů",
+        "location": "vimperk",
+        "cluster": "jih",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "www.vyskovepraceceskebudejovice.cz",
+            "url": "https://www.vyskovepraceceskebudejovice.cz/prace-ve-vysce/11-rizikove-kaceni-stromu",
+            "title": "Výškové práce České Budějovice - Rizikové kácení stromů"
+          },
+          {
+            "rank": 2,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/Remesla-a-sluzby/Stavebni-sluzby/Stavebne-remeslne-prace/Vyskove-prace/Za-pomoci-horolezecke-techniky/Rizikove-kaceni-stromu",
+            "title": "Rizikové kácení stromů"
+          },
+          {
+            "rank": 3,
+            "domain": "www.rikastr.cz",
+            "url": "https://www.rikastr.cz/",
+            "title": "Rizikové kácení stromů"
+          },
+          {
+            "rank": 4,
+            "domain": "rizikovekaceni.sluzby.cz",
+            "url": "https://rizikovekaceni.sluzby.cz/",
+            "title": "Rizikové kácení stromů-Příznivé ceny-Expresně do 4dnů | Vlastimil F ..."
+          },
+          {
+            "rank": 5,
+            "domain": "www.rizikabezrizika.cz",
+            "url": "https://www.rizikabezrizika.cz/aktuality/co-je-rizikove-kaceni-stromu/",
+            "title": "Co je rizikové kácení a kdy volat profesionály - RizikaBezRizika.cz"
+          },
+          {
+            "rank": 6,
+            "domain": "we-wood.eu",
+            "url": "https://we-wood.eu/sluzby/rizikove-kaceni-orez/",
+            "title": "Rizikové kácení a ořez stromů Praha - Bezpečně i v náročných podmínkách"
+          },
+          {
+            "rank": 7,
+            "domain": "stromoborci.cz",
+            "url": "https://stromoborci.cz/rizikove-kaceni-stromu/",
+            "title": "Rizikové kácení stromů Praha"
+          },
+          {
+            "rank": 8,
+            "domain": "nezhyba.cz",
+            "url": "https://nezhyba.cz/rizikove-kaceni-stromu",
+            "title": "Rizikové kácení stromů v okolí Prahy"
+          }
+        ],
+        "localPack": [
+          {
+            "rank": 1,
+            "title": "Rizikové kácení Martin Homolka",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 98
+          },
+          {
+            "rank": 2,
+            "title": "Arbovert",
+            "domain": "www.google.com",
+            "rating": null,
+            "votes": null
+          },
+          {
+            "rank": 3,
+            "title": "Rizikové kácení, Benedikt",
+            "domain": "www.google.com",
+            "rating": null,
+            "votes": null
+          },
+          {
+            "rank": 4,
+            "title": "Rizikové kácení LK",
+            "domain": "www.google.com",
+            "rating": null,
+            "votes": null
+          }
+        ],
+        "own": {
+          "organic": null,
+          "localPack": 2
+        }
+      },
+      {
+        "keyword": "frézování pařezů",
+        "location": "ceske-budejovice",
+        "cluster": "jih",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "kaposgreen.cz",
+            "url": "https://kaposgreen.cz/kolik-stoji-vyfrezovani-parezu-a-kdy-se-tato-metoda-vyplati/",
+            "title": "Kolik stojí vyfrézování pařezu a kdy se tato metoda vyplatí"
+          },
+          {
+            "rank": 2,
+            "domain": "rikast.cz",
+            "url": "https://rikast.cz/frezovani-parezu/",
+            "title": "Frézování pařezů • Odstranění pařezu do hloubky 20cm pod úroveň terénu"
+          },
+          {
+            "rank": 3,
+            "domain": "www.frezovaniparezu.cz",
+            "url": "https://www.frezovaniparezu.cz/",
+            "title": "Frézování pařezů - Frézování pařezů .CZ"
+          },
+          {
+            "rank": 4,
+            "domain": "www.levne-frezovani-parezu.cz",
+            "url": "https://www.levne-frezovani-parezu.cz/",
+            "title": "Levné frézování pařezů"
+          },
+          {
+            "rank": 5,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/stitek/frezovani-parezu",
+            "title": "Frézování pařezů"
+          },
+          {
+            "rank": 6,
+            "domain": "cs.wikipedia.org",
+            "url": "https://cs.wikipedia.org/wiki/Fr%C3%A9zov%C3%A1n%C3%AD_pa%C5%99ezu",
+            "title": "Frézování pařezu"
+          },
+          {
+            "rank": 7,
+            "domain": "www.kaceni.cz",
+            "url": "https://www.kaceni.cz/sluzby/frezovani-parezu",
+            "title": "Frézování pařezů - Brno"
+          }
+        ],
+        "localPack": [
+          {
+            "rank": 1,
+            "title": "Kácení a ořezy stromů, frézování pařezů - Dřevořezby Míšek",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 2
+          },
+          {
+            "rank": 2,
+            "title": "Kácení stromů, frézovaní pařezů",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 2
+          },
+          {
+            "rank": 3,
+            "title": "Tomáš Duchoň | Stromolezec",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 14
+          },
+          {
+            "rank": 4,
+            "title": "Kácení a ořezy stromů, frézování pařezů - Arboristika Míšek",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 15
+          }
+        ],
+        "own": {
+          "organic": null,
+          "localPack": null
+        }
+      },
+      {
+        "keyword": "kácení stromů cena",
+        "location": "praha",
+        "cluster": "cena",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "arboristika-rizikove-kaceni.cz",
+            "url": "https://arboristika-rizikove-kaceni.cz/de/cenik",
+            "title": "Preise | Arboristika"
+          },
+          {
+            "rank": 2,
+            "domain": "www.hortenzie-zahrady.cz",
+            "url": "https://www.hortenzie-zahrady.cz/ru/cenik/",
+            "title": "Прайс-лист - Hortenzie zahrady"
+          },
+          {
+            "rank": 3,
+            "domain": "pobocka.cz",
+            "url": "https://pobocka.cz/plzensky-kraj/vyhledavani?q=k%C3%A1cen%C3%AD",
+            "title": "Vyhledávání: kácení - katalog firem Pobočka.cz"
+          },
+          {
+            "rank": 4,
+            "domain": "zahradnici26.webnode.cz",
+            "url": "https://zahradnici26.webnode.cz/cenik/",
+            "title": "Ceník - zahradnici - Webnode"
+          },
+          {
+            "rank": 5,
+            "domain": "zrobee.cz",
+            "url": "https://zrobee.cz/sluzby/zahrada/kaceni-rizikovych-stromu-lezeckou-technikou/plzen",
+            "title": "Kácení rizikových stromů lezeckou technikou · Plzeň | Zrobee"
+          },
+          {
+            "rank": 6,
+            "domain": "zahradnici.webnode.cz",
+            "url": "https://zahradnici.webnode.cz/news/cenik-/",
+            "title": "Ceník - Zahradnici-Jana Malenčuková - Webnode"
+          },
+          {
+            "rank": 7,
+            "domain": "eshop.naturacentrum.cz",
+            "url": "https://eshop.naturacentrum.cz/blog/cenik/",
+            "title": "Ceník - Sekání trávy"
+          },
+          {
+            "rank": 8,
+            "domain": "www.zahradnickesluzby.kvalitne.cz",
+            "url": "http://www.zahradnickesluzby.kvalitne.cz/cenik.php",
+            "title": "Ceník služeb"
+          }
+        ],
+        "localPack": [],
+        "own": {
+          "organic": null,
+          "localPack": null
+        }
+      },
+      {
+        "keyword": "kácení stromů ceník",
+        "location": "praha",
+        "cluster": "cena",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "arboristika-rizikove-kaceni.cz",
+            "url": "https://arboristika-rizikove-kaceni.cz/de/cenik",
+            "title": "Preise | Arboristika"
+          },
+          {
+            "rank": 2,
+            "domain": "www.veronikastepanova.cz",
+            "url": "https://www.veronikastepanova.cz/cenik",
+            "title": "Ceník – ZahradyBerta"
+          },
+          {
+            "rank": 3,
+            "domain": "we-wood.eu",
+            "url": "https://we-wood.eu/kolik-stoji-kaceni-stromu-v-praze-2025-realne-priklady-rozpeti-a-kalkulacka-poptavky/",
+            "title": "Kolik stojí kácení stromů v Praze (2025): reálné příklady, rozpětí a kalkulačka ..."
+          },
+          {
+            "rank": 4,
+            "domain": "eshop.naturacentrum.cz",
+            "url": "https://eshop.naturacentrum.cz/blog/cenik/",
+            "title": "Ceník - Sekání trávy"
+          },
+          {
+            "rank": 5,
+            "domain": "zahradnici.webnode.cz",
+            "url": "https://zahradnici.webnode.cz/news/cenik-/",
+            "title": "Ceník - Zahradnici-Jana Malenčuková - Webnode"
+          },
+          {
+            "rank": 6,
+            "domain": "zrobee.cz",
+            "url": "https://zrobee.cz/sluzby/zahrada/arboristika-a-osetreni-stromu",
+            "title": "Arboristika a ošetření stromů | Poptávkový portál řemesel a služeb"
+          },
+          {
+            "rank": 7,
+            "domain": "www.poradte.cz",
+            "url": "https://www.poradte.cz/amp/zahrada-a-rostliny/1230-hledam-cenik-rizikoveho-kaceni.html",
+            "title": "Hledám ceník rizikového kácení"
+          },
+          {
+            "rank": 8,
+            "domain": "zrobee.cz",
+            "url": "https://zrobee.cz/sluzby/zahrada/kaceni-rizikovych-stromu-lezeckou-technikou/plzen",
+            "title": "Kácení rizikových stromů lezeckou technikou · Plzeň | Zrobee"
+          }
+        ],
+        "localPack": [],
+        "own": {
+          "organic": null,
+          "localPack": null
+        }
+      },
+      {
+        "keyword": "rizikové kácení stromů cena",
+        "location": "praha",
+        "cluster": "cena",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "arboristika-rizikove-kaceni.cz",
+            "url": "https://arboristika-rizikove-kaceni.cz/de/cenik",
+            "title": "Preise | Arboristika"
+          },
+          {
+            "rank": 2,
+            "domain": "zrobee.cz",
+            "url": "https://zrobee.cz/sluzby/zahrada/kaceni-rizikovych-stromu-lezeckou-technikou/pisek",
+            "title": "Kácení rizikových stromů Písek | Ověření profíci - Zrobee"
+          },
+          {
+            "rank": 3,
+            "domain": "www.poradte.cz",
+            "url": "https://www.poradte.cz/amp/zahrada-a-rostliny/1230-hledam-cenik-rizikoveho-kaceni.html",
+            "title": "Hledám ceník rizikového kácení"
+          },
+          {
+            "rank": 4,
+            "domain": "zrobee.cz",
+            "url": "https://zrobee.cz/cenik/kaceni-rizikovych-stromu-lezeckou-technikou",
+            "title": "Ceník kácení rizikových stromů lezeckou technikou 2026 - Zrobee"
+          },
+          {
+            "rank": 5,
+            "domain": "zrobee.cz",
+            "url": "https://zrobee.cz/sluzby/zahrada/arboristika-a-osetreni-stromu",
+            "title": "Arboristika a ošetření stromů | Poptávkový portál řemesel a služeb"
+          },
+          {
+            "rank": 6,
+            "domain": "www.hlidacstatu.cz",
+            "url": "https://www.hlidacstatu.cz/KopiePrilohy/21624801?hash=29bfa2ea197752c0f8e643737fe3e4a3e551cae375705d274946121abed0d22c",
+            "title": "CENOVÁ NABÍDKA Arboristické práce a rizikové kácení"
+          },
+          {
+            "rank": 7,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/sluzby/nabidka/kaceni-rizikovych-stromu-13370922-15883",
+            "title": "Kácení a ořez rizikových stromů - Ing. Pavel Kuba"
+          },
+          {
+            "rank": 8,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/Remesla-a-sluzby/Stavebni-sluzby/Stavebne-remeslne-prace/Vyskove-prace/Za-pomoci-horolezecke-techniky/Rizikove-kaceni-stromu?prodejna",
+            "title": "Rizikové kácení stromů provozovna"
+          },
+          {
+            "rank": 9,
+            "domain": "zrobee.cz",
+            "url": "https://zrobee.cz/sluzby/zahrada/kaceni-rizikovych-stromu-lezeckou-technikou/karvina",
+            "title": "Kácení rizikových stromů lezeckou technikou | Karviná - Zrobee"
+          }
+        ],
+        "localPack": [
+          {
+            "rank": 1,
+            "title": "Kácení stromů Praha",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 18
+          },
+          {
+            "rank": 2,
+            "title": "ARBEX - Prořezy a rizikové kácení stromů",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 7
+          },
+          {
+            "rank": 3,
+            "title": "Rizikové kácení a prořez stromů - Tree Works",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 16
+          },
+          {
+            "rank": 4,
+            "title": "Rizika bez rizika",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 29
+          }
+        ],
+        "own": {
+          "organic": null,
+          "localPack": null
+        }
+      },
+      {
+        "keyword": "frézování pařezů",
+        "location": "praha",
+        "cluster": "frezovani",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "www.bydlenihned.cz",
+            "url": "https://www.bydlenihned.cz/1199-jak-se-zbavit-parezu-na-zahrade-nejlepsi-zpusoby-jak-odstranit-i-vyuzit-parez/",
+            "title": "Jak využít pařez na zahradě? - Magazín o bydlení | BydleniHned.cz"
+          },
+          {
+            "rank": 2,
+            "domain": "zahradaweb.cz",
+            "url": "https://zahradaweb.cz/mechanizacni-prostredky-pro-odstranovani-porostu-a-zbytku-verejne-zelene/",
+            "title": "Mechanizační prostředky pro odstraňování porostů a zbytků ..."
+          },
+          {
+            "rank": 3,
+            "domain": "zahrada-zemas.webnode.cz",
+            "url": "https://zahrada-zemas.webnode.cz/nase-sluzby/odstranovani-parezu/",
+            "title": "Odstraňování pařezů - Zahrada-zemas - Webnode"
+          },
+          {
+            "rank": 4,
+            "domain": "www.liviz.cz",
+            "url": "https://www.liviz.cz/5-tipu-jak-uspesne-vyfrezovat-parez/",
+            "title": "5 tipů jak úspěšně vyfrézovat pařez - Liviz.cz"
+          },
+          {
+            "rank": 5,
+            "domain": "www.frezujemeparezy.cz",
+            "url": "https://www.frezujemeparezy.cz/single-post/odstran%C4%9Bn%C3%AD-pa%C5%99ezu-a-postupn%C3%A9-k%C3%A1cen%C3%AD-z-plo%C5%A1iny",
+            "title": "Odstranění pařezu a postupné kácení z plošiny"
+          },
+          {
+            "rank": 6,
+            "domain": "www.spotrebitelov.cz",
+            "url": "https://www.spotrebitelov.cz/clanky/jak-se-zbavit-parezu-na-zahrade-cesi-netusi-ze-freza-je-zbytecna-staci-sacek-za-15-kc-z-kazde-kuchyne/",
+            "title": "Jak se zbavit pařezu na zahradě? Češi netuší, že fréza je zbytečná. Stačí ..."
+          }
+        ],
+        "localPack": [],
+        "own": {
+          "organic": null,
+          "localPack": null
+        }
+      },
+      {
+        "keyword": "frézování pařezů ceník",
+        "location": "praha",
+        "cluster": "frezovani",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/stitek/frezovani-parezu/kraj-liberecky/ceska-lipa/1594-ceska-lipa",
+            "title": "Frézování pařezů Česká Lípa"
+          },
+          {
+            "rank": 2,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/stitek/frezovani-parezu/Remesla-a-sluzby/Remesla/Zahradnictvi/kraj-stredocesky/praha-vychod/4155-celakovice",
+            "title": "Frézování pařezů, Zahradnictví Čelákovice"
+          },
+          {
+            "rank": 3,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/stitek/frezovani-parezu/kraj-plzensky/plzen-mesto",
+            "title": "Frézování pařezů Plzeň-město"
+          },
+          {
+            "rank": 4,
+            "domain": "www.frezovaniparezu.cz",
+            "url": "https://www.frezovaniparezu.cz/index.php?kraj=JIHOMORAVSKY",
+            "title": "Jihomoravský - Frézování pařezů"
+          },
+          {
+            "rank": 5,
+            "domain": "www.strakonak.cz",
+            "url": "https://www.strakonak.cz/inzerat-3449-likvidace-parezu/",
+            "title": "Likvidace pařezů | Služby a řemesla | Inzerce | Strakonice"
+          },
+          {
+            "rank": 6,
+            "domain": "www.facebook.com",
+            "url": "https://www.facebook.com/groups/118111280716/posts/10176780933950717/",
+            "title": "🌳 Frézování pařezů – poslední volný termín!"
+          },
+          {
+            "rank": 7,
+            "domain": "www.sluzbyosek.cz",
+            "url": "https://www.sluzbyosek.cz/wp-content/uploads/2024/01/Cenikfrezovani2024.pdf",
+            "title": "Ceník poskytovaných služeb pro rok 2024"
+          },
+          {
+            "rank": 8,
+            "domain": "www.odstraneniparezu.cz",
+            "url": "http://www.odstraneniparezu.cz/cenik.html",
+            "title": "Ceník - Odstranění pařezů.cz"
+          }
+        ],
+        "localPack": [],
+        "own": {
+          "organic": null,
+          "localPack": null
+        }
+      },
+      {
+        "keyword": "odstranění pařezů",
+        "location": "praha",
+        "cluster": "frezovani",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "www.youtube.com",
+            "url": "https://www.youtube.com/watch?v=uSKdaxyjOys",
+            "title": "frézování pařezů, odstranění pařezů, likvidace pařezů"
+          },
+          {
+            "rank": 2,
+            "domain": "www.zahrada.cz",
+            "url": "https://www.zahrada.cz/forum/realizace-a-udrzba-zahrad/odstraneni-parezu-4050/?kotva=odstraneni-parezu-110502",
+            "title": "Odstranění pařezu"
+          },
+          {
+            "rank": 3,
+            "domain": "mujferda.cz",
+            "url": "https://mujferda.cz/a-30-jak-se-zbavit-parezu-na-zahrade-13",
+            "title": "Jak na odstranění pařezu bez zbytečného ničení zad i drahé ..."
+          },
+          {
+            "rank": 4,
+            "domain": "stromolezectvimartinsilarsweb.webmium.com",
+            "url": "http://stromolezectvimartinsilarsweb.webmium.com/frezovani-parezu",
+            "title": "Frézování a likvidace pařezů - Stromolezectví - Martin Šilar"
+          },
+          {
+            "rank": 5,
+            "domain": "www.poradte.cz",
+            "url": "https://www.poradte.cz/amp/zahrada-a-rostliny/6199-odstraneni-parezu.html",
+            "title": "Odstranění pařezu"
+          },
+          {
+            "rank": 6,
+            "domain": "zahradaweb.cz",
+            "url": "https://zahradaweb.cz/mechanizacni-prostredky-pro-odstranovani-porostu-a-zbytku-verejne-zelene/",
+            "title": "Mechanizační prostředky pro odstraňování porostů a zbytků ..."
+          },
+          {
+            "rank": 7,
+            "domain": "snadnobydlet.cz",
+            "url": "https://snadnobydlet.cz/tema/odstraneni-parezu/",
+            "title": "odstranění pařezu Archives - SnadnoBydlet.cz"
+          }
+        ],
+        "localPack": [],
+        "own": {
+          "organic": null,
+          "localPack": null
+        }
+      },
+      {
+        "keyword": "povolení ke kácení stromů",
+        "location": "praha",
+        "cluster": "povoleni",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "www.rumburk.cz",
+            "url": "https://www.rumburk.cz/aktuality.html?n=zadost-o-povoleni-kaceni-stromu&id_clanky=20646",
+            "title": "https://www.rumburk.cz/aktuality.html?n=zadost-o-p..."
+          },
+          {
+            "rank": 2,
+            "domain": "www.zahradni-web.cz",
+            "url": "https://www.zahradni-web.cz/jak-napsat-zadost-o-povoleni-kaceni-drevin/amp/",
+            "title": "Jak napsat žádost o povolení kácení dřevin? | Průvodce procesem"
+          },
+          {
+            "rank": 3,
+            "domain": "greon.cz",
+            "url": "https://greon.cz/blog/co-pripravit-pro-nabidku-kaceni/",
+            "title": "Poptávka kácení stromu: co vyfotit a na co nezapomenout | GREON"
+          },
+          {
+            "rank": 4,
+            "domain": "www.drevostavitel.cz",
+            "url": "https://www.drevostavitel.cz/clanek/na-pokaceni-stromu-uz-jen-par-dni/94754",
+            "title": "Kácení dřevin je doporučeno v období vegetačního klidu"
+          },
+          {
+            "rank": 5,
+            "domain": "zahradkarskaporadna.cz",
+            "url": "https://zahradkarskaporadna.cz/clanek-10159-jak-na-kaceni-stromu",
+            "title": "Jak na kácení stromů?"
+          },
+          {
+            "rank": 6,
+            "domain": "strednicechy.rozhlas.cz",
+            "url": "https://strednicechy.rozhlas.cz/budete-na-svem-pozemku-kacet-dreviny-zjistete-si-zda-nepotrebujete-povoleni-9185683",
+            "title": "Budete na svém pozemku kácet dřeviny? Zjistěte si, zda ..."
+          },
+          {
+            "rank": 7,
+            "domain": "vasclanek.cz",
+            "url": "https://vasclanek.cz/jak-kdy-kacet-stromy-jakym-povolenim/",
+            "title": "Jak a kdy kácet stromy a s jakým povolením - Váš článek"
+          },
+          {
+            "rank": 8,
+            "domain": "geoportal.gov.cz",
+            "url": "https://geoportal.gov.cz/web/guest/kaceni",
+            "title": "Georeport - Ochrana přírody - Kácení"
+          }
+        ],
+        "localPack": [],
+        "own": {
+          "organic": null,
+          "localPack": null
+        }
+      },
+      {
+        "keyword": "kácení stromů bez povolení",
+        "location": "praha",
+        "cluster": "povoleni",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "www.mujrozhlas.cz",
+            "url": "https://www.mujrozhlas.cz/radioporadna/kaceni-na-zahrade-bez-povoleni-jen-v-nekterych-pripadech",
+            "title": "Kácení na zahradě bez povolení? Jen v některých případech"
+          },
+          {
+            "rank": 2,
+            "domain": "kaposgreen.cz",
+            "url": "https://kaposgreen.cz/en/slovnik-pojmu/povoleni-ke-kaceni/",
+            "title": "Povolení ke kácení stromů: kdy je potřeba a jak o něj požádat"
+          },
+          {
+            "rank": 3,
+            "domain": "www.krs2007.cz",
+            "url": "https://www.krs2007.cz/strana/poradenstvi/",
+            "title": "Poradenství - rizikové kácení stromů, péče o zeleň - KRS 2007"
+          },
+          {
+            "rank": 4,
+            "domain": "venkovniprace.cz",
+            "url": "https://venkovniprace.cz/vyskove-prace/rizikove-kaceni-stromu-2/",
+            "title": "Rizikové kácení stromů - Venkovní práce"
+          },
+          {
+            "rank": 5,
+            "domain": "denikreferendum.cz",
+            "url": "https://denikreferendum.cz/clanek/2755-mladsi-a-tenke-stromy-lze-stale-kacet-bez-povoleni",
+            "title": "Mladší a tenké stromy lze stále kácet bez povolení"
+          },
+          {
+            "rank": 6,
+            "domain": "silvarium.cz",
+            "url": "https://silvarium.cz/zpravy-z-oboru-lesnictvi-a-drevarstvi/stromy-u-trati-mimo-lesy-nesmeji-byt-bez-povoleni-pokaceny-ctk",
+            "title": "Stromy u tratí mimo lesy nesmějí být bez povolení pokáceny (ČTK)"
+          },
+          {
+            "rank": 7,
+            "domain": "www.dumazahrada.cz",
+            "url": "https://www.dumazahrada.cz/clanek/kaceni-stromu-20120925.html",
+            "title": "Jak a kdy kácet stromy a s jakým povolením"
+          },
+          {
+            "rank": 8,
+            "domain": "www.bsarbo.cz",
+            "url": "https://www.bsarbo.cz/kaceni-stromu-bez-pristupu-techniky/",
+            "title": "Kácení stromu bez přístupu techniky bezpečně"
+          },
+          {
+            "rank": 9,
+            "domain": "www.bezplatnapravniporadna.cz",
+            "url": "https://www.bezplatnapravniporadna.cz/obcanske-pravo/darovani-vlastnictvi/16422-kaceni-stromu-bez-povoleni-uradu-zmena-zakona-2013.html",
+            "title": "Kácení stromů bez povolení úřadu - změna zákona 2013"
+          }
+        ],
+        "localPack": [],
+        "own": {
+          "organic": null,
+          "localPack": null
+        }
+      },
+      {
+        "keyword": "žádost o kácení stromů",
+        "location": "praha",
+        "cluster": "povoleni",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "hzscr.gov.cz",
+            "url": "https://hzscr.gov.cz/clanek/model-prvku-kaceni-stromu.aspx",
+            "title": "https://hzscr.gov.cz/clanek/model-prvku-kaceni-str..."
+          },
+          {
+            "rank": 2,
+            "domain": "uholicky.chytreformulare.cz",
+            "url": "https://uholicky.chytreformulare.cz/form/9?return_url=%2F",
+            "title": "Žádost o povolení kácení dřevin rostoucí mimo les - Úholičky"
+          },
+          {
+            "rank": 3,
+            "domain": "www.praha16.eu",
+            "url": "https://www.praha16.eu/seniori/prakticke-info/potrebuji-si-vyridit-1/zivotni-prostredi/kaceni-drevin-rostoucich-mimo-les/",
+            "title": "Oficiální stránky Městská část Praha 16 - Kiosek-nemazat"
+          },
+          {
+            "rank": 4,
+            "domain": "adresar.cz",
+            "url": "https://adresar.cz/public/kapitola.phtml?kapitola=136136",
+            "title": "Novela vyhlášky o ochraně dřevin a povolování jejich kácení"
+          },
+          {
+            "rank": 5,
+            "domain": "www.zahradni-web.cz",
+            "url": "https://www.zahradni-web.cz/jak-napsat-zadost-o-povoleni-kaceni-drevin/amp/",
+            "title": "Jak napsat žádost o povolení kácení dřevin? | Průvodce procesem"
+          },
+          {
+            "rank": 6,
+            "domain": "www.satalice.cz",
+            "url": "https://www.satalice.cz/namet/3545-jak-vyridim-povoleni-kaceni-drevin-rostoucich-mimo-les",
+            "title": "Jak vyřídím povolení kácení dřevin rostoucích mimo les - Praha-Satalice"
+          },
+          {
+            "rank": 7,
+            "domain": "www.kosmonosy.cz",
+            "url": "https://www.kosmonosy.cz/prakticke-info/potrebuji-zaridit/zivotni-prostredi-1/povoleni-kaceni/",
+            "title": "povolení kácení - Oficiální stránky města Kosmonosy"
+          },
+          {
+            "rank": 8,
+            "domain": "sekanitravy-olomouc.cz",
+            "url": "https://sekanitravy-olomouc.cz/kaceni-stromu-jak-ziskat-povoleni/",
+            "title": "Kácení stromů: Jak získat potřebné povolení a postupovat správně"
+          }
+        ],
+        "localPack": [],
+        "own": {
+          "organic": null,
+          "localPack": null
+        }
+      },
+      {
+        "keyword": "kdy se mohou kácet stromy",
+        "location": "praha",
+        "cluster": "povoleni",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "www.mesto-milovice.cz",
+            "url": "https://www.mesto-milovice.cz/chci-pokacet-strom-na-sve-zahrade/d-1160",
+            "title": "Chci pokácet strom na své zahradě"
+          },
+          {
+            "rank": 2,
+            "domain": "m.tretiruka.cz",
+            "url": "http://m.tretiruka.cz/news/mohu-jen-tak-pokacet-strom/",
+            "title": "Mohu jen tak pokácet strom?"
+          },
+          {
+            "rank": 3,
+            "domain": "m.instory.cz",
+            "url": "https://m.instory.cz/hobby/3062-pokud-se-chystate-kacet-stromy-prave-ted-je-ten-spravny-cas-jak-na-to.html",
+            "title": "Pokud se chystáte kácet stromy, právě teď je ten správný čas. Jak na to?"
+          },
+          {
+            "rank": 4,
+            "domain": "vasclanek.cz",
+            "url": "https://vasclanek.cz/jak-kdy-kacet-stromy-jakym-povolenim/",
+            "title": "Jak a kdy kácet stromy a s jakým povolením - Váš článek"
+          },
+          {
+            "rank": 5,
+            "domain": "strednicechy.rozhlas.cz",
+            "url": "https://strednicechy.rozhlas.cz/budete-na-svem-pozemku-kacet-dreviny-zjistete-si-zda-nepotrebujete-povoleni-9185683",
+            "title": "Budete na svém pozemku kácet dřeviny? Zjistěte si, zda ..."
+          },
+          {
+            "rank": 6,
+            "domain": "zemedelec.cz",
+            "url": "https://zemedelec.cz/ovocne-stromy-lze-nyni-kacet-i-mimo-zahrady/",
+            "title": "Ovocné stromy lze nyní kácet i mimo zahrady"
+          },
+          {
+            "rank": 7,
+            "domain": "srdceprirode.cz",
+            "url": "https://srdceprirode.cz/kaceni-stromu-na-zahrade-potrebuji-povoleni/",
+            "title": "Kácení dřevin na zahradě – potřebuji povolení?"
+          },
+          {
+            "rank": 8,
+            "domain": "www.bsarbo.cz",
+            "url": "https://www.bsarbo.cz/povoleni-kaceni-stromu/",
+            "title": "Kdy potřebujete povolení kácení stromu na zahradě"
+          }
+        ],
+        "localPack": [],
+        "own": {
+          "organic": null,
+          "localPack": null
+        }
+      },
+      {
+        "keyword": "kácení stromů",
+        "location": "praha",
+        "cluster": "obecne",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "kacenipraha.cz",
+            "url": "https://kacenipraha.cz/",
+            "title": "Kácení stromů Praha"
+          },
+          {
+            "rank": 2,
+            "domain": "www.cizp.gov.cz",
+            "url": "https://www.cizp.gov.cz/obratte-se-na-nas/nejcasteji-kladene-otazky-a-odpovedi/kdy-se-smi-provadet-kaceni-a-orez-drevin",
+            "title": "Kdy se smí provádět kácení a ořez dřevin"
+          },
+          {
+            "rank": 3,
+            "domain": "www.levne-kaceni.cz",
+            "url": "https://www.levne-kaceni.cz/",
+            "title": "Levné kácení stromů: Úvodní stránka"
+          },
+          {
+            "rank": 4,
+            "domain": "portal.gov.cz",
+            "url": "https://portal.gov.cz/sluzby-vs/povoleni-kaceni-drevin-rostoucich-mimo-les-S7222",
+            "title": "Povolení kácení dřevin rostoucích mimo les"
+          },
+          {
+            "rank": 5,
+            "domain": "rikast.cz",
+            "url": "https://rikast.cz/cenik-kaceni-stromu/",
+            "title": "Ceník kácení stromů • Zajímá vás cena kácení stromu?"
+          },
+          {
+            "rank": 6,
+            "domain": "www.husqvarna.com",
+            "url": "https://www.husqvarna.com/cz/objevujte-a-ucte-se/6-kroku-pro-uspesne-kaceni-stromu/",
+            "title": "6 kroků pro úspěšné kácení stromů"
+          },
+          {
+            "rank": 7,
+            "domain": "www.zahradnispecialista.cz",
+            "url": "https://www.zahradnispecialista.cz/zahrady/rezani-a-kaceni-stromu/",
+            "title": "Prořezávání, řezání a kácení stromů"
+          },
+          {
+            "rank": 8,
+            "domain": "www.stromnastrese.cz",
+            "url": "https://www.stromnastrese.cz/",
+            "title": "KácímeStromyLevně,rizikové kácení stromů na severu Čech."
+          }
+        ],
+        "localPack": [
+          {
+            "rank": 1,
+            "title": "Kácení stromů Praha",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 18
+          },
+          {
+            "rank": 2,
+            "title": "ARBEX - Prořezy a rizikové kácení stromů",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 7
+          },
+          {
+            "rank": 3,
+            "title": "Lesarb - Lesnické a arboristické práce",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 30
+          },
+          {
+            "rank": 4,
+            "title": "Václav Dufek - rizikové kácení stromů",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 61
+          }
+        ],
+        "own": {
+          "organic": null,
+          "localPack": null
+        }
+      },
+      {
+        "keyword": "rizikové kácení stromů",
+        "location": "praha",
+        "cluster": "obecne",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "specialnivyskoveprace.cz",
+            "url": "https://specialnivyskoveprace.cz/sluzby/stromy/rizikove-kaceni/",
+            "title": "Rizikové kácení stromů Praha: postupně bez jeřábu | ČSN EN 1891"
+          },
+          {
+            "rank": 2,
+            "domain": "www.facebook.com",
+            "url": "https://www.facebook.com/rizikovekacenipraha/",
+            "title": "Rizikové kácení stromů Praha | Prague"
+          },
+          {
+            "rank": 3,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/stitek/arborista/Remesla-a-sluzby/Stavebni-sluzby/Stavebne-remeslne-prace/Vyskove-prace/Za-pomoci-horolezecke-techniky/Rizikove-kaceni-stromu/kraj-praha/praha-8/3468-praha",
+            "title": "Arborista, Rizikové kácení stromů Praha"
+          },
+          {
+            "rank": 4,
+            "domain": "zahradystromy.cz",
+            "url": "https://zahradystromy.cz/",
+            "title": "Rizikové kácení stromů a arboristika Praha a okolí"
+          },
+          {
+            "rank": 5,
+            "domain": "ostep-plzen.cz",
+            "url": "https://ostep-plzen.cz/blog/arboristicke-prace/",
+            "title": "Arboristické práce Plzeň"
+          },
+          {
+            "rank": 6,
+            "domain": "www.arbo-plzen.cz",
+            "url": "https://www.arbo-plzen.cz/sluzby/rizikove-kaceni-stromu/",
+            "title": "Rizikové kácení stromů"
+          },
+          {
+            "rank": 7,
+            "domain": "kaceni-rezani-stromu.webnode.cz",
+            "url": "https://kaceni-rezani-stromu.webnode.cz/",
+            "title": "Rizikové kácení stromů"
+          },
+          {
+            "rank": 8,
+            "domain": "www.firmy.cz",
+            "url": "https://www.firmy.cz/stitek/arborista/Remesla-a-sluzby/Stavebni-sluzby/Stavebne-remeslne-prace/Vyskove-prace/Za-pomoci-horolezecke-techniky/Rizikove-kaceni-stromu/kraj-stredocesky/praha-zapad",
+            "title": "Arborista, Rizikové kácení stromů Praha-západ"
+          }
+        ],
+        "localPack": [
+          {
+            "rank": 1,
+            "title": "ARBEX - Prořezy a rizikové kácení stromů",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 7
+          },
+          {
+            "rank": 2,
+            "title": "Kácení stromů Praha",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 18
+          },
+          {
+            "rank": 3,
+            "title": "Rizikové kácení a prořez stromů - Tree Works",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 16
+          },
+          {
+            "rank": 4,
+            "title": "Václav Dufek - rizikové kácení stromů",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 61
+          }
+        ],
+        "own": {
+          "organic": null,
+          "localPack": null
+        }
+      },
+      {
+        "keyword": "prořez stromů",
+        "location": "praha",
+        "cluster": "obecne",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "dobrebydlet.eu",
+            "url": "https://dobrebydlet.eu/prorezavani-stromu-jak-na-to/",
+            "title": "Prořezávání stromů – jak na to – Dobře Bydlet"
+          },
+          {
+            "rank": 2,
+            "domain": "www.stromovec.com",
+            "url": "http://www.stromovec.com/reference-900006.html",
+            "title": "Reference - kácení a prořezávání stromů - arborista Praha"
+          },
+          {
+            "rank": 3,
+            "domain": "sekanitravy-olomouc.cz",
+            "url": "https://sekanitravy-olomouc.cz/prorezavani-stromu/",
+            "title": "Prořezávání stromů: Jak správně pečovat o stromy ve vaší zahradě"
+          },
+          {
+            "rank": 4,
+            "domain": "kacenikafka.webnode.cz",
+            "url": "https://kacenikafka.webnode.cz/zpusoby-prorezu-kaceni-/",
+            "title": "Způsoby prořezů,kácení - Kacenikafka - Webnode"
+          },
+          {
+            "rank": 5,
+            "domain": "kutilove.cz",
+            "url": "https://kutilove.cz/clanek-2343-tipy-na-prorezavani-stromu.html",
+            "title": "Tipy na prořezávání stromů"
+          },
+          {
+            "rank": 6,
+            "domain": "primanapady.cz",
+            "url": "https://primanapady.cz/video-396218-spravne-prorezavani-stromu",
+            "title": "Správné prořezávání stromů"
+          },
+          {
+            "rank": 7,
+            "domain": "tn.nova.cz",
+            "url": "https://tn.nova.cz/zpravodajstvi/clanek/232242-velky-navod-jak-spravne-prorezavat-stromy",
+            "title": "VELKÝ NÁVOD: Jak správně prořezávat stromy? - TN.cz - TV Nova"
+          }
+        ],
+        "localPack": [],
+        "own": {
+          "organic": null,
+          "localPack": null
+        }
+      },
+      {
+        "keyword": "ořez stromů",
+        "location": "praha",
+        "cluster": "obecne",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "www.arbono.cz",
+            "url": "https://www.arbono.cz/osetrovani-a-rezy-stromu/",
+            "title": "Ošetřování a řezy stromů - - O nás -"
+          },
+          {
+            "rank": 2,
+            "domain": "www.youtube.com",
+            "url": "https://www.youtube.com/watch?v=T8Lf3yaXyWE",
+            "title": "Kácení stromu Stihl MS 260 Podélný řez kmene - Felling Tree Chainsaw ..."
+          },
+          {
+            "rank": 3,
+            "domain": "www.netkatalog.cz",
+            "url": "https://www.netkatalog.cz/katalog/sluzby/kaceni-stromu-orezy-a-osetrovani-stromu/pisek/",
+            "title": "Kácení stromů, ořezy a ošetřování stromů – Písek"
+          },
+          {
+            "rank": 4,
+            "domain": "arboristika-kaceni-prorezy.webnode.cz",
+            "url": "https://arboristika-kaceni-prorezy.webnode.cz/sluzby/orezy-stromu/",
+            "title": "Ořezy stromů :: arboristika-kaceni-prorezy"
+          },
+          {
+            "rank": 5,
+            "domain": "www.stromovec.com",
+            "url": "http://www.stromovec.com/reference-900006.html",
+            "title": "Reference - kácení a prořezávání stromů - arborista Praha"
+          },
+          {
+            "rank": 6,
+            "domain": "www.facebook.com",
+            "url": "https://www.facebook.com/malostroje.cz/videos/rizikov%C3%A9-k%C3%A1cen%C3%AD-strom%C5%AF-bagrem-v-bezprost%C5%99edn%C3%AD-bl%C3%ADzkosti-budovy/484351346994177/",
+            "title": "Ještě pár záběrů z kácení dvou velkých ořechů v bezprostřední blízkosti ..."
+          },
+          {
+            "rank": 7,
+            "domain": "ostep-plzen.cz",
+            "url": "https://ostep-plzen.cz/blog/arboristicke-prace/",
+            "title": "Arboristické práce Plzeň"
+          }
+        ],
+        "localPack": [
+          {
+            "rank": 1,
+            "title": "ARBEX - Prořezy a rizikové kácení stromů",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 7
+          },
+          {
+            "rank": 2,
+            "title": "Rizikové kácení a prořez stromů - Tree Works",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 16
+          },
+          {
+            "rank": 3,
+            "title": "Stromoskop",
+            "domain": "www.google.com",
+            "rating": 5,
+            "votes": 43
+          }
+        ],
+        "own": {
+          "organic": null,
+          "localPack": null
+        }
+      },
+      {
+        "keyword": "kácení stromů na zahradě",
+        "location": "praha",
+        "cluster": "obecne",
+        "organic": [
+          {
+            "rank": 1,
+            "domain": "www.prazskypatriot.cz",
+            "url": "https://www.prazskypatriot.cz/jak-resit-rizikove-kaceni-stromu-ve-meste/",
+            "title": "Jak řešit rizikové kácení stromů ve městě?"
+          },
+          {
+            "rank": 2,
+            "domain": "www.modrastrecha.cz",
+            "url": "https://www.modrastrecha.cz/forum/zahrada/kaceni-stromu-jak-postupovat/",
+            "title": "Kácení stromů, jak postupovat? - Zahrada"
+          },
+          {
+            "rank": 3,
+            "domain": "www.youtube.com",
+            "url": "https://www.youtube.com/watch?v=FYggLig2D4c",
+            "title": "Rizikové kácení dvou vzrostlých stromů"
+          },
+          {
+            "rank": 4,
+            "domain": "vse-pro-stromy.webnode.cz",
+            "url": "https://vse-pro-stromy.webnode.cz/rizikove-kaceni/",
+            "title": "Rizikové kácení - Péče o stromy - Ing. Petr Pěta"
+          },
+          {
+            "rank": 5,
+            "domain": "www.primaprostor.cz",
+            "url": "https://www.primaprostor.cz/cesi-nesmi-kacet-stromy-na-vlastni-zahrade-kdo-tohle-porusi-muze-dostat-pokutu-i-100-00-kc-a-vetsina-to-vubec-netusi/",
+            "title": "Češi nesmí kácet stromy na vlastní zahradě. Kdo tohle poruší, může ..."
+          },
+          {
+            "rank": 6,
+            "domain": "www.jaktak.cz",
+            "url": "https://www.jaktak.cz/jak-legalne-pokacet-dreviny.html",
+            "title": "Jak legálně pokácet dřeviny"
+          },
+          {
+            "rank": 7,
+            "domain": "www.moje-bydleni.com",
+            "url": "https://www.moje-bydleni.com/kdy-a-za-jakych-okolnosti-je-mozne-kacet-stromy/",
+            "title": "Kdy a za jakých okolností je možné kácet stromy"
+          },
+          {
+            "rank": 8,
+            "domain": "vasclanek.cz",
+            "url": "https://vasclanek.cz/jak-kdy-kacet-stromy-jakym-povolenim/",
+            "title": "Jak a kdy kácet stromy a s jakým povolením - Váš článek"
+          }
+        ],
+        "localPack": [],
+        "own": {
+          "organic": null,
+          "localPack": null
+        }
+      }
+    ]
   }
 }
