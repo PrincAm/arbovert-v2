@@ -11,7 +11,7 @@ const GSC_TOKEN_URL = 'https://oauth2.googleapis.com/token';
 const GSC_API = 'https://www.googleapis.com/webmasters/v3';
 const SERP_URL =
   'https://api.dataforseo.com/v3/serp/google/organic/live/advanced';
-const SERP_DEPTH = 20;
+const SERP_DEPTH = 10;
 const SERP_PRICE_PER_10_RESULTS = 0.002;
 // DataForSEO reads the third part of location_coordinate as a radius in millimetres (199 to 199999).
 const SERP_RADIUS_MM = 200;

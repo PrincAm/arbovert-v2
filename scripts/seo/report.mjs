@@ -49,7 +49,7 @@ function render(current, baseline) {
       totals(gscNow, gscBase)
     ),
     section('Tracked keywords', current.serp, () =>
-      trackedKeywords(serpNow, serpBase)
+      trackedKeywords(serpNow, serpBase, gscNow, gscBase)
     ),
     section('Top 25 queries by impressions', current.searchConsole, () =>
       topQueries(gscNow, gscBase)
@@ -62,8 +62,8 @@ function render(current, baseline) {
     section('Pages by clicks', current.searchConsole, () =>
       pages(gscNow, gscBase)
     ),
-    section('Competitors new in a top 3', current.serp, () =>
-      newCompetitors(serpNow, serpBase, baseline, current.domain)
+    section('Competitors new in a local-pack top 3', current.serp, () =>
+      newCompetitors(serpNow, serpBase, baseline)
     ),
   ];
   return `${sections.join('\n\n')}\n`;
@@ -125,32 +125,45 @@ function totals(now, base) {
   return table(['Metric', 'Now', 'Baseline', 'Change'], rows);
 }
 
-function trackedKeywords(now, base) {
+function trackedKeywords(now, base, gscNow, gscBase) {
   const before = new Map(
     (base?.results ?? []).map((result) => [resultKey(result), result])
   );
+  const positions = (gsc) => gsc && sumBy(gsc.rows, 'query');
+  const positionsNow = positions(gscNow);
+  const positionsBefore = positions(gscBase);
   const clusters = Map.groupBy(now.results, (result) => result.cluster);
   const parts = [
-    'Ranks are mobile Google positions from the keyword\'s search location. "none" means not in the results the collector fetched. "up 2" means two places better.',
+    'The local pack is the map block on Google, searched on mobile from the keyword\'s location. The position is the Search Console average for that exact query from all locations. "none" means arbovert.cz was not shown. "up 2" means two places better.',
   ];
   for (const [cluster, results] of clusters) {
     const rows = results.map((result) => {
       const previous = before.get(resultKey(result))?.own ?? {};
+      const query = result.keyword.toLowerCase();
+      const found = positionsNow?.get(query);
       return [
         result.keyword,
         result.location,
-        rank(result.own.organic),
-        move(result.own.organic, previous.organic, String),
         rank(result.own.localPack),
         move(result.own.localPack, previous.localPack, String),
-        result.organic
-          .filter((entry) => entry.rank <= 3)
-          .map((entry) => entry.domain)
-          .join(', '),
+        localPackTopThree(result)
+          .map((entry) => entry.title)
+          .join(', ') || 'no local pack',
+        positionsNow ? (found ? oneDecimal(found.position) : 'none') : 'n/a',
+        positionsNow
+          ? move(
+              found?.position ?? null,
+              positionsBefore
+                ? (positionsBefore.get(query)?.position ?? null)
+                : undefined,
+              oneDecimal
+            )
+          : 'n/a',
+        positionsNow ? (found?.impressions ?? 0) : 'n/a',
       ];
     });
     parts.push(
-      `### ${cluster}\n\n${table(['Keyword', 'From', 'Organic', 'Change', 'Local pack', 'Change', 'Top 3 organic'], rows)}`
+      `### ${cluster}\n\n${table(['Keyword', 'From', 'Local pack', 'Change', 'Local pack top 3', 'Position', 'Change', 'Impressions'], rows)}`
     );
   }
   return parts.join('\n\n');
@@ -210,16 +223,16 @@ function pages(now, base) {
   return table(['Page', 'Clicks', 'Change in clicks', 'Impressions'], rows);
 }
 
-function newCompetitors(now, base, baseline, domain) {
+function newCompetitors(now, base, baseline) {
   if (!base) return missingBaseline(baseline, 'SERP');
   const topThree = (result) =>
-    result.organic.filter(
-      (entry) => entry.rank <= 3 && !isOwnDomain(entry.domain, domain)
+    localPackTopThree(result).filter(
+      (entry) => entry.rank !== result.own.localPack
     );
   const before = new Map(
     base.results.map((result) => [
       resultKey(result),
-      new Set(topThree(result).map((e) => e.domain)),
+      new Set(topThree(result).map((e) => e.title)),
     ])
   );
   const entered = new Map();
@@ -227,17 +240,17 @@ function newCompetitors(now, base, baseline, domain) {
     const previous = before.get(resultKey(result));
     if (!previous) continue;
     for (const entry of topThree(result)) {
-      if (previous.has(entry.domain)) continue;
-      entered.set(entry.domain, [
-        ...(entered.get(entry.domain) ?? []),
+      if (previous.has(entry.title)) continue;
+      entered.set(entry.title, [
+        ...(entered.get(entry.title) ?? []),
         `${result.keyword} (${result.location}) at ${entry.rank}`,
       ]);
     }
   }
   const rows = [...entered]
     .sort((a, b) => b[1].length - a[1].length)
-    .map(([domain, places]) => [domain, places.join('; ')]);
-  return table(['Domain', 'Keywords where it entered the top 3'], rows);
+    .map(([title, places]) => [title, places.join('; ')]);
+  return table(['Business', 'Keywords where it entered the top 3'], rows);
 }
 
 function sumBy(rows, key) {
@@ -292,8 +305,8 @@ function table(head, rows) {
 }
 
 const resultKey = (result) => `${result.keyword}\n${result.location}`;
-const isOwnDomain = (domain, own) =>
-  domain === own || Boolean(domain?.endsWith(`.${own}`));
+const localPackTopThree = (result) =>
+  result.localPack.filter((entry) => entry.rank <= 3);
 const rank = (value) => (value === null ? 'none' : String(value));
 const oneDecimal = (value) => value.toFixed(1);
 const percent = (value) => `${(value * 100).toFixed(1)}%`;
