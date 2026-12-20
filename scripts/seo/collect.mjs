@@ -307,6 +307,7 @@ function serpSource(env, config) {
           language_code: 'cs',
           device: 'mobile',
           depth: SERP_DEPTH,
+          resolve_goto_urls: true,
         },
       ],
     },
@@ -365,8 +366,7 @@ function toSerpResult({ keyword, location, cluster }, items, domain) {
     .filter((item) => item.type === 'organic')
     .map((item) => ({
       rank: item.rank_group,
-      domain: item.domain,
-      url: item.url,
+      ...organicTarget(item),
       title: item.title,
     }));
   const localPack = items
@@ -393,6 +393,17 @@ function toSerpResult({ keyword, location, cluster }, items, domain) {
             entry.title?.toLowerCase().includes(brand)
         )?.rank ?? null,
     },
+  };
+}
+
+// Google wraps result links in google.com/goto. DataForSEO returns the wrapper when it cannot
+// resolve one, and then only the breadcrumb names the site.
+function organicTarget({ domain, url, breadcrumb }) {
+  if (!url?.includes('google.com/goto?')) return { domain, url };
+  const origin = breadcrumb?.split(' ')[0];
+  return {
+    domain: URL.canParse(origin) ? new URL(origin).hostname : null,
+    url: null,
   };
 }
 
