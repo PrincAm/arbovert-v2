@@ -33,10 +33,14 @@ export const localServices = [
       'tam, kde je ke stromu dobrý přístup, pracujeme rychle a bezpečně z vysokozdvižné plošiny.',
   },
   {
+    title: 'Frézování pařezů',
+    href: '/sluzby/frezovani-parezu',
+    description: 'odstranění pařezů po kácení pařezovou frézou pod úroveň terénu.',
+  },
+  {
     title: 'Štěpkování a likvidace dřevní hmoty',
     href: '/sluzby/likvidace-drevni-hmoty',
-    description:
-      'štěpkování větví, frézování pařezů a úklid pozemku po kácení.',
+    description: 'štěpkování větví, likvidace dřeva a úklid pozemku po kácení.',
   },
   {
     title: 'Prořezávání ovocných stromů',

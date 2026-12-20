@@ -175,6 +175,58 @@ export const serviceContent = {
     seoTitle: 'Prořezávání ovocných stromů Praha, Šumava | Arbovert',
     seoDescription: 'Odborné prořezávání ovocných stromů v Praze a na Šumavě. Povýsadbová péče, zakládací a udržovací řez. Údržba starých ovocných sadů v jižních Čechách.',
   },
+  'frezovani-parezu': {
+    title: 'Frézování pařezů',
+    description: 'Odstranění pařezů po kácení stromů pařezovou frézou pod úroveň terénu.',
+    longDescription: 'Frézováním odstraníme pařez, který po pokácení stromu zůstal na zahradě nebo na pozemku. Pařezovou frézou jej rozdrtíme pod úroveň terénu, takže na místě můžete znovu vysadit strom, zatravnit nebo stavět. Frézování a odstranění pařezů zajišťujeme v Praze, na Šumavě a v celých jižních Čechách.',
+    imageSrc: '/images/service/frezovani.jpg',
+    benefits: [
+      { title: 'Odstranění pod úroveň terénu', description: 'Pařez rozdrtíme pod povrch, nic z něj nevyčnívá.' },
+      { title: 'Místo pro výsadbu i trávník', description: 'Na místě lze znovu sázet, zatravnit nebo stavět.' },
+      { title: 'Snadné sekání trávy', description: 'Pařez už nepřekáží sekačce ani při údržbě zahrady.' },
+      { title: 'Méně dřevokazných hub', description: 'Zmizí pařez, ze kterého se mohou šířit dřevokazné houby.' },
+      { title: 'Úklid pozemku', description: 'Po práci zanecháme pozemek uklizený.' },
+    ],
+    ctaText: 'Chci frézování pařezů',
+    question: 'Máte na zahradě pařez, který chcete odstranit?',
+    subtitle: 'Frézování pařezů v Praze a v jižních Čechách',
+    sections: [
+      {
+        heading: 'Proč pařez odstranit',
+        paragraphs: [
+          'Pařez, který zůstane po pokácení stromu, překáží při sekání trávy, zabírá místo a může být zdrojem šíření dřevokazných hub. Dokud na místě stojí, nelze tam vysadit nový strom, založit trávník ani stavět.',
+        ],
+      },
+      {
+        heading: 'Frézování, vykopání, nebo chemie?',
+        paragraphs: [
+          'Pařez lze vykopat, nechat rozložit chemickým přípravkem, nebo vyfrézovat. Vykopání je u většího pařezu fyzicky náročné a po vytržení kořenů zůstane na zahradě velká jáma. Chemický přípravek rozklad dřeva jen urychlí, pařez se přesto rozpadá měsíce až roky a celou dobu na místě překáží.',
+          'Frézování je obvykle nejrychlejší způsob. Pařezová fréza dřevo postupně rozdrtí pod úroveň terénu a velká jáma po něm nezůstane.',
+        ],
+      },
+      {
+        heading: 'Jak frézování pařezů probíhá',
+        paragraphs: [
+          'Nejdřív si pařez a jeho okolí prohlédneme. Před frézováním zkontrolujeme, jestli v zemi u pařezu nejsou kameny nebo vedení inženýrských sítí. Pak pařez pařezovou frézou rozdrtíme pod úroveň terénu. Výsledkem je směs dřevních třísek a zeminy, kterou můžete nechat na místě, nebo ji podle domluvy odvezeme.',
+          'Pokud frézování objednáte spolu s kácením stromu, větve na místě seštěpkujeme a po dokončení pozemek uklidíme.',
+        ],
+      },
+      {
+        heading: 'Co s místem po pařezu',
+        paragraphs: [
+          'Po vyfrézování můžete místo zasypat zeminou a zatravnit, vysadit nový strom nebo keř, případně na něm stavět. Před výsadbou nebo setím trávy je vhodné směs třísek a zeminy vybrat a nahradit kvalitní zeminou, protože rozkládající se dřevo odebírá půdě dusík.',
+        ],
+      },
+      {
+        heading: 'Cena frézování pařezů',
+        paragraphs: [
+          'Cena závisí na průměru a počtu pařezů, přístupnosti místa, rozsahu kořenů a na tom, jestli směs třísek a zeminy odvezeme, nebo ji necháte na místě. Pařez si prohlédneme a nezávaznou cenovou nabídku vám zpracujeme zdarma.',
+        ],
+      },
+    ],
+    seoTitle: 'Frézování a odstranění pařezů Praha, jižní Čechy | Arbovert',
+    seoDescription: 'Frézování pařezů v Praze a jižních Čechách. Odstranění pařezů pod úroveň terénu, místo můžete znovu osázet nebo zatravnit. Prohlídka a nabídka zdarma.',
+  },
   'likvidace-drevni-hmoty': {
     title: 'Likvidace dřevní hmoty',
     description: 'Kompletní likvidace dřevní hmoty a zpracování dřeva.',
@@ -217,7 +269,7 @@ export const serviceContent = {
       },
     ],
     seoTitle: 'Štěpkování dřevní hmoty a likvidace dřevního odpadu Praha | Arbovert',
-    seoDescription: 'Štěpkování dřevní hmoty a štěpkování dřeva Praha a Šumava. Likvidace dřevního odpadu, likvidace dřeva, frézování pařezů. Profesionální služby v jižních Čechách.',
+    seoDescription: 'Štěpkování dřevní hmoty a štěpkování dřeva Praha a Šumava. Likvidace dřevního odpadu a likvidace dřeva po kácení. Profesionální služby v jižních Čechách.',
   },
   'vysadba-stromu-a-povysadbova-pece': {
     title: 'Výsadba stromů a povýsadbová péče',
