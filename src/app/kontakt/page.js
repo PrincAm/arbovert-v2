@@ -1,6 +1,6 @@
 import { Container, IconMail, IconPhone, IconPin, JsonLd, PageHero } from '../../components/ui';
 import Credentials from '../../components/Credentials';
-import { company, getYearsSinceFounded, offices } from '../../data/company';
+import { company, getYearsSinceFounded, offices, openingHoursText } from '../../data/company';
 import { breadcrumbJsonLd } from '../../data/schema';
 
 const TITLE = 'Kontakt - Arbovert s.r.o. | Kácení stromů Praha a jižní Čechy';
@@ -48,7 +48,7 @@ export default function Contact() {
                 <IconPhone className="h-6 w-6 text-emerald-700" />
                 {company.phone.international}
               </p>
-              <p className="mt-2 text-stone-600">Po až pá 8:00 až 17:00</p>
+              <p className="mt-2 text-stone-600">{openingHoursText}</p>
             </a>
             <a href={`mailto:${company.email}`} className={`${cardClass} hover:border-emerald-600`}>
               <p className={cardLabel}>E-mail</p>

@@ -18,8 +18,11 @@ export const company = {
   dic: 'CZ02059690',
   facebook: 'https://www.facebook.com/arbovertcz/',
   heightWorksUrl: 'https://vyskoveprace-arbovert.cz/',
-  openingHours: { days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '08:00', closes: '17:00' },
+  openingHours: { days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '08:00', closes: '17:30' },
 };
+
+const { opens, closes } = company.openingHours;
+export const openingHoursText = `Po až pá ${opens.replace(/^0/, '')} až ${closes}`;
 
 export const offices = {
   vimperk: {
