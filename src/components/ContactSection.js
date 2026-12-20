@@ -1,4 +1,4 @@
-import { company } from '../data/company';
+import { company, openingHoursText } from '../data/company';
 import ContactForm from './ContactForm';
 import { Container, IconMail, IconPhone, SectionHeading } from './ui';
 
@@ -38,7 +38,7 @@ const ContactSection = () => (
               {company.phone.international}
             </a>
             <p className="mt-2 text-white/70">
-              {company.contactPerson}, certifikovaný arborista. Po až pá 8:00 až 17:00.
+              {company.contactPerson}, certifikovaný arborista. {openingHoursText}.
             </p>
             <a
               href={`mailto:${company.email}`}
