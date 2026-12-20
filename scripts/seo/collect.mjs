@@ -1,6 +1,7 @@
 import { createSign } from 'node:crypto';
 import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import path from 'node:path';
+import { setTimeout as sleep } from 'node:timers/promises';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
 
@@ -15,6 +16,8 @@ const SERP_PRICE_PER_10_RESULTS = 0.002;
 // DataForSEO reads the third part of location_coordinate as a radius in millimetres (199 to 199999).
 const SERP_RADIUS_MM = 200;
 const DATAFORSEO_OK = 20000;
+// Failed DataForSEO calls are free. Six attempts wait 31 seconds in total.
+const SERP_ATTEMPTS = 6;
 
 const usage =
   'Usage: node scripts/seo/collect.mjs --out <dir> [--dry-run] [--keywords <file>]';
@@ -327,6 +330,20 @@ function serpSource(env, config) {
 }
 
 async function sendSerpTask(request) {
+  for (let attempt = 1; ; attempt += 1) {
+    try {
+      return await trySerpTask(request);
+    } catch (error) {
+      if (attempt === SERP_ATTEMPTS) throw error;
+      console.log(
+        `Attempt ${attempt} of ${SERP_ATTEMPTS} failed: ${error.message}`
+      );
+      await sleep(1000 * 2 ** (attempt - 1));
+    }
+  }
+}
+
+async function trySerpTask(request) {
   const body = await send(request);
   const task = body.tasks?.[0];
   if (
