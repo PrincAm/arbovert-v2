@@ -18,6 +18,7 @@ export default function sitemap() {
     '/sluzby',
     '/kontakt',
     '/gdpr',
+    '/povoleni-ke-kaceni-stromu',
     ...Object.keys(locations).map((slug) => `/${slug}`),
   ].map((path) => ({
     url: `${BASE_URL}${path}`,

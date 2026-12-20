@@ -82,6 +82,7 @@ const Footer = () => (
         <FooterColumn title={company.name}>
           <FooterLink href="/o-nas">O nás</FooterLink>
           <FooterLink href="/sluzby">Všechny služby</FooterLink>
+          <FooterLink href="/povoleni-ke-kaceni-stromu">Povolení ke kácení stromů</FooterLink>
           <FooterLink href="/kontakt">Kontakt</FooterLink>
           <FooterLink href="/gdpr">Ochrana osobních údajů</FooterLink>
           <FooterLink href={company.heightWorksUrl} external>
