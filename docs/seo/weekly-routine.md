@@ -5,6 +5,7 @@ You run once a week, after the `SEO weekly` workflow (`.github/workflows/seo-wee
 ## Rules
 
 - Compare 28-day windows only. `reports/latest.md` already compares the newest snapshot with the one about 28 days older. Weekly movement on low-volume queries is noise. Ignore a Search Console change for a query with fewer than 20 impressions in either window.
+- Impressions alone are not demand. Queries that contain "vimperk" had 5,140 impressions and no clicks from March to 17 December 2026, mostly at positions 3 to 8, which looks like automated rank checking. Do not propose a change because such a query has many impressions or a low click-through rate.
 - Never invent facts, prices, reviews, ratings, or certifications in site copy. Use only facts already in `src/data/`.
 - Never edit the contact data in `src/data/company.js`.
 - If a source is skipped in the newest or the baseline snapshot, name it and its reason at the top of the note, and base the findings only on the sources that ran. Make no site change unless both snapshots have Search Console data. The Google Business Profile drafts in step 4 do not depend on either source.
@@ -41,7 +42,7 @@ Skip this step when nothing in the findings note points to a change.
 3. Make one focused change to that page's content. Content lives in `src/data/` (`locations.js` for town pages, `arbo.js` for services, `faq.js`, `realizations.js`). Follow `CLAUDE.md`.
 4. Run `yarn build` and `yarn verify`. Both must pass.
 5. Open a pull request against `main`. Use the commit format from `CLAUDE.md`, for example `feat(seo): answer the permit question on the Praha page. NOTICKET`. In the body, cite the report numbers that led to the change.
-6. Append an entry to `changelog.md` on `seo-data`, then commit and push it to `seo-data`:
+6. Append an entry to `changelog.md` on `seo-data`, then commit and push it to `seo-data`. Start the commit message with `[CF-Pages-Skip]`, because Cloudflare Pages otherwise tries to build that branch:
 
 ```markdown
 ## 2026-12-21 /kaceni-stromu-praha
